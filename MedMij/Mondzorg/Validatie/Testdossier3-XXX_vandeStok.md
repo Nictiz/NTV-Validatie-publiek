@@ -5,7 +5,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score-100-rc3)
 [2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact-100-rc3)
 [3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt-100-rc3)
-[3.1 Patiënt: Berend van de stok](#31-patiënt-berend-van-de-stok)
+[3.1 Patiënt: Beer van de stok](#31-patiënt-beer-van-de-stok)
 [3.2 Contactpersoon: Piet Klaas](#32-contactpersoon-piet-klaas)
 [4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler-100-rc3)
 [4.1 Payer: Berend van de Stok](#41-payer-berend-van-de-stok)
@@ -60,7 +60,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 3. MedMij Core: Patiënt 1.0.0-rc.3
 
-### 3.1 Patiënt: Berend van de stok
+### 3.1 Patiënt: Beer van de stok
 
 |Veld|Waarde|
 |:--|:--|
