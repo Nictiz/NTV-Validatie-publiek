@@ -66,7 +66,7 @@
 ### 6. Documenten
 De onderstaande voorbeelddocumenten kunnen worden gebruikt. Er kan ook voor gekozen worden om eigen, representatieve PDF/A-documenten te gebruiken.
 
-Document 3: **Zorgplan hypertensie - Laura Meijer.pdf**\
+Document 3: **Zorgplan hypertensie - Laura Meijer.pdf**<br>
 Document 4: **Verwijsbrief fysiotherapie - Laura Meijer.pdf**
 
 ### 5. DocumentManifests

@@ -67,5 +67,5 @@
 ### 4. Documenten
 De onderstaande voorbeelddocumenten kunnen worden gebruikt. Er kan ook voor gekozen worden om eigen, representatieve PDF/A-documenten te gebruiken.
 
-Document 1: **Orthopaedic Surgery Surgical Operation Note - Lumbar Decompression.pdf**\
+Document 1: **Orthopaedic Surgery Surgical Operation Note - Lumbar Decompression.pdf**<br>
 Document 2: **Dermatology consultation note - Sophie van Dijk.pdf**

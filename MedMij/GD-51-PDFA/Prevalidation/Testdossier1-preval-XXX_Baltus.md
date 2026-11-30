@@ -60,5 +60,5 @@
 ### 4. Documenten
 De onderstaande voorbeelddocumenten kunnen worden gebruikt. Er kan ook voor gekozen worden om eigen, representatieve PDF/A-documenten te gebruiken.
 
-Document 1: **Document 1 - Anterior Cervical Discectomy Fusion - Discharge Summary.pdf**\
+Document 1: **Document 1 - Anterior Cervical Discectomy Fusion - Discharge Summary.pdf**<br>
 Document 2: **Document 2 - Infectious disease Consult note.pdf**
