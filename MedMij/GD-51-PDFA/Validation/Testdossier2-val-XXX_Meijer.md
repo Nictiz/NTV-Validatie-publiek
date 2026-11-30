@@ -31,25 +31,23 @@
 ### 3. DocumentReferenties
 
 **DocumentReferentie 4**
-
 | Veld | Waarde |
 |---|---|
 | MasterIdentifier | Zelf te bepalen. |
 | Status | Current |
-| Type | Allergy and Immunology Discharge Summary (LOINC 68626-1). |
-| Class | Discharge Summary (LOINC 18842-5). |
+| Type | Allergy and Immunology Discharge Summary (LOINC 68626-1), of type van eigen document 3. |
+| Class | Discharge Summary (LOINC 18842-5), of indien van toepassing class van eigen document 3. |
 | Subject | Laura XXX_Meijer |
 | Indexed/Created | T – 320 |
 | Author | Zorgverlener 1, zie tabel zorgverleners. |
 | Title |Discharge Summary. |
-| Description | Allergologie en immunologie - Ontslagbrief |
+| Description | Allergologie en immunologie - Ontslagbrief, of van eigen document 3. |
 | ContentType | application/pdf |
 | Language | Bij ondersteuning van dit concept een waarde invoeren. |
-| Location PDF/A | Verwijzing naar een willekeurige PDF/A anders dan in een Binary-resource (indien dit niet wordt ondersteund, een verwijzing naar een willekeurige PDF/A in een Binary-resource, bijvoorbeeld Document 3). |
+| Location PDF/A | Verwijzing naar daadwerkelijke PDF/A in een Binary-resource (PDF/A-document 3) . |
 | Security label | Bij ondersteuning van dit concept een waarde invoeren. |
 
 **DocumentReferentie 5**
-
 | Veld | Waarde |
 |---|---|
 | MasterIdentifier | Zelf te bepalen. |
@@ -66,8 +64,9 @@
 | Security label | Bij ondersteuning van dit concept een waarde invoeren. |
 
 ### 6. Documenten
+De onderstaande voorbeelddocumenten kunnen worden gebruikt. Er kan ook voor gekozen worden om eigen, representatieve PDF/A-documenten te gebruiken.
 
-Document 3: **Zorgplan hypertensie - Laura Meijer.pdf**
+Document 3: **Zorgplan hypertensie - Laura Meijer.pdf**\
 Document 4: **Verwijsbrief fysiotherapie - Laura Meijer.pdf**
 
 ### 5. DocumentManifests
@@ -79,35 +78,38 @@ Registreer de onderstaande documentverzamelingen. Iedere DocumentManifest verwij
 | Veld | Waarde |
 |---|---|
 | MasterIdentifier | Zelf te bepalen. |
+| Identifier | Zelf te bepalen. |
 | Status | Current |
-| Type | Discharge Summary (LOINC 18842-5) |
+| Type | Discharge Summary (LOINC 18842-5), of type van eigen document. |
 | Subject | Laura XXX_Meijer |
 | Created | T – 355 |
 | Author | Zorgverlener 2, zie tabel zorgverleners. |
 | Source | URL van het bronsysteem. In de testdata: `http://xis.org/example`. |
-| Content | DocumentReferentie 4, zie hierboven. |
+| Content | DocumentReferentie 4 (zie hierboven), of DocumentReferentie van eigen document. |
 
 **DocumentManifest 2**
 
 | Veld | Waarde |
 |---|---|
 | MasterIdentifier | Zelf te bepalen. |
-| Status | Superseded |
-| Type | Summary of Episode Note (LOINC 34133-9) |
+| Identifier | Zelf te bepalen. |
+| Status | Indien superseded of vergelijkbaar concept wordt ondersteund dit gebruiken. Indien dit niet wordt ondersteund current gebruiken. |
+| Type | Summary of Episode Note (LOINC 34133-9), of type van eigen document |
 | Subject | Laura XXX_Meijer |
 | Created | T – 355 |
 | Author | Zorgverlener 2, zie tabel zorgverleners. |
 | Source | URL van het bronsysteem. In de testdata: `http://xis.org/example`. |
-| Content 1| Verwijzing naar een willekeurige DocumentReferentie. Geen voorbeeld beschikbaar. |
-| Content 2| Verwijzing naar een willekeurige DocumentReferentie. Geen voorbeeld beschikbaar. |
+| Content 1| Verwijzing naar DocumentReferentie 4 (zie hierboven), of DocumentReferentie van eigen document. |
+| Content 2| Verwijzing naar DocumentReferentie 5 (zie hierboven), of DocumentReferentie van eigen document. |
 
 **DocumentManifest 3**
 
 | Veld | Waarde |
 |---|---|
-| MasterIdentifier | Zelf te bepalen, uniek voor DocumentManifest 3. |
+| MasterIdentifier | Zelf te bepalen. |
+| Identifier | Zelf te bepalen. |
 | Status | Current |
-| Type | Plan of Care Note (LOINC 18776-5) |
+| Type | Plan of Care Note (LOINC 18776-5), of type van eigen document. |
 | Subject | Laura XXX_Meijer |
 | Created | T – 30 |
 | Author | Zorgverlener 2, zie tabel zorgverleners. |
