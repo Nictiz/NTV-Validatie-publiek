@@ -30,7 +30,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 1. MedMij Core: ASA-score
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|bdabb6dc-a6be-4124-85c5-49bd385a9868 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -46,7 +47,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 2.1 Encounter: 20-05-2026
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|3fd0d3e1-960d-4a05-8ab5-76adbc1ecdce (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -65,7 +67,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 2.2 Encounter: 20-05-2025
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|2ffbc4f2-95e8-4b98-a803-34386f4595e9 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -88,7 +91,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 3.1 Patiënt: Erik van Oranje
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |Name Information - FirstNames|Erik|
 |Name Information - Initials||
@@ -125,7 +129,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 3.2 Contactpersoon: Leo Jansen
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |Name Information - FirstNames|Leo|
 |Name Information - Initials||
@@ -163,7 +168,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 4.1 Payer: Erik van Oranje
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|95f5850e-1bfd-4aad-b6dc-45beee67f185 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|
@@ -197,7 +203,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 4.2 Payer: Zorgkantoor Noorderlicht
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|b60e42e2-e133-4528-873c-292f0bb29093 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|
@@ -235,7 +242,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 5.1 Treatment Objective: Gingivitis/tandvleesontsteking behandelen
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|b9239217-7b5b-465b-a550-c3cabceb7983 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -252,7 +260,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 5.2 Treatment Objective: Cariës rechterbovenkies restaureren
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|ff0bf74b-fb91-4054-acdc-4359df96036f (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -273,7 +282,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 6.1 Health Professional: A.B.D.O. de Koning
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |HealthProfessionalIdentificationNumber|12070100 (in identifier system 'BIG register inschrijvingsnummer')|
 |NameInformation - FirstNames||
@@ -309,7 +319,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 6.2 Health Professional: S. Vermeer
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |HealthProfessionalIdentificationNumber|87001201 (in identifier system 'BIG register inschrijvingsnummer')|
 |NameInformation - FirstNames||
@@ -349,7 +360,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 7.1 Healthcare Provider: Mondzorgcentrum Lindenhof
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |HealthcareProviderIdentificationNumber|12999001 (in identifier system 'Vektis AGB-zorgverlener tabel')|
 |OrganizationName|Mondzorgcentrum Lindenhof|
@@ -377,7 +389,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 7.2 Healthcare Provider: Praktijklocatie Lindenhof
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |HealthcareProviderIdentificationNumber||
 |OrganizationName|Praktijklocatie Lindenhof|
@@ -407,7 +420,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 8. Verzamelen Mondzorg: Cariësrisico
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|96a93ed3-7a65-4bf8-a656-ec975732f73e (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -421,7 +435,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 9. Verzamelen Mondzorg: Dental Fitness
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|3fd0d3e1-960d-4a05-8ab5-76adbc1ecdce (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -435,7 +450,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 10. Verzamelen Mondzorg: Mondhygiëne
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|cc98117d-988c-4d3a-990a-a831fe580d8a (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -449,7 +465,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 11. Verzamelen Mondzorg: Parafunctionele activiteit
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|525c56a1-d0b7-4ee2-8825-32db8f8148e4 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -463,7 +480,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|8fed8eb5-5353-4ae6-88dc-ab283ad0afb3 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|
@@ -477,7 +495,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 13. Verzamelen Mondzorg: Verrichting
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|1c2c7df9-8a1f-4ef9-9bfd-3640f8e39ec1 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Mondzorgcentrum Lindenhof|

@@ -25,7 +25,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 1. MedMij Core: ASA-score
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|0892c80d-df37-438a-ae24-20243feec745 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Orthodontiepraktijk Dijkstra|
@@ -39,7 +40,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 2. MedMij Core: Contact
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|bb9c5cf0-25e5-47e4-a9a9-350ec964fc6d (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider||
@@ -62,7 +64,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 3.1 Patiënt: Beer van de stok
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |NameInformation - FirstNames|Berend|
 |NameInformation - Initials||
@@ -99,7 +102,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 3.2 Contactpersoon: Piet Klaas
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |NameInformation - FirstNames|Piet|
 |NameInformation - Initials||
@@ -136,7 +140,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 4.1 Payer: Berend van de Stok
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|d2987f88-2494-4bf5-aca4-7838c0d84d54 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|
@@ -170,7 +175,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 4.2 Payer: Verzekeraar Helderzicht
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|27c25ab9-9ec7-4f2e-b125-adad8694ca1f (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|
@@ -208,7 +214,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 5.1 Treatment Objective: Trekken snijtand linksboven
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|fa406aee-3588-4c45-b282-c4a3fb5464de (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider||
@@ -225,7 +232,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 #### 5.1.1. Problem: Malocclusie met scheefstand van de snijtand linksboven (referentiedata)
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')|
 |ProblemName|malocclusie van tanden en/of kiezen (code '47944004' from code system 'SNOMED CT')|
@@ -240,7 +248,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 5.2 Treatment Objective: Wortelpuntoperatie (apexresectie)
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|594f942b-f84f-43db-85e8-f473b7187428 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider||
@@ -257,7 +266,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 5.3 Treatment Objective: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|9fe343ae-b170-4a5f-9491-9fb9eaebca23 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider||
@@ -274,7 +284,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 #### 5.3.1 Medical Device: Vaste multibracket-beugel bovenboog (referentiedata)
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |Product - ProductID|(01)08712345678906(11)240115(17)290115(10)ORTHO24A(21)BVDS0001|
 |Product - ProductType|orthodontische apparatuur (code '25742001' from code system 'SNOMED CT')|
@@ -292,7 +303,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 6. MedMij Core: Health Professional (referentiedata)
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |HealthProfessionalIdentificationNumber|12000003 (in identifier system 'BIG register inschrijvingsnummer')|
 |NameInformation - FirstNames||
@@ -330,7 +342,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 7. MedMij Core: Healthcare Provider (referentiedata)
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |HealthcareProviderIdentificationNumber|13004567 (in identifier system 'Vektis AGB-zorgverlener tabel')|
 |OrganizationName|Orthodontiepraktijk Dijkstra|
@@ -360,7 +373,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 8. Verzamelen Mondzorg: Cariësrisico
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|7d351e57-3ee3-4a7c-8e93-2c3789d0314a (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Orthodontiepraktijk Dijkstra|
@@ -378,7 +392,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 10. Verzamelen Mondzorg: Mondhygiëne
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|f8d64a19-1350-4c20-9567-9395b8ba0978 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Orthodontiepraktijk Dijkstra|
@@ -392,7 +407,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 11. Verzamelen Mondzorg: Parafunctionele activiteit
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|87ecdf20-f2b0-4024-aaf7-67548be399a4 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Orthodontiepraktijk Dijkstra|
@@ -406,7 +422,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|04f2e128-5ce8-491f-b518-b6afe4c69447 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Orthodontiepraktijk Dijkstra|
@@ -420,7 +437,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 13. Verzamelen Mondzorg: Verrichting
 
-|Veld|Waarde|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+
 |:--|:--|
 |IdentificationNumber|1b48b2b6-2a04-41b6-a86b-06652937a253 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|
 |HealthcareProvider|Orthodontiepraktijk Dijkstra|
