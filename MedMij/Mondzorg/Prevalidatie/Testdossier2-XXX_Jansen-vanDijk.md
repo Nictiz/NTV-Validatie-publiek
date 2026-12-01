@@ -2,54 +2,54 @@
 
 Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-2?version=1.0.0-rc.2)
 
-[1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score-100-rc3)
-[1.1 ASA-score: 11-02-2022](#11-asa-score-11-02-2022)
-[1.2 ASA-score: 11-04-2022](#12-asa-score-11-04-2022)
-[1.3 ASA-score: 01-01-2015](#13-asa-score-01-01-2015)
-[2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact-100-rc3)
-[2.1 Encounter: 22-07-2023](#21-encounter-22-07-2023)
-[2.2 Encounter: 11-02-2022](#22-encounter-11-02-2022)
-[2.3 Encounter:  no date](#23-encounter-no-date)
-[3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt-100-rc3)
-[3.1 Patiënt: Anita Jansen-van Dijk](#31-patiënt-anita-jansen-van-dijk)
-[3.2 Contactpersson: J.M. Curator](#32-contactpersson-jm-curator)
-[4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler-100-rc3)
-[4.1 Payer: Anita Jansen-van Dijk](#41-payer-anita-jansen-van-dijk)
-[4.2. Payer: Zorgverzekeraar Horizon N.V.](#42-payer-zorgverzekeraar-horizon-nv)
-[5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel-100-rc3)
-[5.1 Treatment Objective: Gewenste gezondheidstoestand: gaatje in je tand of kies, specifiek doel: normaal](#51-treatment-objective-gewenste-gezondheidstoestand-gaatje-in-je-tand-of-kies-specifiek-doel-normaal)
-[5.2 Treatment Objective: Verbeteren mondhygiëne en tandsteenreductie](#52-treatment-objective-verbeteren-mondhygiëne-en-tandsteenreductie)
-[5.3 Treatment Objective: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen](#53-treatment-objective-gewenste-gezondheidstoestand-kan-kauwen-specifiek-doel-geen-probleem-met-kauwen)
-[6. MedMij Core: Health Professional data 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-data-100-rc3-referentiedata)
-[6.1 Health Professional: D. de Ruiter](#61-health-professional-d-de-ruiter)
-[6.2 Health Professional: S. Vermeer](#62-health-professional-s-vermeer)
-[7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)](#7-medmij-core-healthcare-provider-100-rc3-referentiedata)
-[7.1 Healthcare Provider: Mondzorgcentrum Lindenhof](#71-healthcare-provider-mondzorgcentrum-lindenhof)
-[7.2 Healthcare Provider: Praktijklocatie Lindenhof](#72-healthcare-provider-praktijklocatie-lindenhof)
-[8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico-100-rc2)
-[8.1 Caries Risk: 11-02-2022](#81-caries-risk-11-02-2022)
-[8.2 Caries Risk: 11-04-2022](#82-caries-risk-11-04-2022)
-[8.3 Caries Risk: 01-01-2015](#83-caries-risk-01-01-2015)
-[9. Verzamelen Mondzorg: Dental Fitness 1.0.0-rc2](#9-verzamelen-mondzorg-dental-fitness-100-rc2)
-[9.1 Dental Fitness: 11-02-2022](#91-dental-fitness-11-02-2022)
-[9.2 Dental Fitness: 11-04-2022](#92-dental-fitness-11-04-2022)
-[9.3 Dental Fitness: 01-01-2015](#93-dental-fitness-01-01-2015)
-[10. Verzamelen Mondzorg: Mondhygiëne 1.0.0-rc2](#10-verzamelen-mondzorg-mondhygiëne-100-rc2)
-[10.1 Oral Hygiene: 11-02-2022](#101-oral-hygiene-11-02-2022)
-[10.2 Oral Hygiene: 11-04-2022](#102-oral-hygiene-11-04-2022)
-[10.3 Oral Hygiene: 01-01-2015](#103-oral-hygiene-01-01-2015)
-[11. Verzamelen Mondzorg: Parafunctionele activiteit 1.0.0-rc2](#11-verzamelen-mondzorg-parafunctionele-activiteit-100-rc2)
-[11.1 Parafunctional Activity: 11-02-2022](#111-parafunctional-activity-11-02-2022)
-[11.2 Parafunctional Activity: 11-04-2022](#112-parafunctional-activity-11-04-2022)
-[11.3 Parafunctional Activity: 01-01-2015](#113-parafunctional-activity-01-01-2015)
-[12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score 1.0.0-rc2](#12-verzamelen-mondzorg-periodieke-parodontale-screening-score-100-rc2)
-[12.1 Periodic Periodontal Screening Score: 11-02-2022](#121-periodic-periodontal-screening-score-11-02-2022)
-[12.2 Periodic Periodontal Screening Score: 11-04-2022](#122-periodic-periodontal-screening-score-11-04-2022)
-[12.3 Periodic Periodontal Screening Score: 01-01-2015](#123-periodic-periodontal-screening-score-01-01-2015)
-[13. Verzamelen Mondzorg: Verrichting 1.0.0-rc2](#13-verzamelen-mondzorg-verrichting-100-rc2)
-[13.1 Procedure: Maken en beoordelen kleine röntgenfoto](#131-procedure-maken-en-beoordelen-kleine-röntgenfoto)
-[13.2. Procedure: Eénvlaksvulling composiet](#132-procedure-eénvlaksvulling-composiet)
-[13.3 Procedure: Gebitsreiniging](#133-procedure-gebitsreiniging)
+[1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score-100-rc3)<br>
+[1.1 ASA-score: 11-02-2022](#11-asa-score-11-02-2022)<br>
+[1.2 ASA-score: 11-04-2022](#12-asa-score-11-04-2022)<br>
+[1.3 ASA-score: 01-01-2015](#13-asa-score-01-01-2015)<br>
+[2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact-100-rc3)<br>
+[2.1 Encounter: 22-07-2023](#21-encounter-22-07-2023)<br>
+[2.2 Encounter: 11-02-2022](#22-encounter-11-02-2022)<br>
+[2.3 Encounter:  no date](#23-encounter-no-date)<br>
+[3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt-100-rc3)<br>
+[3.1 Patiënt: Anita Jansen-van Dijk](#31-patiënt-anita-jansen-van-dijk)<br>
+[3.2 Contactpersson: J.M. Curator](#32-contactpersson-jm-curator)<br>
+[4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler-100-rc3)<br>
+[4.1 Payer: Anita Jansen-van Dijk](#41-payer-anita-jansen-van-dijk)<br>
+[4.2. Payer: Zorgverzekeraar Horizon N.V.](#42-payer-zorgverzekeraar-horizon-nv)<br>
+[5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel-100-rc3)<br>
+[5.1 Treatment Objective: Gewenste gezondheidstoestand: gaatje in je tand of kies, specifiek doel: normaal](#51-treatment-objective-gewenste-gezondheidstoestand-gaatje-in-je-tand-of-kies-specifiek-doel-normaal)<br>
+[5.2 Treatment Objective: Verbeteren mondhygiëne en tandsteenreductie](#52-treatment-objective-verbeteren-mondhygiëne-en-tandsteenreductie)<br>
+[5.3 Treatment Objective: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen](#53-treatment-objective-gewenste-gezondheidstoestand-kan-kauwen-specifiek-doel-geen-probleem-met-kauwen)<br>
+[6. MedMij Core: Health Professional data 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-data-100-rc3-referentiedata)<br>
+[6.1 Health Professional: D. de Ruiter](#61-health-professional-d-de-ruiter)<br>
+[6.2 Health Professional: S. Vermeer](#62-health-professional-s-vermeer)<br>
+[7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)](#7-medmij-core-healthcare-provider-100-rc3-referentiedata)<br>
+[7.1 Healthcare Provider: Mondzorgcentrum Lindenhof](#71-healthcare-provider-mondzorgcentrum-lindenhof)<br>
+[7.2 Healthcare Provider: Praktijklocatie Lindenhof](#72-healthcare-provider-praktijklocatie-lindenhof)<br>
+[8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico-100-rc2)<br>
+[8.1 Caries Risk: 11-02-2022](#81-caries-risk-11-02-2022)<br>
+[8.2 Caries Risk: 11-04-2022](#82-caries-risk-11-04-2022)<br>
+[8.3 Caries Risk: 01-01-2015](#83-caries-risk-01-01-2015)<br>
+[9. Verzamelen Mondzorg: Dental Fitness 1.0.0-rc2](#9-verzamelen-mondzorg-dental-fitness-100-rc2)<br>
+[9.1 Dental Fitness: 11-02-2022](#91-dental-fitness-11-02-2022)<br>
+[9.2 Dental Fitness: 11-04-2022](#92-dental-fitness-11-04-2022)<br>
+[9.3 Dental Fitness: 01-01-2015](#93-dental-fitness-01-01-2015)<br>
+[10. Verzamelen Mondzorg: Mondhygiëne 1.0.0-rc2](#10-verzamelen-mondzorg-mondhygiëne-100-rc2)<br>
+[10.1 Oral Hygiene: 11-02-2022](#101-oral-hygiene-11-02-2022)<br>
+[10.2 Oral Hygiene: 11-04-2022](#102-oral-hygiene-11-04-2022)<br>
+[10.3 Oral Hygiene: 01-01-2015](#103-oral-hygiene-01-01-2015)<br>
+[11. Verzamelen Mondzorg: Parafunctionele activiteit 1.0.0-rc2](#11-verzamelen-mondzorg-parafunctionele-activiteit-100-rc2)<br>
+[11.1 Parafunctional Activity: 11-02-2022](#111-parafunctional-activity-11-02-2022)<br>
+[11.2 Parafunctional Activity: 11-04-2022](#112-parafunctional-activity-11-04-2022)<br>
+[11.3 Parafunctional Activity: 01-01-2015](#113-parafunctional-activity-01-01-2015)<br>
+[12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score 1.0.0-rc2](#12-verzamelen-mondzorg-periodieke-parodontale-screening-score-100-rc2)<br>
+[12.1 Periodic Periodontal Screening Score: 11-02-2022](#121-periodic-periodontal-screening-score-11-02-2022)<br>
+[12.2 Periodic Periodontal Screening Score: 11-04-2022](#122-periodic-periodontal-screening-score-11-04-2022)<br>
+[12.3 Periodic Periodontal Screening Score: 01-01-2015](#123-periodic-periodontal-screening-score-01-01-2015)<br>
+[13. Verzamelen Mondzorg: Verrichting 1.0.0-rc2](#13-verzamelen-mondzorg-verrichting-100-rc2)<br>
+[13.1 Procedure: Maken en beoordelen kleine röntgenfoto](#131-procedure-maken-en-beoordelen-kleine-röntgenfoto)<br>
+[13.2. Procedure: Eénvlaksvulling composiet](#132-procedure-eénvlaksvulling-composiet)<br>
+[13.3 Procedure: Gebitsreiniging](#133-procedure-gebitsreiniging)<br>
 
 ## 1. MedMij Core: ASA-score 1.0.0-rc3
 
