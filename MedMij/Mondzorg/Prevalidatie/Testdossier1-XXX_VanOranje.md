@@ -2,33 +2,33 @@
 
 Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-1?version=1.0.0-rc.2)
 
-[1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score-100-rc3)<br>
-[2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact-100-rc3)<br>
+[1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
+[2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact)<br>
 [2.1 Encounter: 20-05-2026](#21-encounter-20-05-2026)<br>
 [2.2 Encounter: 20-05-2025](#22-encounter-20-05-2025)<br>
-[3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt-100-rc3)<br>
+[3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt)<br>
 [3.1 Patiënt: Erik van Oranje](#31-patiënt-erik-van-oranje)<br>
 [3.2 Contactpersoon: Leo Jansen](#32-contactpersoon-leo-jansen)<br>
-[4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler-100-rc3)<br>
+[4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler)<br>
 [4.1 Payer: Erik van Oranje](#41-payer-erik-van-oranje)<br>
 [4.2 Payer: Zorgkantoor Noorderlicht](#42-payer-zorgkantoor-noorderlicht)<br>
-[5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel-100-rc3)<br>
+[5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Gingivitis/tandvleesontsteking behandelen](#51-treatment-objective-gingivitistandvleesontsteking-behandelen)<br>
 [5.2 Treatment Objective: Cariës rechterbovenkies restaureren](#52-treatment-objective-cariës-rechterbovenkies-restaureren)<br>
-[6. MedMij Core: Health Professional data 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-data-100-rc3-referentiedata)<br>
+[6. MedMij Core: Health Professional 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-referentiedata)<br>
 [6.1 Health Professional: A.B.D.O. de Koning](#61-health-professional-abdo-de-koning)<br>
 [6.2 Health Professional: S. Vermeer](#62-health-professional-s-vermeer)<br>
-[7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)](#7-medmij-core-healthcare-provider-100-rc3-referentiedata)<br>
+[7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)](#7-medmij-core-healthcare-provider-referentiedata)<br>
 [7.1 Healthcare Provider: Mondzorgcentrum Lindenhof](#71-healthcare-provider-mondzorgcentrum-lindenhof)<br>
 [7.2 Healthcare Provider: Praktijklocatie Lindenhof](#72-healthcare-provider-praktijklocatie-lindenhof)<br>
-[8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico-100-rc2)<br>
-[9. Verzamelen Mondzorg: Dental Fitness 1.0.0-rc2](#9-verzamelen-mondzorg-dental-fitness-100-rc2)<br>
-[10. Verzamelen Mondzorg: Mondhygiëne 1.0.0-rc2](#10-verzamelen-mondzorg-mondhygiëne-100-rc2)<br>
-[11. Verzamelen Mondzorg: Parafunctionele activiteit 1.0.0-rc2](#11-verzamelen-mondzorg-parafunctionele-activiteit-100-rc2)<br>
-[12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score 1.0.0-rc2](#12-verzamelen-mondzorg-periodieke-parodontale-screening-score-100-rc2)<br>
-[13. Verzamelen Mondzorg: Verrichting 1.0.0-rc2](#13-verzamelen-mondzorg-verrichting-100-rc2)
+[8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico)<br>
+[9. Verzamelen Mondzorg: Dental Fitness 1.0.0-rc2](#9-verzamelen-mondzorg-dental-fitness)<br>
+[10. Verzamelen Mondzorg: Mondhygiëne 1.0.0-rc2](#10-verzamelen-mondzorg-mondhygiëne)<br>
+[11. Verzamelen Mondzorg: Parafunctionele activiteit 1.0.0-rc2](#11-verzamelen-mondzorg-parafunctionele-activiteit)<br>
+[12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score 1.0.0-rc2](#12-verzamelen-mondzorg-periodieke-parodontale-screening-score)<br>
+[13. Verzamelen Mondzorg: Verrichting 1.0.0-rc2](#13-verzamelen-mondzorg-verrichting)
 
-## 1. MedMij Core: ASA-score 1.0.0-rc3
+## 1. MedMij Core: ASA-score
 
 |Veld|Waarde|
 |:--|:--|
@@ -42,7 +42,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 2. MedMij Core: Contact 1.0.0-rc3
+## 2. MedMij Core: Contact
 
 ### 2.1 Encounter: 20-05-2026
 
@@ -84,7 +84,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 3. MedMij Core: Patiënt 1.0.0-rc.3
+## 3. MedMij Core: Patiënt
 
 ### 3.1 Patiënt: Erik van Oranje
 
@@ -159,7 +159,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 4. MedMij Core: Betaler 1.0.0-rc3
+## 4. MedMij Core: Betaler
 
 ### 4.1 Payer: Erik van Oranje
 
@@ -231,7 +231,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 5. MedMij Core: Behandeldoel 1.0.0-rc3
+## 5. MedMij Core: Behandeldoel
 
 ### 5.1 Treatment Objective: Gingivitis/tandvleesontsteking behandelen
 
@@ -269,7 +269,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 6. MedMij Core: Health Professional data 1.0.0-rc.3 (referentiedata)
+## 6. MedMij Core: Health Professional (referentiedata)
 
 ### 6.1 Health Professional: A.B.D.O. de Koning
 
@@ -345,7 +345,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)
+## 7. MedMij Core: Healthcare Provider (referentiedata)
 
 ### 7.1 Healthcare Provider: Mondzorgcentrum Lindenhof
 
@@ -405,7 +405,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2
+## 8. Verzamelen Mondzorg: Cariësrisico
 
 |Veld|Waarde|
 |:--|:--|
@@ -419,7 +419,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 9. Verzamelen Mondzorg: Dental Fitness 1.0.0-rc2
+## 9. Verzamelen Mondzorg: Dental Fitness
 
 |Veld|Waarde|
 |:--|:--|
@@ -433,7 +433,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 10. Verzamelen Mondzorg: Mondhygiëne 1.0.0-rc2
+## 10. Verzamelen Mondzorg: Mondhygiëne
 
 |Veld|Waarde|
 |:--|:--|
@@ -447,7 +447,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 11. Verzamelen Mondzorg: Parafunctionele activiteit 1.0.0-rc2
+## 11. Verzamelen Mondzorg: Parafunctionele activiteit
 
 |Veld|Waarde|
 |:--|:--|
@@ -461,7 +461,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score 1.0.0-rc2
+## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score
 
 |Veld|Waarde|
 |:--|:--|
@@ -475,7 +475,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
-## 13. Verzamelen Mondzorg: Verrichting 1.0.0-rc2
+## 13. Verzamelen Mondzorg: Verrichting
 
 |Veld|Waarde|
 |:--|:--|
