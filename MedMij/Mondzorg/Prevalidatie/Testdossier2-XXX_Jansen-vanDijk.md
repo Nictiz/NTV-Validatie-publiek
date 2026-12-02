@@ -98,7 +98,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|8f52785b-73e4-432d-9732-812c458da947 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|S (NameInformation & Speciality, Health Professional)|M|
+|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Second opinion|M|M|
 |ContactWith|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
@@ -117,7 +117,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|522c2105-1c1a-4457-af16-108fca6930f3 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|S (NameInformation & Speciality, Health Professional)|M|
+|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Periodiek preventief onderzoek|M|M|
 |ContactWith|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
@@ -136,7 +136,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|78527342-6a1c-4a33-a3c8-3b33a8a6051a (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider||S (NameInformation & Speciality, Health Professional)|M|
+|HealthcareProvider||M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Restauratieve behandeling|M|M|
 |ContactWith||S (NameInformation & Speciality, Health Professional)|M|
@@ -710,77 +710,77 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|2ad51faf-fe53-4b12-b58d-0f7dc46860f9 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')||M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof||M|
-|StartDateTime|11-02-2022||M|
-|EndDateTime|||M|
-|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')||M|
-|ProcedureType|Maken en beoordelen kleine röntgenfoto (code 'X10' from code system 'Vektis Prestatiecodelijst Mondzorg')||M|
-|ProcedureMethod|||M|
-|ProcedureAnatomicalLocation - Location|||M|
-|ProcedureAnatomicalLocation - Laterality|||M|
-|Indication - ProblemType|||M|
-|Indication - ProblemName|||M|
-|Indication - FurtherSpecificationProblemName|||M|
-|Indication - ProblemAnatomicalLocation - Location|||M|
-|Indication - ProblemAnatomicalLocation - Laterality|||M|
-|Indication - ProblemStartDate|||M|
-|Indication - ProblemEndDate|||M|
-|Indication - ProblemStatus|||M|
-|Indication - VerificationStatus|||M|
-|Indication - Comment|||M|
-|Location|Praktijklocatie Lindenhof||M|
-|Performer|D. de Ruiter, Tandarts||M|
+|IdentificationNumber|2ad51faf-fe53-4b12-b58d-0f7dc46860f9 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|StartDateTime|11-02-2022|M|M|
+|EndDateTime||M|M|
+|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
+|ProcedureType|Maken en beoordelen kleine röntgenfoto (code 'X10' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureMethod||S|M|
+|ProcedureAnatomicalLocation - Location||C|M|
+|ProcedureAnatomicalLocation - Laterality||-|M|
+|Indication - ProblemType||-|M|
+|Indication - ProblemName||S|M|
+|Indication - FurtherSpecificationProblemName||-|M|
+|Indication - ProblemAnatomicalLocation - Location||-|M|
+|Indication - ProblemAnatomicalLocation - Laterality||-|M|
+|Indication - ProblemStartDate||-|M|
+|Indication - ProblemEndDate||-|M|
+|Indication - ProblemStatus||-|M|
+|Indication - VerificationStatus||-|M|
+|Indication - Comment||-|M|
+|Location|Praktijklocatie Lindenhof|M (OrganizationName, Health Provider)|M|
+|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
 ### 13.2 Procedure: Eénvlaksvulling composiet
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|d3be0dd5-79a9-435f-a9b5-54d676a18efc (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')||M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof||M|
-|StartDateTime|11-04-2022 09:00||M|
-|EndDateTime|11-04-2022 09:45||M|
-|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')||M|
-|ProcedureType|Eénvlaksvulling composiet (code 'V91' from code system 'Vektis Prestatiecodelijst Mondzorg')||M|
-|ProcedureMethod|inbrengen (code '257867005' from code system 'SNOMED CT')||M|
-|ProcedureAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')||M|
-|ProcedureAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')||M|
-|Indication - ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')||M|
-|Indication - ProblemName|gaatje in je tand of kies (code '80967001' from code system 'SNOMED CT')||M|
-|Indication - FurtherSpecificationProblemName|Cariës rechterkies||M|
-|Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')||M|
-|Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')||M|
-|Indication - ProblemStartDate|11-02-2022||M|
-|Indication - ProblemEndDate|||M|
-|Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')||M|
-|Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')||M|
-|Indication - Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.||M|
-|Location|Praktijklocatie Lindenhof||M|
-|Performer|D. de Ruiter, Tandarts||M|
+|IdentificationNumber|d3be0dd5-79a9-435f-a9b5-54d676a18efc (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|StartDateTime|11-04-2022 09:00|M|M|
+|EndDateTime|11-04-2022 09:45|M|M|
+|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
+|ProcedureType|Eénvlaksvulling composiet (code 'V91' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureMethod|inbrengen (code '257867005' from code system 'SNOMED CT')|S|M|
+|ProcedureAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|C|M|
+|ProcedureAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemName|gaatje in je tand of kies (code '80967001' from code system 'SNOMED CT')|S|M|
+|Indication - FurtherSpecificationProblemName|Cariës rechterkies|-|M|
+|Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemStartDate|11-02-2022|-|M|
+|Indication - ProblemEndDate||-|M|
+|Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
+|Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
+|Indication - Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.|-|M|
+|Location|Praktijklocatie Lindenhof|M (OrganizationName, Health Provider)|M|
+|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
 ### 13.3 Procedure: Gebitsreiniging
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|db0ef50b-af32-4b6a-9286-4f21b94fc790 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')||M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof||M|
-|StartDateTime|||M|
-|EndDateTime|||M|
-|ProcedureType|Gebitsreiniging (code 'M01' from code system 'Vektis Prestatiecodelijst Mondzorg')||M|
-|ProcedureMethod|||M|
-|ProcedureAnatomicalLocation - Location|||M|
-|ProcedureAnatomicalLocation - Laterality|||M|
-|Indication - ProblemType|||M|
-|Indication - ProblemName|||M|
-|Indication - FurtherSpecificationProblemName|||M|
-|Indication - ProblemAnatomicalLocation - Location|||M|
-|Indication - ProblemAnatomicalLocation - Laterality|||M|
-|Indication - ProblemStartDate|||M|
-|Indication - ProblemEndDate|||M|
-|Indication - ProblemStatus|||M|
-|Indication - VerificationStatus|||M|
-|Indication - Comment|||M|
-|Location|||M|
-|Performer|S. Vermeer, Mondhygiënist||M|
+|IdentificationNumber|db0ef50b-af32-4b6a-9286-4f21b94fc790 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|StartDateTime||M|M|
+|EndDateTime||M|M|
+|ProcedureType|Gebitsreiniging (code 'M01' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureMethod||S|M|
+|ProcedureAnatomicalLocation - Location||C|M|
+|ProcedureAnatomicalLocation - Laterality||-|M|
+|Indication - ProblemType||-|M|
+|Indication - ProblemName||S|M|
+|Indication - FurtherSpecificationProblemName||-|M|
+|Indication - ProblemAnatomicalLocation - Location||-|M|
+|Indication - ProblemAnatomicalLocation - Laterality||-|M|
+|Indication - ProblemStartDate||-|M|
+|Indication - ProblemEndDate||-|M|
+|Indication - ProblemStatus||-|M|
+|Indication - VerificationStatus||-|M|
+|Indication - Comment||-|M|
+|Location||M (OrganizationName, Health Provider)|M|
+|Performer|S. Vermeer, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 
 [Terug naar boven](#testdossier2-xxx_jansen-vandijk)

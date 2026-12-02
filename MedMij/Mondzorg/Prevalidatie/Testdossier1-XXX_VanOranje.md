@@ -49,11 +49,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|3fd0d3e1-960d-4a05-8ab5-76adbc1ecdce (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|S (NameInformation & Speciality, Health Professional)|M|
+|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Tandarts Periodiek Preventief Onderzoek|M|M|
 |ContactWith|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Location|Praktijklocatie Lindenhof|M  (OrganizationName, Health Provider)|M|
+|Location|Praktijklocatie Lindenhof|M (OrganizationName, Health Provider)|M|
 |StartDateTime|20-05-2026 10:00|M|M|
 |EndDateTime|20-05-2026 11:00|M|M|
 |ContactReason - Problem||S|M|
@@ -479,26 +479,26 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|1c2c7df9-8a1f-4ef9-9bfd-3640f8e39ec1 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')||M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof||M|
-|StartDateTime|03-06-2025 09:00||M|
-|EndDateTime|03-06-2025 09:45||M|
-|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')||M|
-|ProcedureType|Eénvlaksvulling composiet (code 'V91' from code system 'Vektis Prestatiecodelijst Mondzorg')||M|
-|ProcedureMethod|inbrengen (code '257867005' from code system 'SNOMED CT')||M|
-|ProcedureAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')||M|
-|ProcedureAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')||M|
-|Indication - ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')||M|
-|Indication - ProblemName|gaatje in je tand of kies (code '80967001' from code system 'SNOMED CT')||M|
-|Indication - FurtherSpecificationProblemName|Cariës rechterbovenkies||M|
-|Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')||M|
-|Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')||M|
-|Indication - ProblemStartDate|20-05-2025 10:00||M|
-|Indication - ProblemEndDate|||M|
-|Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')||M|
-|Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')||M|
-|Indication - Comment|Actieve cariës vastgesteld tijdens periodiek preventief onderzoek. Restauratieve behandeling (éénvlaksvulling) en preventief advies besproken.||M|
-|Location|Praktijklocatie Lindenhof||M|
-|Performer|A.B.D.O. de Koning, Tandarts||M|
+|IdentificationNumber|1c2c7df9-8a1f-4ef9-9bfd-3640f8e39ec1 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|StartDateTime|03-06-2025 09:00|M|M|
+|EndDateTime|03-06-2025 09:45|M|M|
+|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
+|ProcedureType|Eénvlaksvulling composiet (code 'V91' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureMethod|inbrengen (code '257867005' from code system 'SNOMED CT')|S|M|
+|ProcedureAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|C|M|
+|ProcedureAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemName|gaatje in je tand of kies (code '80967001' from code system 'SNOMED CT')|S|M|
+|Indication - FurtherSpecificationProblemName|Cariës rechterbovenkies|-|M|
+|Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemStartDate|20-05-2025 10:00|-|M|
+|Indication - ProblemEndDate||-|M|
+|Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
+|Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
+|Indication - Comment|Actieve cariës vastgesteld tijdens periodiek preventief onderzoek. Restauratieve behandeling (éénvlaksvulling) en preventief advies besproken.|-|M|
+|Location|Praktijklocatie Lindenhof|M (OrganizationName, Health Provider)|M|
+|Performer|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)

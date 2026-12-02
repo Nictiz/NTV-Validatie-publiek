@@ -42,7 +42,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|bb9c5cf0-25e5-47e4-a9a9-350ec964fc6d (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider||S (NameInformation & Speciality, Health Professional)|M|
+|HealthcareProvider||M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Poliklinisch (code 'AMB' from code system 'ActCode')|M|M|
 |ContactWith|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
@@ -422,26 +422,26 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|1b48b2b6-2a04-41b6-a86b-06652937a253 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')||M|
-|HealthcareProvider|Orthodontiepraktijk Dijkstra||M|
-|StartDateTime|01-01-2024||M|
-|EndDateTime|||M|
-|CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')||M|
-|ProcedureType|Eerste consult (code 'F121A' from code system 'Vektis Prestatiecodelijst Mondzorg')||M|
-|ProcedureMethod|||M|
-|ProcedureAnatomicalLocation - Location|||M|
-|ProcedureAnatomicalLocation - Laterality|||M|
-|Indication - ProblemType|||M|
-|Indication - ProblemName|||M|
-|Indication - FurtherSpecificationProblemName|||M|
-|Indication - ProblemAnatomicalLocation - Location|||M|
-|Indication - ProblemAnatomicalLocation - Laterality|||M|
-|Indication - ProblemStartDate|||M|
-|Indication - ProblemEndDate|||M|
-|Indication - ProblemStatus|||M|
-|Indication - VerificationStatus|||M|
-|Indication - Comment|||M|
-|Location|Orthodontiepraktijk Dijkstra||M|
-|Performer|B. Dijkstra, Orthodontist||M|
+|IdentificationNumber|1b48b2b6-2a04-41b6-a86b-06652937a253 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Orthodontiepraktijk Dijkstra|M (OrganizationName, Health Provider)|M|
+|StartDateTime|01-01-2024|M|M|
+|EndDateTime||M|M|
+|CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
+|ProcedureType|Eerste consult (code 'F121A' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureMethod||S|M|
+|ProcedureAnatomicalLocation - Location||C|M|
+|ProcedureAnatomicalLocation - Laterality||-|M|
+|Indication - ProblemType||-|M|
+|Indication - ProblemName||S|M|
+|Indication - FurtherSpecificationProblemName||-|M|
+|Indication - ProblemAnatomicalLocation - Location||-|M|
+|Indication - ProblemAnatomicalLocation - Laterality||-|M|
+|Indication - ProblemStartDate||-|M|
+|Indication - ProblemEndDate||-|M|
+|Indication - ProblemStatus||-|M|
+|Indication - VerificationStatus||-|M|
+|Indication - Comment||-|M|
+|Location|Orthodontiepraktijk Dijkstra|M (OrganizationName, Health Provider)|M|
+|Performer|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 
 [Terug naar boven](#testdossier3-xxx_vandestok)
