@@ -65,6 +65,7 @@
 | Security label | Bij ondersteuning van dit concept een waarde invoeren. |
 
 ### 4. PDF/A-documenten
+De onderstaande voorbeelddocumenten kunnen worden gebruikt. Er kan ook voor gekozen worden om eigen, representatieve PDF/A-documenten te gebruiken.
 
 Document 4: **Document 4 - Discharge Summary.pdf**, of een eigen representatief document.
 
