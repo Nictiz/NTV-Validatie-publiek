@@ -448,6 +448,10 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 7.1 Healthcare Provider: Mondzorgcentrum Lindenhof
 
+https://www.vektis.nl/agb-register/onderneming-12007125 <- veel zorgverleners
+https://www.vektis.nl/agb-register/onderneming-38380616 <- veel zorgverleners + diakrieten
+https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
+
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |HealthcareProviderIdentificationNumber|12999001 (in identifier system 'Vektis AGB-zorgverlener tabel')|-|M|

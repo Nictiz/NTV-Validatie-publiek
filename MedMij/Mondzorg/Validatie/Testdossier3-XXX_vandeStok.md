@@ -442,6 +442,6 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Indication - VerificationStatus||-|M|
 |Indication - Comment||-|M|
 |Location|Orthodontiepraktijk Breekijzer B.V.|M (OrganizationName, Health Provider)|M|
-|Performer|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 
 [Terug naar boven](#testdossier3-xxx_vandestok)
