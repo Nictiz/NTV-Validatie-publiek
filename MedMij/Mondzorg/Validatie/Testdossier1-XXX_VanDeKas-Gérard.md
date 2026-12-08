@@ -168,36 +168,36 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |IdentificationNumber|506d2f7d-8f65-45e9-8329-267a4417461b (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PayerPerson - PayerName|Josie van de Kas-Gérard|M|M|
-|PayerPerson - BankInformation - BankName|ING|M|M|
-|PayerPerson - BankInformation - BankCode|INGBNL2A|M|M|
-|PayerPerson - BankInformation - AccountNumber|NL85INGB0001234567|M|M|
+|PayerPerson - BankInformation - BankName|Knab Bank|M|M|
+|PayerPerson - BankInformation - BankCode|KNABNL2H|M|M|
+|PayerPerson - BankInformation - AccountNumber|NL27KNAB0648795462|M|M|
 |InsuranceCompany - Insurance - StartDateTime||*Zie 4.2*|M|
 |InsuranceCompany - Insurance - EndDateTime||*Zie 4.2*|M|
 |InsuranceCompany - Insurance - InsuranceType||*Zie 4.2*|M|
 |InsuranceCompany - IdentificationNumber||*Zie 4.2*|M|
 |InsuranceCompany - OrganizationName||*Zie 4.2*|M|
 |InsuranceCompany - InsurantNumber||*Zie 4.2*|M|
-|AddressInformation - Street|De Doerak|M|M|
-|AddressInformation - HouseNumber|57|M|M|
-|AddressInformation - HouseNumberLetter|A|M|M|
+|AddressInformation - Street|Langeweg|M|M|
+|AddressInformation - HouseNumber|21|M|M|
+|AddressInformation - HouseNumberLetter||M|M|
 |AddressInformation - HouseNumberAddition||M|M|
-|AddressInformation - HouseNumberIndication||M|M|
-|AddressInformation - Postcode|6123 PP|M|M|
-|AddressInformation - PlaceOfResidence|Montferland|M|M|
+|AddressInformation - HouseNumberIndication|Bij (code 'by' from code system 'AanduidingBijHuisnummer')|M|M|
+|AddressInformation - Postcode|3343 LD|M|M|
+|AddressInformation - PlaceOfResidence|Hendrik-Ido-Ambacht|M|M|
 |AddressInformation - Municipality||M|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|M|M|
-|AddressInformation - AdditionalInformation||M|M|
+|AddressInformation - AdditionalInformation|Boven de Bakkerij|M|M|
 |AddressInformation - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|M|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345600|M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31600112233|M|M|
 |ContactInformation - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
 |ContactInformation - EmailAddresses - EmailAddress|<josie.vandekas-gerard@test.com>|M|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
 
-### 4.2 Payer: Zorgkantoor Noorderlicht
+### 4.2 Payer: Zorgkantoor Versaille
 
-|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|\
 |:--|:--|:--:|:--:|
 |IdentificationNumber|a42deef3-60b7-4223-9e64-b7bc0b6e3223 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -208,21 +208,21 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |InsuranceCompany - Insurance - StartDateTime|01-01-2025|M|M|
 |InsuranceCompany - Insurance - EndDateTime|01-01-2026|M|M|
 |InsuranceCompany - Insurance - InsuranceType|Basis (code 'B' from code system 'Verzekeringssoort')|M|M|
-|InsuranceCompany - IdentificationNumber|9901 (in identifier system 'UZOVI')|M|M|
-|InsuranceCompany - OrganizationName|Zorgkantoor Noorderlicht|M|M|
-|InsuranceCompany - InsurantNumber|12345678|M|M|
-|AddressInformation - Street|Kadeweg|M|M|
-|AddressInformation - HouseNumber|22|M|M|
+|InsuranceCompany - IdentificationNumber|1301 (in identifier system 'UZOVI')|M|M|
+|InsuranceCompany - OrganizationName|Zorgkantoor Versaille|M|M|
+|InsuranceCompany - InsurantNumber|12349978|M|M|
+|AddressInformation - Street|Groot Heiligland|M|M|
+|AddressInformation - HouseNumber|62|M|M|
 |AddressInformation - HouseNumberLetter||M|M|
 |AddressInformation - HouseNumberAddition||M|M|
 |AddressInformation - HouseNumberIndication||M|M|
-|AddressInformation - Postcode|9994 XX|M|M|
-|AddressInformation - PlaceOfResidence|Harlingen|M|M|
+|AddressInformation - Postcode|2011 ES|M|M|
+|AddressInformation - PlaceOfResidence|Haarlem|M|M|
 |AddressInformation - Municipality||M|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|M|M|
 |AddressInformation - AdditionalInformation||M|M|
 |AddressInformation - AddressType|Werkadres (code 'WP' from code system 'AddressUse')|M|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|0501234567|M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|0235555775|M|M|
 |ContactInformation - TelephoneNumbers - TelecomType||M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
