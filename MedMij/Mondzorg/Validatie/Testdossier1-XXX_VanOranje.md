@@ -16,11 +16,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [5.1 Treatment Objective: Gingivitis/tandvleesontsteking behandelen](#51-treatment-objective-gingivitistandvleesontsteking-behandelen)<br>
 [5.2 Treatment Objective: Cariës rechterbovenkies restaureren](#52-treatment-objective-cariës-rechterbovenkies-restaureren)<br>
 [6. MedMij Core: Health Professional 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-referentiedata)<br>
-[6.1 Health Professional: A.B.D.O. de Koning](#61-health-professional-abdo-de-koning)<br>
-[6.2 Health Professional: S. Vermeer](#62-health-professional-s-vermeer)<br>
+[6.1 Health Professional: T.A.N.D. de León](#61-health-professional-tand-de-león)<br>
+[6.2 Health Professional: S. Visser](#62-health-professional-s-visser)<br>
 [7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)](#7-medmij-core-healthcare-provider-referentiedata)<br>
-[7.1 Healthcare Provider: Mondzorgcentrum Lindenhof](#71-healthcare-provider-mondzorgcentrum-lindenhof)<br>
-[7.2 Healthcare Provider: Praktijklocatie Lindenhof](#72-healthcare-provider-praktijklocatie-lindenhof)<br>
+[7.1 Healthcare Provider: Dental care '64](#71-healthcare-provider-dental-care-64)<br>
+[7.2 Healthcare Provider: Praktijklocatie '64](#72-healthcare-provider-praktijklocatie-64)<br>
 [8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico)<br>
 [9. Verzamelen Mondzorg: Dental Fitness 1.0.0-rc2](#9-verzamelen-mondzorg-dental-fitness)<br>
 [10. Verzamelen Mondzorg: Mondhygiëne 1.0.0-rc2](#10-verzamelen-mondzorg-mondhygiëne)<br>
@@ -32,12 +32,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|bdabb6dc-a6be-4124-85c5-49bd385a9868 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|d93920a0-ca0a-4898-8d84-de812e167ec9 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|03-06-2025 09:05|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ASAScoreValue|ASA-score 1 (code '413495001' from code system 'SNOMED CT')|M|M|
-|Performer|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Geen relevante gezondheidsveranderingen sinds vorige keuring; patiënt is inzetbaar, geen medicatie of allergieën.|M|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
@@ -48,12 +48,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|3fd0d3e1-960d-4a05-8ab5-76adbc1ecdce (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|0fce290f-cbe1-42be-9647-3202102911c3 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Tandarts Periodiek Preventief Onderzoek|M|M|
-|ContactWith|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Location|Praktijklocatie Lindenhof|M (OrganizationName, Health Provider)|M|
+|ContactWith|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Praktijklocatie '64|M (OrganizationName, Health Provider)|M|
 |StartDateTime|20-05-2026 10:00|M|M|
 |EndDateTime|20-05-2026 11:00|M|M|
 |ContactReason - Problem||S|M|
@@ -67,12 +67,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|2ffbc4f2-95e8-4b98-a803-34386f4595e9 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|S (NameInformation & Speciality, Health Professional)|M|
+|IdentificationNumber|7cc43bc1-8af6-41ba-8309-bac964ab0a46 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|S (NameInformation & Speciality, Health Professional)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Tandarts Periodiek Preventief Onderzoek|M|M|
-|ContactWith|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Location|Praktijklocatie Lindenhof|M  (OrganizationName, Health Provider)|M|
+|ContactWith|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Praktijklocatie '64|M  (OrganizationName, Health Provider)|M|
 |StartDateTime|20-05-2025 10:00|M|M|
 |EndDateTime|20-05-2025 11:00|M|M|
 |ContactReason - Problem|Cariës rechterbovenkies|S|M|
@@ -165,7 +165,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|95f5850e-1bfd-4aad-b6dc-45beee67f185 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|506d2f7d-8f65-45e9-8329-267a4417461b (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PayerPerson - PayerName|Erik van Oranje|M|M|
 |PayerPerson - BankInformation - BankName|ING|M|M|
@@ -199,7 +199,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|b60e42e2-e133-4528-873c-292f0bb29093 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|a42deef3-60b7-4223-9e64-b7bc0b6e3223 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PayerPerson - PayerName||*Zie 4.1*|M|
 |PayerPerson - BankInformation - BankName||*Zie 4.1*|M|
@@ -237,8 +237,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|b9239217-7b5b-465b-a550-c3cabceb7983 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|d2c42a42-f050-4974-b921-b3336dc2ff7c (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|20-05-2025|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DesiredHealthcareResult|Gingivitis/tandvleesontsteking behandelen|M|M|
@@ -254,8 +254,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|ff0bf74b-fb91-4054-acdc-4359df96036f (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|1a56adb6-cb4c-465b-a8e3-1cc99de9f981 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|20-05-2025|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DesiredHealthcareResult|Cariës rechterbovenkies restaureren|M|M|
@@ -271,102 +271,102 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 6. MedMij Core: Health Professional (referentiedata)
 
-### 6.1 Health Professional: A.B.D.O. de Koning
+### 6.1 Health Professional: T.A.N.D. de León
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |HealthProfessionalIdentificationNumber|12070100 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
 |NameInformation - FirstNames||S|M|
-|NameInformation - Initials|A.B.D.O.|S|M|
+|NameInformation - Initials|T.A.N.D.|S|M|
 |NameInformation - GivenName||S|M|
 |NameInformation - NameUsage||S|M|
 |NameInformation - LastName - Prefix|de|S|M|
-|NameInformation - LastName - LastName|Koning|S|M|
+|NameInformation - LastName - LastName|León|S|M|
 |NameInformation - LastNamePartner - PartnerPrefix||S|M|
 |NameInformation - LastNamePartner - PartnerLastName||S|M|
 |NameInformation - Titles||S|M|
 |Speciality|Tandartsen, algemeen practicus (code '1200' from code system 'Vektis AGB-medische specialismen')|S|M|
 |Gender||-|M|
-|AddressInformation - Street|Simon Smitweg|-|M|
-|AddressInformation - HouseNumber|1|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - Street|Van Kijfhoekstraat|-|M|
+|AddressInformation - HouseNumber|146|-|M|
+|AddressInformation - HouseNumberLetter|bis|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|2353 GA|-|M|
-|AddressInformation - PlaceOfResidence|Leiderdorp|-|M|
+|AddressInformation - Postcode|3341 SN|-|M|
+|AddressInformation - PlaceOfResidence|Hendrik-Ido-Ambacht|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
 |AddressInformation - AddressType|Werkadres (code 'WP' from code system 'AddressUse')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345601|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31698765432|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
-|ContactInformation - EmailAddresses - EmailAddress|<dekoning@tandarts.nl>|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<deleon@dentalcare64.nl>|-|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Zakelijk e-mailadres (code 'WP' from code system 'AddressUse')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|-|M|
+|HealthcareProvider|Dental care '64|-|M|
 |HealthProfessionalRole||-|M|
 
-### 6.2 Health Professional: S. Vermeer
+### 6.2 Health Professional: S. Visser
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|HealthProfessionalIdentificationNumber|87001201 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
+|HealthProfessionalIdentificationNumber|12102677 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
 |NameInformation - FirstNames||S|M|
 |NameInformation - Initials|S.|S|M|
 |NameInformation - GivenName||S|M|
 |NameInformation - NameUsage||S|M|
 |NameInformation - LastName - Prefix||S|M|
-|NameInformation - LastName - LastName|Vermeer|S|M|
+|NameInformation - LastName - LastName|Visser|S|M|
 |NameInformation - LastNamePartner - PartnerPrefix||S|M|
 |NameInformation - LastNamePartner - PartnerLastName||S|M|
 |NameInformation - Titles||S|M|
 |Speciality|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|S|M|
 |Gender|Vrouw (code 'F' from code system 'AdministrativeGender')|-|M|
-|AddressInformation - Street|Simon Smitweg|-|M|
-|AddressInformation - HouseNumber|1|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - Street|Van Kijfhoekstraat|-|M|
+|AddressInformation - HouseNumber|146|-|M|
+|AddressInformation - HouseNumberLetter|bis|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|2353 GA|-|M|
-|AddressInformation - PlaceOfResidence|Leiderdorp|-|M|
+|AddressInformation - Postcode|3341 SN|-|M|
+|AddressInformation - PlaceOfResidence|Hendrik-Ido-Ambacht|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
 |AddressInformation - AddressType|Werkadres (code 'WP' from code system 'AddressUse')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345603|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31601268734|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
-|ContactInformation - EmailAddresses - EmailAddress|<vermeer@mondhygienist.nl>|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<visser@dentalcare64.nl>|-|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Zakelijk e-mailadres (code 'WP' from code system 'AddressUse')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|-|M|
+|HealthcareProvider|Dental care '64|-|M|
 |HealthProfessionalRole||-|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
 
 ## 7. MedMij Core: Healthcare Provider (referentiedata)
 
-### 7.1 Healthcare Provider: Mondzorgcentrum Lindenhof
+### 7.1 Healthcare Provider: Dental care '64
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|HealthcareProviderIdentificationNumber|12999001 (in identifier system 'Vektis AGB-zorgverlener tabel')|-|M|
-|OrganizationName|Mondzorgcentrum Lindenhof|M|M|
+|HealthcareProviderIdentificationNumber|12007338 (in identifier system 'Vektis AGB-zorgverlener tabel')|-|M|
+|OrganizationName|Dental Care '64|M|M|
 |DepartmentSpeciality|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345602|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
-|ContactInformation - EmailAddresses - EmailAddress|<info@lindenhof-mondzorg.nl>|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<contact@dentalcare64.nl>|-|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Zakelijk e-mailadres (code 'WP' from code system 'AddressUse')|-|M|
-|AddressInformation - Street|Meidoornlaan|-|M|
-|AddressInformation - HouseNumber|15|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - Street|Van Kijfhoekstraat|-|M|
+|AddressInformation - HouseNumber|146|-|M|
+|AddressInformation - HouseNumberLetter|bis|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|9991 XX|-|M|
-|AddressInformation - PlaceOfResidence|Leiderdorp|-|M|
+|AddressInformation - Postcode|3341 SN|-|M|
+|AddressInformation - PlaceOfResidence|Hendrik-Ido-Ambacht|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
@@ -375,26 +375,26 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |OrganizationLocation - LocationName||-|M|
 |OrganizationLocation - LocationNumber||-|M|
 
-### 7.2 Healthcare Provider: Praktijklocatie Lindenhof
+### 7.2 Healthcare Provider: Praktijklocatie '64
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |HealthcareProviderIdentificationNumber||-|M|
-|OrganizationName|Praktijklocatie Lindenhof|M|M|
+|OrganizationName|Praktijklocatie '64|M|M|
 |DepartmentSpeciality||-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|0881234567|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|0781234567|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
 |ContactInformation - EmailAddresses - EmailAddress||-|M|
 |ContactInformation - EmailAddresses - EmailAddressType||-|M|
-|AddressInformation - Street|Heideweg|-|M|
-|AddressInformation - HouseNumber|3|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - Street|Van Kijfhoekstraat|-|M|
+|AddressInformation - HouseNumber|146|-|M|
+|AddressInformation - HouseNumberLetter|bis|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|9992 XX|-|M|
-|AddressInformation - PlaceOfResidence|Leiderdorp|-|M|
+|AddressInformation - Postcode|3341 SN|-|M|
+|AddressInformation - PlaceOfResidence|Hendrik-Ido-Ambacht|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
@@ -409,12 +409,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|96a93ed3-7a65-4bf8-a656-ec975732f73e (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|66962541-3f96-4583-94ae-8596458a0f33 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|20-05-2025 10:30|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |CariesRiskValue|verhoogd (code '35105006' from code system 'SNOMED CT')|M|M|
-|Performer|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Advies: frequentie van suikerhoudende tussendoortjes beperken.|M|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
@@ -423,12 +423,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|3fd0d3e1-960d-4a05-8ab5-76adbc1ecdce (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|4620afb4-0c01-4715-b351-d7aabdd0ba10 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|20-05-2025 10:15|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DentalFitnessValue|klasse 2 (code '258393007' from code system 'SNOMED CT')|M|M|
-|Performer|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Actieve cariës en gingivitis; restauratieve behandeling gepland.|M|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
@@ -437,12 +437,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|cc98117d-988c-4d3a-990a-a831fe580d8a (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|12b92f41-ea63-4967-85b1-be1f944ff2e5 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|20-05-2025 10:45|M|M|
 |CareType|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |OralHygieneValue|slecht (code '556001' from code system 'SNOMED CT')|M|M|
-|Performer|S. Vermeer, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|S. Visser, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
@@ -451,12 +451,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|525c56a1-d0b7-4ee2-8825-32db8f8148e4 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|63437bbb-1be5-4abd-bb8f-da6fd2eb7242 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|20-05-2025 10:10|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ParafunctionalActivityValue|Overmatig knarsen bij stress|M|M|
-|Performer|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
@@ -465,12 +465,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|8fed8eb5-5353-4ae6-88dc-ab283ad0afb3 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|2f38f4ad-9d98-40cc-ba0b-1809c16f0a98 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|20-05-2025 10:05|M|M|
 |CareType|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
-|Performer|S. Vermeer, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|S. Visser, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne|M|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
@@ -479,8 +479,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|1c2c7df9-8a1f-4ef9-9bfd-3640f8e39ec1 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|f43b439a-6698-4b53-908d-2bd6ee4ce1b8 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Dental care '64|M (OrganizationName, Health Provider)|M|
 |StartDateTime|03-06-2025 09:00|M|M|
 |EndDateTime|03-06-2025 09:45|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -498,7 +498,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
 |Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
 |Indication - Comment|Actieve cariës vastgesteld tijdens periodiek preventief onderzoek. Restauratieve behandeling (éénvlaksvulling) en preventief advies besproken.|-|M|
-|Location|Praktijklocatie Lindenhof|M (OrganizationName, Health Provider)|M|
-|Performer|A.B.D.O. de Koning, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Praktijklocatie '64|M (OrganizationName, Health Provider)|M|
+|Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
 [Terug naar boven](#testdossier1-xxx_vanoranje)
