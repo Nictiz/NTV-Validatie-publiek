@@ -354,7 +354,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProviderIdentificationNumber|12007338 (in identifier system 'Vektis AGB-zorgverlener tabel')|-|M|
 |OrganizationName|Dental Care '64|M|M|
 |DepartmentSpeciality|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345602|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31786819000|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
@@ -382,7 +382,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProviderIdentificationNumber||-|M|
 |OrganizationName|Praktijklocatie '64|M|M|
 |DepartmentSpeciality||-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|0781234567|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31781234567|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|

@@ -21,11 +21,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [5.2 Treatment Objective: Verbeteren mondhygiëne en tandsteenreductie](#52-treatment-objective-verbeteren-mondhygiëne-en-tandsteenreductie)<br>
 [5.3 Treatment Objective: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen](#53-treatment-objective-gewenste-gezondheidstoestand-kan-kauwen-specifiek-doel-geen-probleem-met-kauwen)<br>
 [6. MedMij Core: Health Professional 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-referentiedata)<br>
-[6.1 Health Professional: D. de Ruiter](#61-health-professional-d-de-ruiter)<br>
-[6.2 Health Professional: S. Vermeer](#62-health-professional-s-vermeer)<br>
+[6.1 Health Professional: L. del Águila-de Vries](#61-health-professional-l-del-águila-de-vries)<br>
+[6.2 Health Professional: Z. Olifant](#62-health-professional-z-olifant)<br>
 [7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)](#7-medmij-core-healthcare-provider-referentiedata)<br>
-[7.1 Healthcare Provider: Mondzorgcentrum Lindenhof](#71-healthcare-provider-mondzorgcentrum-lindenhof)<br>
-[7.2 Healthcare Provider: Praktijklocatie Lindenhof](#72-healthcare-provider-praktijklocatie-lindenhof)<br>
+[7.1 Healthcare Provider: Kies en Keurig B.V.](#71-healthcare-provider-kies-en-keurig-bv)<br>
+[7.2 Healthcare Provider: Locatie Kies](#72-healthcare-provider-locatie-kies)<br>
 [8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico)<br>
 [8.1 Caries Risk: 11-02-2022](#81-caries-risk-11-02-2022)<br>
 [8.2 Caries Risk: 11-04-2022](#82-caries-risk-11-04-2022)<br>
@@ -57,31 +57,31 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|96da11cb-5072-4365-9ff2-9133ab95904e (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|14f9432e-1452-447e-9b2f-4504443cab82 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-02-2022 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ASAScoreValue|ASA-score 2 (code '413496000' from code system 'SNOMED CT')|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie Cetirizine|M|M|
 
 ### 1.2 ASA-score: 11-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|d290cecc-5e93-4e71-939f-7cf60f52ab1b (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|5caaa5c3-c199-4b43-b3b2-86892d79adfb (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-04-2022 09:15|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ASAScoreValue|ASA-score 3 (code '413497009' from code system 'SNOMED CT')|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Acute luchtwegklachten bij hooikoorts; rookt nog; Cetirizine onvoldoende werkzaam. Extra voorzichtigheid bij lokale anesthesie.|M|M|
 
 ### 1.3 ASA-score: 01-01-2015
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|ce68e627-ef88-411d-9401-d7f6fd751c34 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|29dd743a-95e1-4d3f-aa95-eb3bb03458bf (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|01-01-2015|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -97,12 +97,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|8f52785b-73e4-432d-9732-812c458da947 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|3ea6b879-f3da-4c99-9a65-819e8a2e09a2 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Second opinion|M|M|
-|ContactWith|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Location|Praktijklocatie Lindenhof|M  (OrganizationName, Health Provider)|M|
+|ContactWith|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Locatie Kies|M  (OrganizationName, Health Provider)|M|
 |StartDateTime|22-07-2023 09:00|M|M|
 |EndDateTime|22-07-2023 09:30|M|M|
 |ContactReason - Problem|Cariës rechterkies|S|M|
@@ -116,12 +116,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|522c2105-1c1a-4457-af16-108fca6930f3 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|2fde916a-b3cb-421c-874f-7334fea28bc4 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Periodiek preventief onderzoek|M|M|
-|ContactWith|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Location|Praktijklocatie Lindenhof|M  (OrganizationName, Health Provider)|M|
+|ContactWith|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Locatie Kies|M  (OrganizationName, Health Provider)|M|
 |StartDateTime|11-02-2022 10:00|M|M|
 |EndDateTime|11-02-2022 11:00|M|M|
 |ContactReason - Problem||S|M|
@@ -135,12 +135,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|78527342-6a1c-4a33-a3c8-3b33a8a6051a (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|9cacce99-b2a4-4cf7-a23c-cdeda2fbbd22 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Restauratieve behandeling|M|M|
 |ContactWith||S (NameInformation & Speciality, Health Professional)|M|
-|Location|Praktijklocatie Lindenhof|M  (OrganizationName, Health Provider)|M|
+|Location|Locatie Kies|M  (OrganizationName, Health Provider)|M|
 |StartDateTime||M|M|
 |EndDateTime||M|M|
 |ContactReason - Problem||S|M|
@@ -232,7 +232,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|93578ded-469a-4b02-9835-88f949f04b32 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|ebf2aef1-5a41-4978-88b0-e7dfb8a6de4f (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PayerPerson - PayerName|Anita Jansen-van Dijk|M|M|
 |PayerPerson - BankInformation - BankName|RABO|M|M|
@@ -266,7 +266,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|d8000838-3aa4-4afc-8db7-e16ba12a67d9 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|a16cb97c-da9c-4939-9312-f020f47f36e3 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PayerPerson - PayerName||*Zie 4.1*|M|
 |PayerPerson - BankInformation - BankName||*Zie 4.1*|M|
@@ -304,7 +304,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|dcc5a61e-c302-4aa3-acc3-837c0edb8882 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|7e1ea19e-f80b-4db0-9e0d-011355ab97e1 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime||M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -336,7 +336,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|7ea2de10-5d3f-4d7a-a4e5-1eb786ff212c (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|6c6309be-5b22-4cc9-939a-84bba70115fd (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime||M|M|
 |CareType|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -353,7 +353,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|fa269297-4e4b-44b7-bff2-a83530298981 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|7a0cc6ac-85d3-46c0-8a38-a9221bbc90b0 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime||M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -370,29 +370,29 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 6. MedMij Core: Health Professional (referentiedata)
 
-### 6.1 Health Professional: D. de Ruiter
+### 6.1 Health Professional: L. del Águila-de Vries
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|HealthProfessionalIdentificationNumber|12101002 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
+|HealthProfessionalIdentificationNumber|12301599 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
 |NameInformation - FirstNames||S|M|
-|NameInformation - Initials|D.|S|M|
+|NameInformation - Initials|L.|S|M|
 |NameInformation - GivenName||S|M|
-|NameInformation - NameUsage||S|M|
+|NameInformation - NameUsage|Geslachtsnaam partner gevolgd door eigen geslachtsnaam (code 'NL3' from code system 'NaamGebruik')|S|M|
 |NameInformation - LastName - Prefix|de|S|M|
-|NameInformation - LastName - LastName|Ruiter|S|M|
-|NameInformation - LastNamePartner - PartnerPrefix||S|M|
-|NameInformation - LastNamePartner - PartnerLastName||S|M|
+|NameInformation - LastName - LastName|Vries|S|M|
+|NameInformation - LastNamePartner - PartnerPrefix|del|S|M|
+|NameInformation - LastNamePartner - PartnerLastName|Águila|S|M|
 |NameInformation - Titles||S|M|
 |Speciality|Tandartsen, algemeen practicus (code '1200' from code system 'Vektis AGB-medische specialismen')|S|M|
 |Gender||-|M|
-|AddressInformation - Street|Simon Smitweg|-|M|
+|AddressInformation - Street|Zeisterweg|-|M|
 |AddressInformation - HouseNumber|1|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - HouseNumberLetter|a|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|2353 GA|-|M|
-|AddressInformation - PlaceOfResidence|Leiderdorp|-|M|
+|AddressInformation - Postcode|3984 NH|-|M|
+|AddressInformation - PlaceOfResidence|Odijk|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
@@ -401,75 +401,71 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
-|ContactInformation - EmailAddresses - EmailAddress|<deruiter@tandarts.nl>|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<lieke.delaguila-devries@kiesenkeurig.nl>|-|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Zakelijk e-mailadres (code 'WP' from code system 'AddressUse')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|-|M|
 |HealthProfessionalRole||-|M|
 
-### 6.2 Health Professional: S. Vermeer
+### 6.2 Health Professional: Z. Olifant
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|HealthProfessionalIdentificationNumber|87001201 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
+|HealthProfessionalIdentificationNumber|87003259 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
 |NameInformation - FirstNames||S|M|
-|NameInformation - Initials|S.|S|M|
+|NameInformation - Initials|Z.|S|M|
 |NameInformation - GivenName||S|M|
 |NameInformation - NameUsage||S|M|
 |NameInformation - LastName - Prefix||S|M|
-|NameInformation - LastName - LastName|Vermeer|S|M|
+|NameInformation - LastName - LastName|Olifant|S|M|
 |NameInformation - LastNamePartner - PartnerPrefix||S|M|
 |NameInformation - LastNamePartner - PartnerLastName||S|M|
 |NameInformation - Titles||S|M|
 |Speciality|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|S|M|
-|Gender|Vrouw (code 'F' from code system 'AdministrativeGender')|-|M|
-|AddressInformation - Street|Simon Smitweg|-|M|
+|Gender|Man (code 'M' from code system 'AdministrativeGender')|-|M|
+|AddressInformation - Street|Zeisterweg|-|M|
 |AddressInformation - HouseNumber|1|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - HouseNumberLetter|a|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|2353 GA|-|M|
-|AddressInformation - PlaceOfResidence|Leiderdorp|-|M|
+|AddressInformation - Postcode|3984 NH|-|M|
+|AddressInformation - PlaceOfResidence|Odijk|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
 |AddressInformation - AddressType|Werkadres (code 'WP' from code system 'AddressUse')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345603|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345443|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
-|ContactInformation - EmailAddresses - EmailAddress|<vermeer@mondhygienist.nl>|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<zayd.olifant@kiesenkeurig.nl>|-|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Zakelijk e-mailadres (code 'WP' from code system 'AddressUse')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|-|M|
 |HealthProfessionalRole||-|M|
 
 [Terug naar boven](#testdossier2-xxx_jansen-vandijk)
 
 ## 7. MedMij Core: Healthcare Provider (referentiedata)
 
-### 7.1 Healthcare Provider: Mondzorgcentrum Lindenhof
-
-https://www.vektis.nl/agb-register/onderneming-12007125 <- veel zorgverleners
-https://www.vektis.nl/agb-register/onderneming-38380616 <- veel zorgverleners + diakrieten
-https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
+### 7.1 Healthcare Provider: Kies en Keurig B.V.
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|HealthcareProviderIdentificationNumber|12999001 (in identifier system 'Vektis AGB-zorgverlener tabel')|-|M|
-|OrganizationName|Mondzorgcentrum Lindenhof|M|M|
+|HealthcareProviderIdentificationNumber|38380716 (in identifier system 'Vektis AGB-zorgverlener tabel')|-|M|
+|OrganizationName|Kies en Keurig B.V.|M|M|
 |DepartmentSpeciality|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345602|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31306562727|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
-|ContactInformation - EmailAddresses - EmailAddress|<info@lindenhof-mondzorg.nl>|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<info@kies-en-keurig.nl>|-|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Zakelijk e-mailadres (code 'WP' from code system 'AddressUse')|-|M|
-|AddressInformation - Street|Meidoornlaan|-|M|
-|AddressInformation - HouseNumber|15|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - Street|Zeisterweg|-|M|
+|AddressInformation - HouseNumber|1|-|M|
+|AddressInformation - HouseNumberLetter|a|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|9991 XX|-|M|
-|AddressInformation - PlaceOfResidence|Leiderdorp|-|M|
+|AddressInformation - Postcode|3984 NH|-|M|
+|AddressInformation - PlaceOfResidence|Odijk|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
@@ -478,26 +474,26 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 |OrganizationLocation - LocationName||-|M|
 |OrganizationLocation - LocationNumber||-|M|
 
-### 7.2 Healthcare Provider: Praktijklocatie Lindenhof
+### 7.2 Healthcare Provider: Locatie Kies
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |HealthcareProviderIdentificationNumber||-|M|
-|OrganizationName|Praktijklocatie Lindenhof|M|M|
+|OrganizationName|Locatie Kies|M|M|
 |DepartmentSpeciality||-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|0881234567|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31306562727|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
 |ContactInformation - EmailAddresses - EmailAddress||-|M|
 |ContactInformation - EmailAddresses - EmailAddressType||-|M|
-|AddressInformation - Street|Heideweg|-|M|
-|AddressInformation - HouseNumber|3|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - Street|Zeisterweg|-|M|
+|AddressInformation - HouseNumber|1|-|M|
+|AddressInformation - HouseNumberLetter|a|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|9992 XX|-|M|
-|AddressInformation - PlaceOfResidence|Leiderdorp|-|M|
+|AddressInformation - Postcode|3984 NH|-|M|
+|AddressInformation - PlaceOfResidence|Odijk|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
@@ -514,31 +510,31 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|be5ba489-3d8c-4ece-8ebf-88fcc5ae09af (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|57ab56d4-d5a0-4238-bc67-86605766e4f7 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-02-2022 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |CariesRiskValue|verhoogd (code '35105006' from code system 'SNOMED CT')|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Advies: inname van vruchtensap beperken en niet direct na consumptie poetsen.|M|M|
 
 ### 8.2 Caries Risk: 11-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|2d06eb52-b810-4cf9-9a75-8392c9bcec41 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|122f908d-8503-4192-a60c-c49be9e5ddc3 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-04-2022 09:20|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |CariesRiskValue|hoog (code '75540009' from code system 'SNOMED CT')|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Actieve cariës rechterkies en aanhoudend hoog suikergebruik; restauratie vandaag uitgevoerd.|M|M|
 
 ### 8.3 Caries Risk: 01-01-2015
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|6c0b26c3-a839-4193-a291-bda5c7ebe52b (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|becf28ef-fedb-4f18-889c-3cb62e8cf0d3 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|01-01-2015|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -554,31 +550,31 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|272ca4a8-7fab-446b-95b8-238dd74a9839 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|090df8b9-5ed6-41d7-a850-82eef343bb60 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-02-2022 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DentalFitnessValue|klasse 3 (code '258394001' from code system 'SNOMED CT')|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Actieve cariës en slechte mondhygiëne met aanhoudende klachten; onbehandeld waarschijnlijk noodgeval binnen 12 maanden.|M|M|
 
 ### 9.2 Dental Fitness: 11-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|9516c611-005c-46a6-a6d1-c5540f9453c2 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|f044d7be-ce3a-449a-a3a3-70de185536c7 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-04-2022 09:25|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DentalFitnessValue|klasse 2 (code '258393007' from code system 'SNOMED CT')|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Cariës rechterkies gerestaureerd; mondhygiëne nog matig, geen acute dreiging meer.|M|M|
 
 ### 9.3 Dental Fitness: 01-01-2015
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|bab1ae05-c5e2-4e50-9fc3-973f07118a60 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|6217c640-3abc-4ac2-a1bd-1187356ef321 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|01-01-2015|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -594,31 +590,31 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|83c98e03-c33f-4b68-881b-e4e2fdf437d1 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|3ab05e2a-7a6b-4986-b812-79e0dc9e4f33 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-02-2022 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |OralHygieneValue|zeer slecht (code '1336219002' from code system 'SNOMED CT')|M|M|
-|Performer|S. Vermeer, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|Z. Olifant, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Veel tandsteen aanwezig|M|M|
 
 ### 10.2 Oral Hygiene: 11-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|5163d496-5eaf-4224-8987-e5b933539da9 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|b9579f87-9949-4c66-9e53-0a38a61c0fad (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-04-2022 09:30|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |OralHygieneValue|slecht (code '556001' from code system 'SNOMED CT')|M|M|
-|Performer|S. Vermeer, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|Z. Olifant, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Tandsteen deels gereduceerd na instructie; plaque buccaal nog aanwezig.|M|M|
 
 ### 10.3 Oral Hygiene: 01-01-2015
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|9f4eebd9-f643-4bd8-b9c2-29675d95bc4f (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|94e74f10-9783-458c-9ad9-11ed4a95e615 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|01-01-2015|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -634,31 +630,31 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|b26b3637-88b8-4d30-b79b-73a1e90149ee (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|35b5541a-f39c-4a0f-8c1b-11b6c5ecc7a4 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-02-2022 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ParafunctionalActivityValue|Knarsen 's nachts|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Patiënt meldt ochtendklachten in de kaakspieren; mogelijk bijdragend aan klachten rechterkies.|M|M|
 
 ### 11.2 Parafunctional Activity: 11-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|a2b16d77-1c8f-4fba-a8cb-226ef664e756 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|78c0bbdd-6dc8-47e0-a315-d6e18319a701 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-04-2022 09:35|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ParafunctionalActivityValue|Kaken klemmen overdag|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Naast nachtelijk knarsen ook overdag klemmen bij spanning; aandachtspunt na restauratie.|M|M|
 
 ### 11.3 Parafunctional Activity: 01-01-2015
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|99415cf2-a501-45e0-b33a-c916a25c3c3d (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|da6ff6af-2f84-4483-b6f6-aa9994d183dd (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|01-01-2015|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -674,31 +670,31 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|257b3fa7-c547-4e3f-bdfd-19a1e5eab686 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|af0aa4ae-abdb-4969-a15f-6dbcc8100271 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-02-2022 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter = mogelijk in orde (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Paro-preventietraject|M|M|
 
 ### 12.2 Periodic Periodontal Screening Score: 11-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|eec9bfb6-6605-457d-8e46-3a19d4b9c3d5 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M  (OrganizationName, Health Provider)|M|
+|IdentificationNumber|e779fb86-a790-40b2-b5e1-40cbf7355942 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|11-04-2022 09:40|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PeriodicPeriodontalScreeningScoreValue|Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Locale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering.|M|M|
 
 ### 12.3 Periodic Periodontal Screening Score: 01-01-2015
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|128a1416-ec48-4157-a7e7-8411f9cf2673 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|41108dc9-af10-40b0-80a7-1fe2c6d46d32 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime|01-01-2015|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -714,8 +710,8 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|2ad51faf-fe53-4b12-b58d-0f7dc46860f9 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|d9f6e136-12e5-4ebe-b1c4-cc2cc06e371b (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
 |StartDateTime|11-02-2022|M|M|
 |EndDateTime||M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -733,15 +729,15 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 |Indication - ProblemStatus||-|M|
 |Indication - VerificationStatus||-|M|
 |Indication - Comment||-|M|
-|Location|Praktijklocatie Lindenhof|M (OrganizationName, Health Provider)|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Locatie Kies|M (OrganizationName, Health Provider)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
 ### 13.2 Procedure: Eénvlaksvulling composiet
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|d3be0dd5-79a9-435f-a9b5-54d676a18efc (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|32267bc7-82ce-4263-90f1-2e1c6394b767 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
 |StartDateTime|11-04-2022 09:00|M|M|
 |EndDateTime|11-04-2022 09:45|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -759,15 +755,15 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 |Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
 |Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
 |Indication - Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.|-|M|
-|Location|Praktijklocatie Lindenhof|M (OrganizationName, Health Provider)|M|
-|Performer|D. de Ruiter, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Locatie Kies|M (OrganizationName, Health Provider)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
 ### 13.3 Procedure: Gebitsreiniging
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|db0ef50b-af32-4b6a-9286-4f21b94fc790 (in identifier system '<https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Mondzorgcentrum Lindenhof|M (OrganizationName, Health Provider)|M|
+|IdentificationNumber|bf5f4a8b-a045-4b94-a059-f06bb6bc9a98 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
 |StartDateTime||M|M|
 |EndDateTime||M|M|
 |ProcedureType|Gebitsreiniging (code 'M01' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
@@ -785,6 +781,6 @@ https://www.vektis.nl/agb-register/onderneming-12009650 <- diacrieten
 |Indication - VerificationStatus||-|M|
 |Indication - Comment||-|M|
 |Location||M (OrganizationName, Health Provider)|M|
-|Performer|S. Vermeer, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|Z. Olifant, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 
 [Terug naar boven](#testdossier2-xxx_jansen-vandijk)
