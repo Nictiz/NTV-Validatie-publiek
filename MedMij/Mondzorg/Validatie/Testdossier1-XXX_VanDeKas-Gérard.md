@@ -1,4 +1,4 @@
-# Testdossier1-XXX_VanOranje
+# Testdossier1-XXX_VanDeKas-Gérard
 
 Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-1?version=1.0.0-rc.2)
 
@@ -7,10 +7,10 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [2.1 Encounter: 20-05-2026](#21-encounter-20-05-2026)<br>
 [2.2 Encounter: 20-05-2025](#22-encounter-20-05-2025)<br>
 [3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt)<br>
-[3.1 Patiënt: Erik van Oranje](#31-patiënt-erik-van-oranje)<br>
-[3.2 Contactpersoon: Leo Jansen](#32-contactpersoon-leo-jansen)<br>
+[3.1 Patiënt: Josie van de Kas-Gérard](#31-patiënt-josie-van-de-kas-gérard)<br>
+[3.2 Contactpersoon: Karel van de Kas](#32-contactpersoon-karel-van-de-kas)<br>
 [4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler)<br>
-[4.1 Payer: Erik van Oranje](#41-payer-erik-van-oranje)<br>
+[4.1 Payer: Josie van de Kas-Gérard](#41-payer-josie-van-de-kas-gérard)<br>
 [4.2 Payer: Zorgkantoor Noorderlicht](#42-payer-zorgkantoor-noorderlicht)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Gingivitis/tandvleesontsteking behandelen](#51-treatment-objective-gingivitistandvleesontsteking-behandelen)<br>
@@ -40,7 +40,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Geen relevante gezondheidsveranderingen sinds vorige keuring; patiënt is inzetbaar, geen medicatie of allergieën.|M|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 2. MedMij Core: Contact
 
@@ -82,92 +82,92 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Origin|Eigen woonomgeving (code '264362003' from code system 'SNOMED CT')|-|M|
 |Destination||-|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 3. MedMij Core: Patiënt
 
-### 3.1 Patiënt: Erik van Oranje
+### 3.1 Patiënt: Josie van de Kas-Gérard
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|Name Information - FirstNames|Erik|M|M|
-|Name Information - Initials||M|M|
-|Name Information - GivenName|Erik|M|M|
-|Name Information - NameUsage|Eigen geslachtsnaam (code 'NL1' from code system 'NaamGebruik')|M|M|
-|Name Information - LastName - Prefix|van|M|M|
-|Name Information - LastName - LastName|Oranje|M|M|
-|Name Information - LastNamePartner - PartnerPrefix||M|M|
-|Name Information - LastNamePartner - PartnerLastName||M|M|
+|Name Information - FirstNames|Joséphine|M|M|
+|Name Information - Initials|J.A.|M|M|
+|Name Information - GivenName|Josie|M|M|
+|Name Information - NameUsage|Geslachtsnaam partner gevolgd door eigen geslachtsnaam (code 'NL3' from code system 'NaamGebruik')|M|M|
+|Name Information - LastName - Prefix||M|M|
+|Name Information - LastName - LastName|Gérard|M|M|
+|Name Information - LastNamePartner - PartnerPrefix|van de|M|M|
+|Name Information - LastNamePartner - PartnerLastName|Kas|M|M|
 |Name Information - Titles||M|M|
-|Address Information - Street|De Doerak|-|M|
-|Address Information - HouseNumber|57|-|M|
-|Address Information - HouseNumberLetter|A|-|M|
+|Address Information - Street|Langeweg|-|M|
+|Address Information - HouseNumber|21|-|M|
+|Address Information - HouseNumberLetter||-|M|
 |Address Information - HouseNumberAddition||-|M|
-|Address Information - HouseNumberIndication||-|M|
-|Address Information - Postcode|6123 PP|-|M|
-|Address Information - PlaceOfResidence|Montferland|-|M|
+|Address Information - HouseNumberIndication|Bij (code 'by' from code system 'AanduidingBijHuisnummer')|-|M|
+|Address Information - Postcode|3343 LD|-|M|
+|Address Information - PlaceOfResidence|Hendrik-Ido-Ambacht|-|M|
 |Address Information - Municipality||-|M|
 |Address Information - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
-|Address Information - AdditionalInformation||-|M|
+|Address Information - AdditionalInformation|Boven de bakkerij|-|M|
 |Address Information - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|-|M|
-|Contact Information - TelephoneNumbers - TelephoneNumber|+31612345600|M|M|
+|Contact Information - TelephoneNumbers - TelephoneNumber|+31600112233|M|M|
 |Contact Information - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
 |Contact Information - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |Contact Information - TelephoneNumbers - Comment||M|M|
-|Contact Information - EmailAddresses - EmailAddress|<erikvanoranje@test.com>|M|M|
+|Contact Information - EmailAddresses - EmailAddress|<josie.vandekas-gerard@test.com>|M|M|
 |Contact Information - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
-|PatientIdentificationNumber|999998286 (in identifier system 'Burgerservicenummer')|M|M|
-|DateOfBirth|02-08-1991|M|M|
+|PatientIdentificationNumber|220284234 (in identifier system 'Burgerservicenummer')|M|M|
+|DateOfBirth|08-02-1979|M|M|
 |Gender|Man (code 'M' from code system 'AdministrativeGender')|-|M|
 |MultipleBirthIndicator||-|M|
 |DeathIndicator|Nee|-|M|
 |DateOfDeath||-|M|
 
-### 3.2 Contactpersoon: Leo Jansen
+### 3.2 Contactpersoon: Karel van de Kas
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|Name Information - FirstNames|Leo|M|M|
-|Name Information - Initials||M|M|
+|Name Information - FirstNames|Karel|M|M|
+|Name Information - Initials|K.A.S.|M|M|
 |Name Information - GivenName||M|M|
-|Name Information - NameUsage|Eigen geslachtsnaam gevolgd door geslachtsnaam partner (code 'NL4' from code system 'NaamGebruik')|M|M|
-|Name Information - LastName - Prefix||M|M|
-|Name Information - LastName - LastName|Jansen|M|M|
-|Name Information - LastNamePartner - PartnerPrefix|van der|M|M|
-|Name Information - LastNamePartner - PartnerLastName|Heide|M|M|
+|Name Information - NameUsage|Eigen geslachtsnaam (code 'NL1' from code system 'NaamGebruik')|M|M|
+|Name Information - LastName - Prefix|van de|M|M|
+|Name Information - LastName - LastName|Kas|M|M|
+|Name Information - LastNamePartner - PartnerPrefix||M|M|
+|Name Information - LastNamePartner - PartnerLastName||M|M|
 |Name Information - Titles|MSc|M|M|
-|Address Information - Street|Kerkstraat|-|M|
-|Address Information - HouseNumber|12|-|M|
-|Address Information - HouseNumberLetter|B|-|M|
+|Address Information - Street|Langeweg|-|M|
+|Address Information - HouseNumber|21|-|M|
+|Address Information - HouseNumberLetter||-|M|
 |Address Information - HouseNumberAddition||-|M|
 |Address Information - HouseNumberIndication|Bij (code 'by' from code system 'AanduidingBijHuisnummer')|-|M|
-|Address Information - Postcode|6942 AB|-|M|
-|Address Information - PlaceOfResidence|Didam|-|M|
-|Address Information - Municipality|Montferland|-|M|
+|Address Information - Postcode|3343 LD|-|M|
+|Address Information - PlaceOfResidence|Hendrik-Ido-Ambacht|-|M|
+|Address Information - Municipality||-|M|
 |Address Information - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
-|Address Information - AdditionalInformation|boven de bakkerij|-|M|
+|Address Information - AdditionalInformation|Boven de bakkerij|-|M|
 |Address Information - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|-|M|
-|Contact Information - TelephoneNumbers - TelephoneNumber|+31612345611|M|M|
+|Contact Information - TelephoneNumbers - TelephoneNumber|+31611112222|M|M|
 |Contact Information - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
 |Contact Information - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |Contact Information - TelephoneNumbers - Comment|Bereikbaar op werkdagen tussen 9.00 en 17.00 uur|M|M|
-|Contact Information - EmailAddresses - EmailAddress|<leojansen@test.com>|M|M|
+|Contact Information - EmailAddresses - EmailAddress|<karel.vandekas@yohoo.com>|M|M|
 |Contact Information - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
 |Role|Eerste relatie/contactpersoon (code '01' from code system 'COD472-VEKT')-|-|M|
 |Role|Mantelzorger (code '100001' from code system 'ExtraRolcodes')|-|M|
 |Relationship||-|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 4. MedMij Core: Betaler
 
-### 4.1 Payer: Erik van Oranje
+### 4.1 Payer: Josie van de Kas-Gérard
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|506d2f7d-8f65-45e9-8329-267a4417461b (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|PayerPerson - PayerName|Erik van Oranje|M|M|
+|PayerPerson - PayerName|Josie van de Kas-Gérard|M|M|
 |PayerPerson - BankInformation - BankName|ING|M|M|
 |PayerPerson - BankInformation - BankCode|INGBNL2A|M|M|
 |PayerPerson - BankInformation - AccountNumber|NL85INGB0001234567|M|M|
@@ -192,7 +192,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
-|ContactInformation - EmailAddresses - EmailAddress|<erikvanoranje@test.com>|M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<josie.vandekas-gerard@test.com>|M|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
 
 ### 4.2 Payer: Zorgkantoor Noorderlicht
@@ -229,7 +229,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - EmailAddresses - EmailAddress||M|M|
 |ContactInformation - EmailAddresses - EmailAddressType||M|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 5. MedMij Core: Behandeldoel
 
@@ -267,7 +267,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Problem||S|M|
 |Priority|Hoge prioriteit (code 'high-priority' from code system 'GoalPriority')|C|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 6. MedMij Core: Health Professional (referentiedata)
 
@@ -343,7 +343,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider|Dental care '64|-|M|
 |HealthProfessionalRole||-|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 7. MedMij Core: Healthcare Provider (referentiedata)
 
@@ -403,7 +403,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |OrganizationLocation - LocationName||-|M|
 |OrganizationLocation - LocationNumber||-|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 8. Verzamelen Mondzorg: Cariësrisico
 
@@ -417,7 +417,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Advies: frequentie van suikerhoudende tussendoortjes beperken.|M|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 9. Verzamelen Mondzorg: Dental Fitness
 
@@ -431,7 +431,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Actieve cariës en gingivitis; restauratieve behandeling gepland.|M|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 10. Verzamelen Mondzorg: Mondhygiëne
 
@@ -445,7 +445,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|S. Visser, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 11. Verzamelen Mondzorg: Parafunctionele activiteit
 
@@ -459,7 +459,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score
 
@@ -473,7 +473,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|S. Visser, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne|M|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 13. Verzamelen Mondzorg: Verrichting
 
@@ -501,4 +501,4 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Location|Praktijklocatie '64|M (OrganizationName, Health Provider)|M|
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
-[Terug naar boven](#testdossier1-xxx_vanoranje)
+[Terug naar boven](#testdossier1-xxx_vandekas-gérard)
