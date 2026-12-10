@@ -11,7 +11,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [3.2 Contactpersoon: Karel van de Kas](#32-contactpersoon-karel-van-de-kas)<br>
 [4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler)<br>
 [4.1 Payer: Josie van de Kas-Gérard](#41-payer-josie-van-de-kas-gérard)<br>
-[4.2 Payer: Zorgkantoor Noorderlicht](#42-payer-zorgkantoor-noorderlicht)<br>
+[4.2 Payer: Zorgkantoor Versaille](#42-payer-zorgkantoor-versaille)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Gingivitis/tandvleesontsteking behandelen](#51-treatment-objective-gingivitistandvleesontsteking-behandelen)<br>
 [5.2 Treatment Objective: Cariës rechterbovenkies restaureren](#52-treatment-objective-cariës-rechterbovenkies-restaureren)<br>
@@ -197,7 +197,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ### 4.2 Payer: Zorgkantoor Versaille
 
-|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|\
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|a42deef3-60b7-4223-9e64-b7bc0b6e3223 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
