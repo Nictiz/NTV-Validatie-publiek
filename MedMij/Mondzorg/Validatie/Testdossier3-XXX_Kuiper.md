@@ -1,15 +1,15 @@
-# Testdossier3-XXX_vandeStok
+# Testdossier3-XXX_Kuiper
 
 Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-3?version=1.0.0-rc.2)
 
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
 [2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact)<br>
 [3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt)<br>
-[3.1 Patiënt: Beer van de stok](#31-patiënt-beer-van-de-stok)<br>
-[3.2 Contactpersoon: Piet Klaas](#32-contactpersoon-piet-klaas)<br>
+[3.1 Patiënt: Sam Kuiper](#31-patiënt-sam-kuiper)<br>
+[3.2 Contactpersoon: Tineke Kuiper](#32-contactpersoon-tineke-kuiper)<br>
 [4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler)<br>
-[4.1 Payer: Berend van de Stok](#41-payer-berend-van-de-stok)<br>
-[4.2 Payer: Verzekeraar Helderzicht](#42-payer-verzekeraar-helderzicht)<br>
+[4.1 Payer: Sam Kuiper](#41-payer-sam-kuiper)<br>
+[4.2 Payer: Verzekeraar Levenslang](#42-payer-verzekeraar-levenslang)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Trekken snijtand linksboven](#51-treatment-objective-trekken-snijtand-linksboven)<br>
 [5.2 Treatment Objective: Wortelpuntoperatie (apexresectie)](#52-treatment-objective-wortelpuntoperatie-apexresectie)<br>
@@ -35,7 +35,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Allergisch voor gluten, heeft nierziekte en bloedarmoede|M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 2. MedMij Core: Contact
 
@@ -56,119 +56,119 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Origin||-|M|
 |Destination||-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 3. MedMij Core: Patiënt
 
-### 3.1 Patiënt: Beer van de stok
+### 3.1 Patiënt: Sam Kuiper
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|NameInformation - FirstNames|Berend|M|M|
+|NameInformation - FirstNames|Samantha|M|M|
 |NameInformation - Initials||M|M|
-|NameInformation - GivenName|Beer|M|M|
+|NameInformation - GivenName|Sam|M|M|
 |NameInformation - NameUsage||M|M|
-|NameInformation - LastName - Prefix|van de|M|M|
-|NameInformation - LastName - LastName|Stok|M|M|
+|NameInformation - LastName - Prefix||M|M|
+|NameInformation - LastName - LastName|Kuiper|M|M|
 |NameInformation - LastNamePartner - PartnerPrefix||M|M|
 |NameInformation - LastNamePartner - PartnerLastName||M|M|
 |NameInformation - Titles||M|M|
-|AddressInformation - Street|Bloemstraat|-|M|
-|AddressInformation - HouseNumber|25|-|M|
+|AddressInformation - Street|Molendijk|-|M|
+|AddressInformation - HouseNumber|6|-|M|
 |AddressInformation - HouseNumberLetter||-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|5678 BB|-|M|
-|AddressInformation - PlaceOfResidence|Bergen op Zoom|-|M|
+|AddressInformation - Postcode|6107 AA|-|M|
+|AddressInformation - PlaceOfResidence|Stevensweert|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
 |AddressInformation - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31687654321|M|M|
-|ContactInformation - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31475987635|M|M|
+|ContactInformation - TelephoneNumbers - TelecomType||M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
-|ContactInformation - EmailAddresses - EmailAddress|<berendvandestok@gmail.com>|M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<s.kuiper@yahoo.com>|M|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
-|PatientIdentificationNumber|999998304 (in identifier system 'Burgerservicenummer')|M|M|
-|DateOfBirth|04-05-1980|M|M|
-|Gender|Man (code 'M' from code system 'AdministrativeGender')|-|M|
-|MultipleBirthIndicator||-|M|
+|PatientIdentificationNumber|999991772 (in identifier system 'Burgerservicenummer')|M|M|
+|DateOfBirth|11-11-2011|M|M|
+|Gender|Other (code 'O' from code system 'AdministrativeGender')|-|M|
+|MultipleBirthIndicator|Ja|-|M|
 |DeathIndicator|Nee|-|M|
 |DateOfDeath||-|M|
 
-### 3.2 Contactpersoon: Piet Klaas
+### 3.2 Contactpersoon: Tineke Kuiper
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|NameInformation - FirstNames|Piet|M|M|
+|NameInformation - FirstNames|Tineke|M|M|
 |NameInformation - Initials||M|M|
 |NameInformation - GivenName||M|M|
 |NameInformation - NameUsage||M|M|
 |NameInformation - LastName - Prefix||M|M|
-|NameInformation - LastName - LastName|Klaas|M|M|
+|NameInformation - LastName - LastName|Kuiper|M|M|
 |NameInformation - LastNamePartner - PartnerPrefix||M|M|
 |NameInformation - LastNamePartner - PartnerLastName||M|M|
 |NameInformation - Titles||M|M|
-|AddressInformation - Street||-|M|
-|AddressInformation - HouseNumber||-|M|
+|AddressInformation - Street|Molendijk|-|M|
+|AddressInformation - HouseNumber|6|-|M|
 |AddressInformation - HouseNumberLetter||-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode||-|M|
-|AddressInformation - PlaceOfResidence||-|M|
+|AddressInformation - Postcode|6107 AA|-|M|
+|AddressInformation - PlaceOfResidence|Stevensweert|-|M|
 |AddressInformation - Municipality||-|M|
-|AddressInformation - Country||-|M|
+|AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
 |AddressInformation - AddressType||-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber||M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31475987635|M|M|
 |ContactInformation - TelephoneNumbers - TelecomType||M|M|
-|ContactInformation - TelephoneNumbers - NumberType||M|M|
+|ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
-|ContactInformation - EmailAddresses - EmailAddress||M|M|
-|ContactInformation - EmailAddresses - EmailAddressType||M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<t.kuiper@yahoo.nl>|M|M|
+|ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
 |Role|Eerste relatie/contactpersoon (code '01' from code system 'COD472-VEKT')|-|M|
-|Relationship|Vader (code 'FTH' from code system 'RoleCode')|-|M|
+|Relationship|Oma (code 'GRMTH' from code system 'RoleCode')|-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 4. MedMij Core: Betaler
 
-### 4.1 Payer: Berend van de Stok
+### 4.1 Payer: Sam Kuiper
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|c37ff4b8-0abf-44cb-962a-d071efbacb6c (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|PayerPerson - PayerName|Berend van de Stok|M|M|
-|PayerPerson - BankInformation - BankName|ABNA|M|M|
-|PayerPerson - BankInformation - BankCode|ABNA00NL|M|M|
-|PayerPerson - BankInformation - AccountNumber|NL00ABNA0001234567|M|M|
+|PayerPerson - PayerName|Sam Kuiper|M|M|
+|PayerPerson - BankInformation - BankName|ASN bank|M|M|
+|PayerPerson - BankInformation - BankCode|ASNBNL21|M|M|
+|PayerPerson - BankInformation - AccountNumber|NL88ASNB0157999289|M|M|
 |InsuranceCompany - Insurance - StartDateTime||*Zie 4.2*|M|
 |InsuranceCompany - Insurance - EndDateTime||*Zie 4.2*|M|
 |InsuranceCompany - Insurance - InsuranceType||*Zie 4.2*|M|
 |InsuranceCompany - IdentificationNumber||*Zie 4.2*|M|
 |InsuranceCompany - OrganizationName||*Zie 4.2*|M|
 |InsuranceCompany - InsurantNumber||*Zie 4.2*|M|
-|AddressInformation - Street|Bloemstraat|M|M|
-|AddressInformation - HouseNumber|25|M|M|
+|AddressInformation - Street|Molendijk|M|M|
+|AddressInformation - HouseNumber|6|M|M|
 |AddressInformation - HouseNumberLetter||M|M|
 |AddressInformation - HouseNumberAddition||M|M|
 |AddressInformation - HouseNumberIndication||M|M|
-|AddressInformation - Postcode|5678 BB|M|M|
-|AddressInformation - PlaceOfResidence|Bergen op Zoom|M|M|
+|AddressInformation - Postcode|6107 AA|M|M|
+|AddressInformation - PlaceOfResidence|Stevensweert|M|M|
 |AddressInformation - Municipality||M|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|M|M|
 |AddressInformation - AdditionalInformation||M|M|
 |AddressInformation - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|M|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31687654321|M|M|
-|ContactInformation - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31475987635|M|M|
+|ContactInformation - TelephoneNumbers - TelecomType||M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
-|ContactInformation - EmailAddresses - EmailAddress|<berendvandestok@gmail.com>|M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<skuiper@yahoo.com>|M|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
 
-### 4.2 Payer: Verzekeraar Helderzicht
+### 4.2 Payer: Verzekeraar Levenslang
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
@@ -178,19 +178,19 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |PayerPerson - BankInformation - BankName||*Zie 4.1*|M|
 |PayerPerson - BankInformation - BankCode||*Zie 4.1*|M|
 |PayerPerson - BankInformation - AccountNumber||*Zie 4.1*|M|
-|InsuranceCompany - Insurance - StartDateTime|01-01-2024|M|M|
-|InsuranceCompany - Insurance - EndDateTime|01-01-2026|M|M|
+|InsuranceCompany - Insurance - StartDateTime|01-01-2025|M|M|
+|InsuranceCompany - Insurance - EndDateTime|01-01-2027|M|M|
 |InsuranceCompany - Insurance - InsuranceType|Tandverzekering (los) (code 'T' from code system 'Verzekeringssoort')|M|M|
 |InsuranceCompany - IdentificationNumber||M|M|
-|InsuranceCompany - OrganizationName|Verzekeraar Helderzicht|M|M|
-|InsuranceCompany - InsurantNumber|12345679|M|M|
-|AddressInformation - Street|Parksingel|M|M|
-|AddressInformation - HouseNumber|8|M|M|
+|InsuranceCompany - OrganizationName|Verzekeraar Levenslang|M|M|
+|InsuranceCompany - InsurantNumber|653478|M|M|
+|AddressInformation - Street|Achter Het Vleeshuis|M|M|
+|AddressInformation - HouseNumber|26|M|M|
 |AddressInformation - HouseNumberLetter||M|M|
 |AddressInformation - HouseNumberAddition||M|M|
 |AddressInformation - HouseNumberIndication||M|M|
-|AddressInformation - Postcode|9995 XX|M|M|
-|AddressInformation - PlaceOfResidence|Den Helder|M|M|
+|AddressInformation - Postcode|6211 GR|M|M|
+|AddressInformation - PlaceOfResidence|Maastricht|M|M|
 |AddressInformation - Municipality||M|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|M|M|
 |AddressInformation - AdditionalInformation||M|M|
@@ -202,7 +202,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - EmailAddresses - EmailAddress||M|M|
 |ContactInformation - EmailAddresses - EmailAddressType||M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 5. MedMij Core: Behandeldoel
 
@@ -288,7 +288,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Location|Orthodontiepraktijk Breekijzer B.V.|-|M|
 |HealthProfessional|A. Müller, Orthodontist|-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 6. MedMij Core: Health Professional (referentiedata)
 
@@ -326,7 +326,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|-|M|
 |HealthProfessionalRole||-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 7. MedMij Core: Healthcare Provider (referentiedata)
 
@@ -356,7 +356,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |OrganizationLocation - LocationName||-|M|
 |OrganizationLocation - LocationNumber||-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 8. Verzamelen Mondzorg: Cariësrisico
 
@@ -370,11 +370,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Verhoogd risico mede i.v.m. comorbiditeit (nierziekte, bloedarmoede).|M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 9. Verzamelen Mondzorg: Dental Fitness - niet aanwezig
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 10. Verzamelen Mondzorg: Mondhygiëne
 
@@ -388,7 +388,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Goede mondhygiëne; eerdere parodontitis met stabiele restpockets.|M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 11. Verzamelen Mondzorg: Parafunctionele activiteit
 
@@ -402,7 +402,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score
 
@@ -416,7 +416,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Verwezen naar paro; orthodontische behandeling pas na paro-stabilisatie (jan–feb 2024).|M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 13. Verzamelen Mondzorg: Verrichting
 
@@ -444,4 +444,4 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Location|Orthodontiepraktijk Breekijzer B.V.|M (OrganizationName, Health Provider)|M|
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)

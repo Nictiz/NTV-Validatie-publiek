@@ -1,4 +1,4 @@
-# Testdossier2-XXX_Jansen-vanDijk
+# Testdossier2-XXX_deVries
 
 Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-2?version=1.0.0-rc.2)
 
@@ -11,10 +11,10 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [2.2 Encounter: 11-02-2022](#22-encounter-11-02-2022)<br>
 [2.3 Encounter:  no date](#23-encounter-no-date)<br>
 [3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt)<br>
-[3.1 Patiënt: Anita Jansen-van Dijk](#31-patiënt-anita-jansen-van-dijk)<br>
-[3.2 Contactpersson: J.M. Curator](#32-contactpersson-jm-curator)<br>
+[3.1 Patiënt: Daan de Vries](#31-patiënt-daan-de-vries)<br>
+[3.2 Contactpersson: S. Bakker](#32-contactpersson-s-bakker)<br>
 [4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler)<br>
-[4.1 Payer: Anita Jansen-van Dijk](#41-payer-anita-jansen-van-dijk)<br>
+[4.1 Payer: Daan de Vries](#41-payer-daan-de-vries)<br>
 [4.2. Payer: Zorgverzekeraar Horizon N.V.](#42-payer-zorgverzekeraar-horizon-nv)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Gewenste gezondheidstoestand: gaatje in je tand of kies, specifiek doel: normaal](#51-treatment-objective-gewenste-gezondheidstoestand-gaatje-in-je-tand-of-kies-specifiek-doel-normaal)<br>
@@ -89,7 +89,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 2. MedMij Core: Contact
 
@@ -150,119 +150,119 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Origin||-|M|
 |Destination||-|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 3. MedMij Core: Patiënt
 
-### 3.1 Patiënt: Anita Jansen-van Dijk
+### 3.1 Patiënt: Daan de Vries
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|NameInformation - FirstNames|Anita|M|M|
-|NameInformation - Initials||M|M|
-|NameInformation - GivenName|Anita|M|M|
-|NameInformation - NameUsage|Eigen geslachtsnaam gevolgd door geslachtsnaam partner (code 'NL4' from code system 'NaamGebruik')|M|M|
-|NameInformation - LastName - Prefix||M|M|
-|NameInformation - LastName - LastName|Jansen|M|M|
-|NameInformation - LastNamePartner - PartnerPrefix|van|M|M|
-|NameInformation - LastNamePartner - PartnerLastName|Dijk|M|M|
+|NameInformation - FirstNames|Daniël Anthonius Adam Nicolas|M|M|
+|NameInformation - Initials|D.A.A.N.|M|M|
+|NameInformation - GivenName|Daan|M|M|
+|NameInformation - NameUsage|Eigen geslachtsnaam(code 'NL1' from code system 'NaamGebruik')|M|M|
+|NameInformation - LastName - Prefix|de|M|M|
+|NameInformation - LastName - LastName|Vries|M|M|
+|NameInformation - LastNamePartner - PartnerPrefix||M|M|
+|NameInformation - LastNamePartner - PartnerLastName||M|M|
 |NameInformation - Titles|drs.|M|M|
-|AddressInformation - Street|Achillesstraat|-|M|
-|AddressInformation - HouseNumber|12|-|M|
-|AddressInformation - HouseNumberLetter||-|M|
+|AddressInformation - Street|Singelpark|-|M|
+|AddressInformation - HouseNumber|1|-|M|
+|AddressInformation - HouseNumberLetter|a|-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication|Tegenover (code 'to' from code system 'AanduidingBijHuisnummer')|-|M|
-|AddressInformation - Postcode|1234 AA|-|M|
-|AddressInformation - PlaceOfResidence|Weesp|-|M|
-|AddressInformation - Municipality|Amsterdam|-|M|
+|AddressInformation - Postcode|3984 NC|-|M|
+|AddressInformation - PlaceOfResidence|Odijk|-|M|
+|AddressInformation - Municipality|Bunnik|-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation|2 hoog achter|-|M|
 |AddressInformation - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345678|M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31668426897|M|M|
 |ContactInformation - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
-|ContactInformation - TelephoneNumbers - Comment|Bereikbaar na 16.00 uur|M|M|
-|ContactInformation - EmailAddresses - EmailAddress|<anitajansen@icloud.com>|M|M|
+|ContactInformation - TelephoneNumbers - Comment|Bereikbaar voor 10.00 uur|M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<daandevries@gmail.com>|M|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
-|PatientIdentificationNumber|999998298 (in identifier system 'Burgerservicenummer')|M|M|
-|DateOfBirth|15-03-2010|M|M|
-|Gender|Vrouw (code 'F' from code system 'AdministrativeGender')|-|M|
+|PatientIdentificationNumber|999990094 (in identifier system 'Burgerservicenummer')|M|M|
+|DateOfBirth|29-02-2000|M|M|
+|Gender|Man (code 'M' from code system 'AdministrativeGender')|-|M|
 |MultipleBirthIndicator|Nee|-|M|
 |DeathIndicator|Nee|-|M|
 |DateOfDeath||-|M|
 
-### 3.2 Contactpersson: J.M. Curator
+### 3.2 Contactpersson: S. Bakker
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |NameInformation - FirstNames||M|M|
-|NameInformation - Initials|J.M.|M|M|
+|NameInformation - Initials|S.|M|M|
 |NameInformation - GivenName||M|M|
 |NameInformation - NameUsage||M|M|
 |NameInformation - LastName - Prefix||M|M|
-|NameInformation - LastName - LastName|Curator|M|M|
+|NameInformation - LastName - LastName|Bakker|M|M|
 |NameInformation - LastNamePartner - PartnerPrefix||M|M|
 |NameInformation - LastNamePartner - PartnerLastName||M|M|
-|NameInformation - Titles||M|M|
-|AddressInformation - Street||-|M|
-|AddressInformation - HouseNumber||-|M|
+|NameInformation - Titles|mr.|M|M|
+|AddressInformation - Street|Vrouwe Justitiaplein|-|M|
+|AddressInformation - HouseNumber|12|-|M|
 |AddressInformation - HouseNumberLetter||-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode||-|M|
-|AddressInformation - PlaceOfResidence||-|M|
+|AddressInformation - Postcode|3511 EX|-|M|
+|AddressInformation - PlaceOfResidence|Utrecht|-|M|
 |AddressInformation - Municipality||-|M|
-|AddressInformation - Country||-|M|
+|AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
 |AddressInformation - AddressType||-|M|
-|ContactInformation - - TelephoneNumbers - TelephoneNumber||M|M|
-|ContactInformation - TelephoneNumbers - TelecomType||M|M|
+|ContactInformation - - TelephoneNumbers - TelephoneNumber|+31881230000|M|M|
+|ContactInformation - TelephoneNumbers - TelecomType|Automatische antwoord machine (code 'AS' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - NumberType||M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
-|ContactInformation - EmailAddresses - EmailAddress||M|M|
-|ContactInformation - EmailAddresses - EmailAddressType||M|M|
-|Role|Wettelijke vertegenwoordiger (code '24' from code system 'COD472-VEKT')|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<info@financieelinstituut.nl>|M|M|
+|ContactInformation - EmailAddresses - EmailAddressType|Werk adres (code 'WP' from code system 'AddressUse')|M|M|
+|Role|Financieel (gemachtigd) (code '04' from code system 'COD472-VEKT')|-|M|
 |Relationship||-|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 4. MedMij Core: Betaler
 
-### 4.1 Payer: Anita Jansen-van Dijk
+### 4.1 Payer: Daan de Vries
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|ebf2aef1-5a41-4978-88b0-e7dfb8a6de4f (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|PayerPerson - PayerName|Anita Jansen-van Dijk|M|M|
-|PayerPerson - BankInformation - BankName|RABO|M|M|
-|PayerPerson - BankInformation - BankCode|RABO21NL|M|M|
-|PayerPerson - BankInformation - AccountNumber|NL21RABO0001234567|M|M|
+|PayerPerson - PayerName|Daan de Vries|M|M|
+|PayerPerson - BankInformation - BankName|Triodos Bank|M|M|
+|PayerPerson - BankInformation - BankCode|TRIONL2U|M|M|
+|PayerPerson - BankInformation - AccountNumber|NL31TRIO0696752808|M|M|
 |InsuranceCompany - Insurance - StartDateTime||*Zie 4.2*|M|
 |InsuranceCompany - Insurance - EndDateTime||*Zie 4.2*|M|
 |InsuranceCompany - Insurance - InsuranceType||*Zie 4.2*|M|
 |InsuranceCompany - IdentificationNumber||*Zie 4.2*|M|
 |InsuranceCompany - OrganizationName||*Zie 4.2*|M|
 |InsuranceCompany - InsurantNumber||*Zie 4.2*|M|
-|AddressInformation - Street|Achillesstraat|M|M|
-|AddressInformation - HouseNumber|12|M|M|
-|AddressInformation - HouseNumberLetter||M|M|
+|AddressInformation - Street|Singelpark|M|M|
+|AddressInformation - HouseNumber|1|M|M|
+|AddressInformation - HouseNumberLetter|a|M|M|
 |AddressInformation - HouseNumberAddition||M|M|
 |AddressInformation - HouseNumberIndication|Tegenover (code 'to' from code system 'AanduidingBijHuisnummer')|M|M|
-|AddressInformation - Postcode|1234 AA|M|M|
-|AddressInformation - PlaceOfResidence|Weesp|M|M|
-|AddressInformation - Municipality|Amsterdam|M|M|
+|AddressInformation - Postcode|3984 NC|M|M|
+|AddressInformation - PlaceOfResidence|Odijk|M|M|
+|AddressInformation - Municipality|Bunnik|M|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|M|M|
 |AddressInformation - AdditionalInformation|2 hoog achter|M|M|
 |AddressInformation - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|M|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31612345678|M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31668426897|M|M|
 |ContactInformation - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
-|ContactInformation - TelephoneNumbers - Comment|Bereikbaar na 16.00 uur|M|M|
-|ContactInformation - EmailAddresses - EmailAddress|<anitajansen@icloud.com>|M|M|
+|ContactInformation - TelephoneNumbers - Comment|Bereikbaar voor 10.00 uur|M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<daandevries@gmail.com>|M|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
 
-### 4.2. Payer: Zorgverzekeraar Horizon N.V.
+### 4.2. Payer: Verzekeraar Geld 1-2-3
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
@@ -273,19 +273,19 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |PayerPerson - BankInformation - BankCode||*Zie 4.1*|M|
 |PayerPerson - BankInformation - AccountNumber||*Zie 4.1*|M|
 |InsuranceCompany - Insurance - StartDateTime|01-01-2022|M|M|
-|InsuranceCompany - Insurance - EndDateTime|01-01-2024|M|M|
+|InsuranceCompany - Insurance - EndDateTime|01-01-2027|M|M|
 |InsuranceCompany - Insurance - InsuranceType|Aanvullend + tand (code 'AT' from code system 'Verzekeringssoort')|M|M|
-|InsuranceCompany - IdentificationNumber|9911 (in identifier system 'UZOVI')|M|M|
-|InsuranceCompany - OrganizationName|Zorgverzekeraar Horizon N.V.|M|M|
-|InsuranceCompany - InsurantNumber|01234567|M|M|
-|AddressInformation - Street|Dennenlaan|M|M|
-|AddressInformation - HouseNumber|40|M|M|
+|InsuranceCompany - IdentificationNumber|9913 (in identifier system 'UZOVI')|M|M|
+|InsuranceCompany - OrganizationName|Verzekeraar Geld 1-2-3|M|M|
+|InsuranceCompany - InsurantNumber|999123587945|M|M|
+|AddressInformation - Street|Nieuwezijds Voorburgwal|M|M|
+|AddressInformation - HouseNumber|147|M|M|
 |AddressInformation - HouseNumberLetter||M|M|
-|AddressInformation - HouseNumberAddition||M|M|
+|AddressInformation - HouseNumberAddition|Dam|M|M|
 |AddressInformation - HouseNumberIndication||M|M|
-|AddressInformation - Postcode|9993 XX|M|M|
-|AddressInformation - PlaceOfResidence|Arnhem|M|M|
-|AddressInformation - Municipality||M|M|
+|AddressInformation - Postcode|1012 RJ|M|M|
+|AddressInformation - PlaceOfResidence|Amesterdam|M|M|
+|AddressInformation - Municipality|Amsterdam|M|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|M|M|
 |AddressInformation - AdditionalInformation||M|M|
 |AddressInformation - AddressType|Werkadres (code 'WP' from code system 'AddressUse')|M|M|
@@ -296,7 +296,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - EmailAddresses - EmailAddress||M|M|
 |ContactInformation - EmailAddresses - EmailAddressType||M|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 5. MedMij Core: Behandeldoel
 
@@ -366,7 +366,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Problem|Cariës rechterkies|S|M|
 |Priority||C|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 6. MedMij Core: Health Professional (referentiedata)
 
@@ -442,7 +442,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider|Kies en Keurig B.V.|-|M|
 |HealthProfessionalRole||-|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 7. MedMij Core: Healthcare Provider (referentiedata)
 
@@ -502,7 +502,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |OrganizationLocation - LocationName||-|M|
 |OrganizationLocation - LocationNumber||-|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 8. Verzamelen Mondzorg: Cariësrisico
 
@@ -542,7 +542,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 9. Verzamelen Mondzorg: Dental Fitness
 
@@ -582,7 +582,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 10. Verzamelen Mondzorg: Mondhygiëne
 
@@ -622,7 +622,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 11. Verzamelen Mondzorg: Parafunctionele activiteit
 
@@ -662,7 +662,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score
 
@@ -702,7 +702,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)
 
 ## 13. Verzamelen Mondzorg: Verrichting
 
@@ -783,4 +783,4 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Location||M (OrganizationName, Health Provider)|M|
 |Performer|Z. Olifant, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 
-[Terug naar boven](#testdossier2-xxx_jansen-vandijk)
+[Terug naar boven](#testdossier2-xxx_devries)

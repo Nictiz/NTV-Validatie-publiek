@@ -208,7 +208,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |InsuranceCompany - Insurance - StartDateTime|01-01-2025|M|M|
 |InsuranceCompany - Insurance - EndDateTime|01-01-2026|M|M|
 |InsuranceCompany - Insurance - InsuranceType|Basis (code 'B' from code system 'Verzekeringssoort')|M|M|
-|InsuranceCompany - IdentificationNumber|1301 (in identifier system 'UZOVI')|M|M|
+|InsuranceCompany - IdentificationNumber|9901 (in identifier system 'UZOVI')|M|M|
 |InsuranceCompany - OrganizationName|Zorgkantoor Versaille|M|M|
 |InsuranceCompany - InsurantNumber|12349978|M|M|
 |AddressInformation - Street|Groot Heiligland|M|M|
