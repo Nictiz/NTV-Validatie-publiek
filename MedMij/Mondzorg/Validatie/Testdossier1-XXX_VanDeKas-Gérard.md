@@ -4,8 +4,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
 [2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact)<br>
-[2.1 Encounter: 20-05-2026](#21-encounter-20-05-2026)<br>
-[2.2 Encounter: 20-05-2025](#22-encounter-20-05-2025)<br>
+[2.1 Encounter: 18-06-2026](#21-encounter-18-06-2026)<br>
+[2.2 Encounter: 31-05-2025](#22-encounter-31-05-2025)<br>
 [3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt)<br>
 [3.1 Patiënt: Josie van de Kas-Gérard](#31-patiënt-josie-van-de-kas-gérard)<br>
 [3.2 Contactpersoon: Karel van de Kas](#32-contactpersoon-karel-van-de-kas)<br>
@@ -14,7 +14,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [4.2 Payer: Zorgkantoor Versaille](#42-payer-zorgkantoor-versaille)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Gingivitis/tandvleesontsteking behandelen](#51-treatment-objective-gingivitistandvleesontsteking-behandelen)<br>
-[5.2 Treatment Objective: Cariës rechterbovenkies restaureren](#52-treatment-objective-cariës-rechterbovenkies-restaureren)<br>
+[5.2 Treatment Objective: Cariës linksonderhoektand restaureren](#52-treatment-objective-cariës-linksonderhoektand-restaureren)<br>
 [6. MedMij Core: Health Professional 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-referentiedata)<br>
 [6.1 Health Professional: T.A.N.D. de León](#61-health-professional-tand-de-león)<br>
 [6.2 Health Professional: S. Visser](#62-health-professional-s-visser)<br>
@@ -34,17 +34,17 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|d93920a0-ca0a-4898-8d84-de812e167ec9 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|03-06-2025 09:05|M|M|
+|EffectiveDateTime|31-05-2025 09:05|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ASAScoreValue|ASA-score 1 (code '413495001' from code system 'SNOMED CT')|M|M|
+|ASAScoreValue|ASA-score 2 (code '413495001' from code system 'SNOMED CT')|M|M|
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Geen relevante gezondheidsveranderingen sinds vorige keuring; patiënt is inzetbaar, geen medicatie of allergieën.|M|M|
+|Comment|Geen relevante gezondheidsrisico's, geen medicatie of allergieën. Patiënt is zwanger|M|M|
 
 [Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
 ## 2. MedMij Core: Contact
 
-### 2.1 Encounter: 20-05-2026
+### 2.1 Encounter: 18-06-2026
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
@@ -54,8 +54,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Tandarts Periodiek Preventief Onderzoek|M|M|
 |ContactWith|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Location|Praktijklocatie '64|M (OrganizationName, Health Provider)|M|
-|StartDateTime|20-05-2026 10:00|M|M|
-|EndDateTime|20-05-2026 11:00|M|M|
+|StartDateTime|18-06-2026 10:00|M|M|
+|EndDateTime|18-06-2026 11:00|M|M|
 |ContactReason - Problem||S|M|
 |ContactReason - Procedure||S|M|
 |ContactReason - DeviatingResult|Vorige orthopantomogram (röntgenfoto) was in 2025|S|M|
@@ -63,7 +63,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Origin||-|M|
 |Destination||-|M|
 
-### 2.2 Encounter: 20-05-2025
+### 2.2 Encounter: 31-05-2025
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
@@ -73,12 +73,12 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Tandarts Periodiek Preventief Onderzoek|M|M|
 |ContactWith|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Location|Praktijklocatie '64|M  (OrganizationName, Health Provider)|M|
-|StartDateTime|20-05-2025 10:00|M|M|
-|EndDateTime|20-05-2025 11:00|M|M|
-|ContactReason - Problem|Cariës rechterbovenkies|S|M|
+|StartDateTime|31-05-2025 10:00|M|M|
+|EndDateTime|31-05-2025 11:00|M|M|
+|ContactReason - Problem|Cariës linksonderhoektand|S|M|
 |ContactReason - Procedure||S|M|
 |ContactReason - DeviatingResult||S|M|
-|ContactReason - CommentContactReason|Periodiek preventief onderzoek: cariës rechterbovenkies vastgesteld; restauratie gepland. Tevens gingivitis bij slechte mondhygiëne.|M|M|
+|ContactReason - CommentContactReason|Periodiek preventief onderzoek: cariës linksonderhoektand vastgesteld; restauratie gepland. Tevens gingivitis bij zeer slechte mondhygiëne.|M|M|
 |Origin|Eigen woonomgeving (code '264362003' from code system 'SNOMED CT')|-|M|
 |Destination||-|M|
 
@@ -239,7 +239,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|d2c42a42-f050-4974-b921-b3336dc2ff7c (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|20-05-2025|M|M|
+|EffectiveDateTime|31-05-2025|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DesiredHealthcareResult|Gingivitis/tandvleesontsteking behandelen|M|M|
 |DesiredHealthCondition - StatusName||M|M|
@@ -250,15 +250,15 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Problem||S|M|
 |Priority|Hoge prioriteit (code 'high-priority' from code system 'GoalPriority')|C|M|
 
-### 5.2 Treatment Objective: Cariës rechterbovenkies restaureren
+### 5.2 Treatment Objective: Cariës linksonderhoektand restaureren
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|1a56adb6-cb4c-465b-a8e3-1cc99de9f981 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|20-05-2025|M|M|
+|EffectiveDateTime|31-05-2025|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|DesiredHealthcareResult|Cariës rechterbovenkies restaureren|M|M|
+|DesiredHealthcareResult|Cariës linksonderhoektand restaureren|M|M|
 |DesiredHealthCondition - StatusName||M|M|
 |DesiredHealthCondition - StatusValue||M|M|
 |DesiredHealthCondition - StatusDate||M|M|
@@ -411,11 +411,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|66962541-3f96-4583-94ae-8596458a0f33 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|20-05-2025 10:30|M|M|
+|EffectiveDateTime|31-05-2025 10:30|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |CariesRiskValue|verhoogd (code '35105006' from code system 'SNOMED CT')|M|M|
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Advies: frequentie van suikerhoudende tussendoortjes beperken.|M|M|
+|Comment|Advies: 1x per dag flossen en 2x per dag 2minuten poetsen.|M|M|
 
 [Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
@@ -425,7 +425,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|4620afb4-0c01-4715-b351-d7aabdd0ba10 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|20-05-2025 10:15|M|M|
+|EffectiveDateTime|31-05-2025 10:15|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DentalFitnessValue|klasse 2 (code '258393007' from code system 'SNOMED CT')|M|M|
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
@@ -439,9 +439,9 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|12b92f41-ea63-4967-85b1-be1f944ff2e5 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|20-05-2025 10:45|M|M|
+|EffectiveDateTime|31-05-2025 10:45|M|M|
 |CareType|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
-|OralHygieneValue|slecht (code '556001' from code system 'SNOMED CT')|M|M|
+|OralHygieneValue|zeer slecht (code '1336219002' from code system 'SNOMED CT')|M|M|
 |Performer|S. Visser, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
@@ -453,9 +453,9 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|63437bbb-1be5-4abd-bb8f-da6fd2eb7242 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|20-05-2025 10:10|M|M|
+|EffectiveDateTime|31-05-2025 10:10|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ParafunctionalActivityValue|Overmatig knarsen bij stress|M|M|
+|ParafunctionalActivityValue|Kaakklemmen tijdens slaap|M|M|
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
@@ -467,11 +467,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|2f38f4ad-9d98-40cc-ba0b-1809c16f0a98 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|20-05-2025 10:05|M|M|
+|EffectiveDateTime|31-05-2025 10:05|M|M|
 |CareType|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
-|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter = mogelijk in orde (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
 |Performer|S. Visser, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne|M|M|
+|Comment|Mogelijke parodontale vervolgbehandeling, in de gaten houden; gingivitis bij zeer slechte mondhygiëne|M|M|
 
 [Terug naar boven](#testdossier1-xxx_vandekas-gérard)
 
@@ -481,23 +481,23 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|f43b439a-6698-4b53-908d-2bd6ee4ce1b8 (in identifier system '<https://dental-care-64.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Dental care '64|M (OrganizationName, Health Provider)|M|
-|StartDateTime|03-06-2025 09:00|M|M|
-|EndDateTime|03-06-2025 09:45|M|M|
+|StartDateTime|31-05-2025 09:00|M|M|
+|EndDateTime|31-05-2025 09:45|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ProcedureType|Eénvlaksvulling composiet (code 'V91' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
-|ProcedureMethod|inbrengen (code '257867005' from code system 'SNOMED CT')|S|M|
+|ProcedureType|Tweevlaksvulling composiet (code 'V92' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureMethod|Aanbrengen / plaatsen (code '360030002' from code system 'SNOMED CT')|S|M|
 |ProcedureAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|C|M|
-|ProcedureAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
+|ProcedureAnatomicalLocation - Laterality|Links (code '7771000' from code system 'SNOMED CT')|-|M|
 |Indication - ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')|-|M|
 |Indication - ProblemName|gaatje in je tand of kies (code '80967001' from code system 'SNOMED CT')|S|M|
-|Indication - FurtherSpecificationProblemName|Cariës rechterbovenkies|-|M|
+|Indication - FurtherSpecificationProblemName|Cariës linksonderhoektand|-|M|
 |Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|-|M|
-|Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
-|Indication - ProblemStartDate|20-05-2025 10:00|-|M|
+|Indication - ProblemAnatomicalLocation - Laterality|Links (code '7771000' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemStartDate|31-05-2025 10:00|-|M|
 |Indication - ProblemEndDate||-|M|
 |Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
 |Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
-|Indication - Comment|Actieve cariës vastgesteld tijdens periodiek preventief onderzoek. Restauratieve behandeling (éénvlaksvulling) en preventief advies besproken.|-|M|
+|Indication - Comment|Actieve cariës vastgesteld tijdens periodiek preventief onderzoek. Restauratieve behandeling (tweevlaksvulling) en preventief advies besproken.|-|M|
 |Location|Praktijklocatie '64|M (OrganizationName, Health Provider)|M|
 |Performer|T.A.N.D. de León, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
