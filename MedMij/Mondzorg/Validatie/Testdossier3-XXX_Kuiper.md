@@ -1,19 +1,21 @@
-# Testdossier3-XXX_vandeStok
+# Testdossier3-XXX_Kuiper
 
 Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-3?version=1.0.0-rc.2)
 
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
 [2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact)<br>
 [3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt)<br>
-[3.1 Patiënt: Beer van de stok](#31-patiënt-beer-van-de-stok)<br>
-[3.2 Contactpersoon: Piet Klaas](#32-contactpersoon-piet-klaas)<br>
+[3.1 Patiënt: Sam Kuiper](#31-patiënt-sam-kuiper)<br>
+[3.2 Contactpersoon: Tineke Kuiper](#32-contactpersoon-tineke-kuiper)<br>
 [4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler)<br>
-[4.1 Payer: Berend van de Stok](#41-payer-berend-van-de-stok)<br>
-[4.2 Payer: Verzekeraar Helderzicht](#42-payer-verzekeraar-helderzicht)<br>
+[4.1 Payer: Sam Kuiper](#41-payer-sam-kuiper)<br>
+[4.2 Payer: Verzekeraar Levenslang](#42-payer-verzekeraar-levenslang)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
-[5.1 Treatment Objective: Trekken snijtand linksboven](#51-treatment-objective-trekken-snijtand-linksboven)<br>
+[5.1 Treatment Objective: Trekken snijtand rechtsonder](#51-treatment-objective-trekken-snijtand-rechtsonder)<br>
+[5.1.1. Problem: Malocclusie met scheefstand van de snijtand rechtsonder (referentiedata)](#511-problem-malocclusie-met-scheefstand-van-de-snijtand-rechtsonder-referentiedata)<br>
 [5.2 Treatment Objective: Wortelpuntoperatie (apexresectie)](#52-treatment-objective-wortelpuntoperatie-apexresectie)<br>
 [5.3 Treatment Objective: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen](#53-treatment-objective-gewenste-gezondheidstoestand-kan-kauwen-specifiek-doel-geen-probleem-met-kauwen)<br>
+[5.3.1 Medical Device: Transparante aligner onderboog (referentiedata)](#531-medical-device-transparante-aligner-onderboog-referentiedata)<br>
 [6. MedMij Core: Health Professional data 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-referentiedata)<br>
 [7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)](#7-medmij-core-healthcare-provider-referentiedata)<br>
 [8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico)<br>
@@ -27,28 +29,28 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|0892c80d-df37-438a-ae24-20243feec745 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Orthodontiepraktijk Dijkstra|M (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|IdentificationNumber|0b1de392-854f-4708-925c-01886f3ea4bf (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M (OrganizationName, Health Provider)|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ASAScoreValue|ASA-score 3 (code '413497009' from code system 'SNOMED CT')|M|M|
-|Performer|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Allergisch voor gluten, heeft nierziekte en bloedarmoede|M|M|
+|ASAScoreValue|ASA-score 1 (code '413495001' from code system 'SNOMED CT')|M|M|
+|Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
+|Comment||M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 2. MedMij Core: Contact
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|bb9c5cf0-25e5-47e4-a9a9-350ec964fc6d (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|16ce5783-2f21-4c23-900c-7a7b6e5edbc0 (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M (OrganizationName, Health Provider)|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ContactType|Poliklinisch (code 'AMB' from code system 'ActCode')|M|M|
-|ContactWith|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
-|Location|Orthodontiepraktijk Dijkstra|M  (OrganizationName, Health Provider)|M|
-|StartDateTime|01-08-2025 09:00|M|M|
-|EndDateTime|01-08-2025 09:30|M|M|
+|ContactWith|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
+|StartDateTime|29-02-2024 09:00|M|M|
+|EndDateTime|29-02-2024 09:30|M|M|
 |ContactReason - Problem||S|M|
 |ContactReason - Procedure||S|M|
 |ContactReason - DeviatingResult||S|M|
@@ -56,141 +58,141 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Origin||-|M|
 |Destination||-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 3. MedMij Core: Patiënt
 
-### 3.1 Patiënt: Beer van de stok
+### 3.1 Patiënt: Sam Kuiper
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|NameInformation - FirstNames|Berend|M|M|
+|NameInformation - FirstNames|Samantha|M|M|
 |NameInformation - Initials||M|M|
-|NameInformation - GivenName|Beer|M|M|
+|NameInformation - GivenName|Sam|M|M|
 |NameInformation - NameUsage||M|M|
-|NameInformation - LastName - Prefix|van de|M|M|
-|NameInformation - LastName - LastName|Stok|M|M|
+|NameInformation - LastName - Prefix||M|M|
+|NameInformation - LastName - LastName|Kuiper|M|M|
 |NameInformation - LastNamePartner - PartnerPrefix||M|M|
 |NameInformation - LastNamePartner - PartnerLastName||M|M|
 |NameInformation - Titles||M|M|
-|AddressInformation - Street|Bloemstraat|-|M|
-|AddressInformation - HouseNumber|25|-|M|
+|AddressInformation - Street|Molendijk|-|M|
+|AddressInformation - HouseNumber|6|-|M|
 |AddressInformation - HouseNumberLetter||-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|5678 BB|-|M|
-|AddressInformation - PlaceOfResidence|Bergen op Zoom|-|M|
+|AddressInformation - Postcode|6107 AA|-|M|
+|AddressInformation - PlaceOfResidence|Stevensweert|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
 |AddressInformation - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31687654321|M|M|
-|ContactInformation - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31475987635|M|M|
+|ContactInformation - TelephoneNumbers - TelecomType||M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
-|ContactInformation - EmailAddresses - EmailAddress|<berendvandestok@gmail.com>|M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<s.kuiper@yahoo.com>|M|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
-|PatientIdentificationNumber|999998304 (in identifier system 'Burgerservicenummer')|M|M|
-|DateOfBirth|04-05-1980|M|M|
-|Gender|Man (code 'M' from code system 'AdministrativeGender')|-|M|
-|MultipleBirthIndicator||-|M|
+|PatientIdentificationNumber|999991772 (in identifier system 'Burgerservicenummer')|M|M|
+|DateOfBirth|11-11-2011|M|M|
+|Gender|Other (code 'O' from code system 'AdministrativeGender')|-|M|
+|MultipleBirthIndicator|Ja|-|M|
 |DeathIndicator|Nee|-|M|
 |DateOfDeath||-|M|
 
-### 3.2 Contactpersoon: Piet Klaas
+### 3.2 Contactpersoon: Tineke Kuiper
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|NameInformation - FirstNames|Piet|M|M|
+|NameInformation - FirstNames|Tineke|M|M|
 |NameInformation - Initials||M|M|
 |NameInformation - GivenName||M|M|
 |NameInformation - NameUsage||M|M|
 |NameInformation - LastName - Prefix||M|M|
-|NameInformation - LastName - LastName|Klaas|M|M|
+|NameInformation - LastName - LastName|Kuiper|M|M|
 |NameInformation - LastNamePartner - PartnerPrefix||M|M|
 |NameInformation - LastNamePartner - PartnerLastName||M|M|
 |NameInformation - Titles||M|M|
-|AddressInformation - Street||-|M|
-|AddressInformation - HouseNumber||-|M|
+|AddressInformation - Street|Molendijk|-|M|
+|AddressInformation - HouseNumber|6|-|M|
 |AddressInformation - HouseNumberLetter||-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode||-|M|
-|AddressInformation - PlaceOfResidence||-|M|
+|AddressInformation - Postcode|6107 AA|-|M|
+|AddressInformation - PlaceOfResidence|Stevensweert|-|M|
 |AddressInformation - Municipality||-|M|
-|AddressInformation - Country||-|M|
+|AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
 |AddressInformation - AddressType||-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber||M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31475987635|M|M|
 |ContactInformation - TelephoneNumbers - TelecomType||M|M|
-|ContactInformation - TelephoneNumbers - NumberType||M|M|
+|ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
-|ContactInformation - EmailAddresses - EmailAddress||M|M|
-|ContactInformation - EmailAddresses - EmailAddressType||M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<t.kuiper@yahoo.nl>|M|M|
+|ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
 |Role|Eerste relatie/contactpersoon (code '01' from code system 'COD472-VEKT')|-|M|
-|Relationship|Vader (code 'FTH' from code system 'RoleCode')|-|M|
+|Relationship|Oma (code 'GRMTH' from code system 'RoleCode')|-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 4. MedMij Core: Betaler
 
-### 4.1 Payer: Berend van de Stok
+### 4.1 Payer: Sam Kuiper
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|d2987f88-2494-4bf5-aca4-7838c0d84d54 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|c37ff4b8-0abf-44cb-962a-d071efbacb6c (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|PayerPerson - PayerName|Berend van de Stok|M|M|
-|PayerPerson - BankInformation - BankName|ABNA|M|M|
-|PayerPerson - BankInformation - BankCode|ABNA00NL|M|M|
-|PayerPerson - BankInformation - AccountNumber|NL00ABNA0001234567|M|M|
+|PayerPerson - PayerName|Sam Kuiper|M|M|
+|PayerPerson - BankInformation - BankName|ASN bank|M|M|
+|PayerPerson - BankInformation - BankCode|ASNBNL21|M|M|
+|PayerPerson - BankInformation - AccountNumber|NL88ASNB0157999289|M|M|
 |InsuranceCompany - Insurance - StartDateTime||*Zie 4.2*|M|
 |InsuranceCompany - Insurance - EndDateTime||*Zie 4.2*|M|
 |InsuranceCompany - Insurance - InsuranceType||*Zie 4.2*|M|
 |InsuranceCompany - IdentificationNumber||*Zie 4.2*|M|
 |InsuranceCompany - OrganizationName||*Zie 4.2*|M|
 |InsuranceCompany - InsurantNumber||*Zie 4.2*|M|
-|AddressInformation - Street|Bloemstraat|M|M|
-|AddressInformation - HouseNumber|25|M|M|
+|AddressInformation - Street|Molendijk|M|M|
+|AddressInformation - HouseNumber|6|M|M|
 |AddressInformation - HouseNumberLetter||M|M|
 |AddressInformation - HouseNumberAddition||M|M|
 |AddressInformation - HouseNumberIndication||M|M|
-|AddressInformation - Postcode|5678 BB|M|M|
-|AddressInformation - PlaceOfResidence|Bergen op Zoom|M|M|
+|AddressInformation - Postcode|6107 AA|M|M|
+|AddressInformation - PlaceOfResidence|Stevensweert|M|M|
 |AddressInformation - Municipality||M|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|M|M|
 |AddressInformation - AdditionalInformation||M|M|
 |AddressInformation - AddressType|Officieel adres (code 'HP' from code system 'AddressUse')|M|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|+31687654321|M|M|
-|ContactInformation - TelephoneNumbers - TelecomType|Mobiel telefoonnummer (code 'MC' from code system 'AddressUse')|M|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|+31475987635|M|M|
+|ContactInformation - TelephoneNumbers - TelecomType||M|M|
 |ContactInformation - TelephoneNumbers - NumberType|Telefoonnummer thuis (code 'HP' from code system 'AddressUse')|M|M|
 |ContactInformation - TelephoneNumbers - Comment||M|M|
-|ContactInformation - EmailAddresses - EmailAddress|<berendvandestok@gmail.com>|M|M|
+|ContactInformation - EmailAddresses - EmailAddress|<skuiper@yahoo.com>|M|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|M|M|
 
-### 4.2 Payer: Verzekeraar Helderzicht
+### 4.2 Payer: Verzekeraar Levenslang
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|27c25ab9-9ec7-4f2e-b125-adad8694ca1f (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|9d16390a-949a-44ce-b6ee-a8ef65b2ef16 (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PayerPerson - PayerName||*Zie 4.1*|M|
 |PayerPerson - BankInformation - BankName||*Zie 4.1*|M|
 |PayerPerson - BankInformation - BankCode||*Zie 4.1*|M|
 |PayerPerson - BankInformation - AccountNumber||*Zie 4.1*|M|
-|InsuranceCompany - Insurance - StartDateTime|01-01-2024|M|M|
-|InsuranceCompany - Insurance - EndDateTime|01-01-2026|M|M|
+|InsuranceCompany - Insurance - StartDateTime|01-01-2025|M|M|
+|InsuranceCompany - Insurance - EndDateTime|01-01-2027|M|M|
 |InsuranceCompany - Insurance - InsuranceType|Tandverzekering (los) (code 'T' from code system 'Verzekeringssoort')|M|M|
 |InsuranceCompany - IdentificationNumber||M|M|
-|InsuranceCompany - OrganizationName|Verzekeraar Helderzicht|M|M|
-|InsuranceCompany - InsurantNumber|12345679|M|M|
-|AddressInformation - Street|Parksingel|M|M|
-|AddressInformation - HouseNumber|8|M|M|
+|InsuranceCompany - OrganizationName|Verzekeraar Levenslang|M|M|
+|InsuranceCompany - InsurantNumber|653478|M|M|
+|AddressInformation - Street|Achter Het Vleeshuis|M|M|
+|AddressInformation - HouseNumber|26|M|M|
 |AddressInformation - HouseNumberLetter||M|M|
 |AddressInformation - HouseNumberAddition||M|M|
 |AddressInformation - HouseNumberIndication||M|M|
-|AddressInformation - Postcode|9995 XX|M|M|
-|AddressInformation - PlaceOfResidence|Den Helder|M|M|
+|AddressInformation - Postcode|6211 GR|M|M|
+|AddressInformation - PlaceOfResidence|Maastricht|M|M|
 |AddressInformation - Municipality||M|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|M|M|
 |AddressInformation - AdditionalInformation||M|M|
@@ -202,47 +204,47 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - EmailAddresses - EmailAddress||M|M|
 |ContactInformation - EmailAddresses - EmailAddressType||M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 5. MedMij Core: Behandeldoel
 
-### 5.1 Treatment Objective: Trekken snijtand linksboven
+### 5.1 Treatment Objective: Trekken snijtand rechtsonder
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|fa406aee-3588-4c45-b282-c4a3fb5464de (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|d865180d-cc15-4a33-908c-53f7fc945adb (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime||M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|DesiredHealthcareResult|Trekken snijtand linksboven|M|M|
+|DesiredHealthcareResult|Trekken snijtand rechtsonder|M|M|
 |DesiredHealthCondition - StatusName||M|M|
 |DesiredHealthCondition - StatusValue||M|M|
 |DesiredHealthCondition - StatusDate||M|M|
 |DesiredHealthCondition - Comment||M|M|
 |DesiredHealthCondition - MedicalDevice||C|M|
-|Problem|Malocclusie met scheefstand van de snijtand linksboven|S|M|
+|Problem|Malocclusie met scheefstand van de snijtand rechtsonder|S|M|
 |Priority|Hoge prioriteit (code 'high-priority' from code system 'GoalPriority')|C|M|
 
-#### 5.1.1. Problem: Malocclusie met scheefstand van de snijtand linksboven (referentiedata)
+#### 5.1.1. Problem: Malocclusie met scheefstand van de snijtand rechtsonder (referentiedata)
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')|-|M|
 |ProblemName|malocclusie van tanden en/of kiezen (code '47944004' from code system 'SNOMED CT')|S|M|
-|FurtherSpecificationProblemName|Malocclusie met scheefstand van de snijtand linksboven|-|M|
-|ProblemAnatomicalLocation - Location|bovenste tandboog (code '39481002' from code system 'SNOMED CT')|-|M|
+|FurtherSpecificationProblemName|Malocclusie met scheefstand van de snijtand rechtsonder|-|M|
+|ProblemAnatomicalLocation - Location|onderste tandboog (code '88176008' from code system 'SNOMED CT')|-|M|
 |ProblemAnatomicalLocation - Laterality||-|M|
 |ProblemStartDate|15-11-2023|-|M|
 |ProblemEndDate||-|M|
 |ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
 |VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
-|Comment|Malocclusie met scheefstand van de snijtand linksboven; orthodontische behandeling met vaste beugel gepland na paro-stabilisatie en extractie.|-|M|
+|Comment|Malocclusie met scheefstand van de snijtand rechtsonder; orthodontische behandeling met transparante aligner gepland na paro-stabilisatie en extractie.|-|M|
 
 ### 5.2 Treatment Objective: Wortelpuntoperatie (apexresectie)
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|594f942b-f84f-43db-85e8-f473b7187428 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|1c0f1aa9-78e6-4fae-bdef-e569520de7ad (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime||M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -259,7 +261,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|9fe343ae-b170-4a5f-9491-9fb9eaebca23 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|IdentificationNumber|f51b54cf-d589-4b35-9bf8-048a2506d9fe (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime||M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
@@ -267,52 +269,52 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |DesiredHealthCondition - StatusName|kan kauwen (code '288919008' from code system 'SNOMED CT')|M|M|
 |DesiredHealthCondition - StatusValue|geen probleem met kauwen (code '162019007' from code system 'SNOMED CT')|M|M|
 |DesiredHealthCondition - StatusDate|01-08-2025|M|M|
-|DesiredHealthCondition - Comment|Na extractie snijtand linksboven en orthodontische behandeling met vaste beugel moet het kauwen weer klachtenvrij zijn.|M|M|
-|DesiredHealthCondition - MedicalDevice|Vaste multibracket-beugel bovenboog|C|M|
-|Problem|Malocclusie met scheefstand van de snijtand linksboven|S|M|
+|DesiredHealthCondition - Comment|Na extractie snijtand rechtsonder en orthodontische behandeling met transparante aligner moet het kauwen weer klachtenvrij zijn.|M|M|
+|DesiredHealthCondition - MedicalDevice|Transparante aligner onderboog|C|M|
+|Problem|Malocclusie met scheefstand van de snijtand rechtsonder|S|M|
 |Priority|Hoge prioriteit (code 'high-priority' from code system 'GoalPriority')|C|M|
 
-#### 5.3.1 Medical Device: Vaste multibracket-beugel bovenboog (referentiedata)
+#### 5.3.1 Medical Device: Transparante aligner onderboog (referentiedata)
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |Product - ProductID|(01)08712345678906(11)240115(17)290115(10)ORTHO24A(21)BVDS0001|-|M|
 |Product - ProductType|orthodontische apparatuur (code '25742001' from code system 'SNOMED CT')|-|M|
-|ProductDescription|Vaste multibracket-beugel voor de bovenboog|C|M|
-|AnatomicalLocation - Location|bovenste tandboog (code '39481002' from code system 'SNOMED CT')|-|M|
+|ProductDescription|Transparante aligner voor de onderboog|C|M|
+|AnatomicalLocation - Location|onderste tandboog (code '88176008' from code system 'SNOMED CT')|-|M|
 |AnatomicalLocation - Laterality||-|M|
-|Indication|Malocclusie met scheefstand van de snijtand linksboven|-|M|
+|Indication|Malocclusie met scheefstand van de snijtand rechtsonder|-|M|
 |StartDate|01-02-2024|-|M|
 |EndDate|01-08-2025|-|M|
-|Comment|Vaste multibracket-beugel in de bovenboog geplaatst na paro-stabilisatie en extractie; controle elke zes weken.|-|M|
-|Location|Orthodontiepraktijk Dijkstra|-|M|
-|HealthProfessional|B. Dijkstra, Orthodontist|-|M|
+|Comment|Transparante aligner in de onderboog geplaatst na paro-stabilisatie en extractie; controle elke zes weken.|-|M|
+|Location|Orthodontiepraktijk Breekijzer B.V.|-|M|
+|HealthProfessional|A. Müller, Orthodontist|-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 6. MedMij Core: Health Professional (referentiedata)
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|HealthProfessionalIdentificationNumber|12000003 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
+|HealthProfessionalIdentificationNumber|12000512 (in identifier system 'BIG register inschrijvingsnummer')|-|M|
 |NameInformation - FirstNames||S|M|
-|NameInformation - Initials|B.|S|M|
+|NameInformation - Initials|A.|S|M|
 |NameInformation - GivenName||S|M|
 |NameInformation - NameUsage||S|M|
 |NameInformation - LastName - Prefix||S|M|
-|NameInformation - LastName - LastName|Dijkstra|S|M|
+|NameInformation - LastName - LastName|Müller|S|M|
 |NameInformation - LastNamePartner - PartnerPrefix||S|M|
 |NameInformation - LastNamePartner - PartnerLastName||S|M|
 |NameInformation - Titles||S|M|
 |Speciality|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|S|M|
 |Gender||-|M|
-|AddressInformation - Street|Stationsstraat|-|M|
-|AddressInformation - HouseNumber|18|-|M|
+|AddressInformation - Street|Daalderweg|-|M|
+|AddressInformation - HouseNumber|1|-|M|
 |AddressInformation - HouseNumberLetter||-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|4611 XX|-|M|
-|AddressInformation - PlaceOfResidence|Bergen op Zoom|-|M|
+|AddressInformation - Postcode|6109 AL|-|M|
+|AddressInformation - PlaceOfResidence|Ohé en Laak|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
@@ -321,33 +323,33 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
-|ContactInformation - EmailAddresses - EmailAddress|<dijkstra@orthodontiedijkstra.nl>|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<muller@orthodontie-breekijzer.nl>|-|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Zakelijk e-mailadres (code 'WP' from code system 'AddressUse')|-|M|
-|HealthcareProvider|Orthodontiepraktijk Dijkstra|-|M|
+|HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|-|M|
 |HealthProfessionalRole||-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 7. MedMij Core: Healthcare Provider (referentiedata)
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|HealthcareProviderIdentificationNumber|13004567 (in identifier system 'Vektis AGB-zorgverlener tabel')|-|M|
-|OrganizationName|Orthodontiepraktijk Dijkstra|M|M|
+|HealthcareProviderIdentificationNumber|12005544 (in identifier system 'Vektis AGB-zorgverlener tabel')|-|M|
+|OrganizationName|Orthodontiepraktijk Breekijzer B.V.|M|M|
 |DepartmentSpeciality|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ContactInformation - TelephoneNumbers - TelephoneNumber|0164123456|-|M|
+|ContactInformation - TelephoneNumbers - TelephoneNumber|0475222123|-|M|
 |ContactInformation - TelephoneNumbers - TelecomType||-|M|
 |ContactInformation - TelephoneNumbers - NumberType|Zakelijk telefoonnummer (code 'WP' from code system 'AddressUse')|-|M|
 |ContactInformation - TelephoneNumbers - Comment||-|M|
-|ContactInformation - EmailAddresses - EmailAddress|<info@orthodontiedijkstra.nl>|-|M|
+|ContactInformation - EmailAddresses - EmailAddress|<info@orthodontie-breekijzer.nl>|-|M|
 |ContactInformation - EmailAddresses - EmailAddressType|Zakelijk e-mailadres (code 'WP' from code system 'AddressUse')|-|M|
-|AddressInformation - Street|Stationsstraat|-|M|
-|AddressInformation - HouseNumber|18|-|M|
+|AddressInformation - Street|Daalderweg|-|M|
+|AddressInformation - HouseNumber|1|-|M|
 |AddressInformation - HouseNumberLetter||-|M|
 |AddressInformation - HouseNumberAddition||-|M|
 |AddressInformation - HouseNumberIndication||-|M|
-|AddressInformation - Postcode|4611 XX|-|M|
-|AddressInformation - PlaceOfResidence|Bergen op Zoom|-|M|
+|AddressInformation - Postcode|6109 AL|-|M|
+|AddressInformation - PlaceOfResidence|Ohé en Laak|-|M|
 |AddressInformation - Municipality||-|M|
 |AddressInformation - Country|Nederland (code 'NL' from code system 'ISO 3166-1 (alpha-2)')|-|M|
 |AddressInformation - AdditionalInformation||-|M|
@@ -356,75 +358,75 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |OrganizationLocation - LocationName||-|M|
 |OrganizationLocation - LocationNumber||-|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 8. Verzamelen Mondzorg: Cariësrisico
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|7d351e57-3ee3-4a7c-8e93-2c3789d0314a (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Orthodontiepraktijk Dijkstra|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|IdentificationNumber|3f50d1d5-c0d9-4560-9d88-136c807cb93f (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|CariesRiskValue|verhoogd (code '35105006' from code system 'SNOMED CT')|M|M|
-|Performer|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Verhoogd risico mede i.v.m. comorbiditeit (nierziekte, bloedarmoede).|M|M|
+|CariesRiskValue|laag (code '62482003' from code system 'SNOMED CT')|M|M|
+|Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
+|Comment||M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 9. Verzamelen Mondzorg: Dental Fitness - niet aanwezig
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 10. Verzamelen Mondzorg: Mondhygiëne
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|f8d64a19-1350-4c20-9567-9395b8ba0978 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Orthodontiepraktijk Dijkstra|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|IdentificationNumber|de00e9d8-c703-4099-9206-e8312f41d896 (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |OralHygieneValue|goed (code '20572008' from code system 'SNOMED CT')|M|M|
-|Performer|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Goede mondhygiëne; eerdere parodontitis met stabiele restpockets.|M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 11. Verzamelen Mondzorg: Parafunctionele activiteit
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|87ecdf20-f2b0-4024-aaf7-67548be399a4 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Orthodontiepraktijk Dijkstra|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|IdentificationNumber|57a9e91e-e828-487a-9744-8deb71b2db08 (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ParafunctionalActivityValue|Tanden knarsen tijdens slaap|M|M|
-|Performer|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
+|Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment||M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|04f2e128-5ce8-491f-b518-b6afe4c69447 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Orthodontiepraktijk Dijkstra|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|IdentificationNumber|195d8c47-374e-43f9-8319-3a0c3388a7a0 (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|PeriodicPeriodontalScreeningScoreValue|Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
-|Performer|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Verwezen naar paro; orthodontische behandeling pas na paro-stabilisatie (jan–feb 2024).|M|M|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
+|Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
+|Comment|orthodontische behandeling kan gestart worden|M|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
 
 ## 13. Verzamelen Mondzorg: Verrichting
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
-|IdentificationNumber|1b48b2b6-2a04-41b6-a86b-06652937a253 (in identifier system '<https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Orthodontiepraktijk Dijkstra|M (OrganizationName, Health Provider)|M|
-|StartDateTime|01-01-2024|M|M|
+|IdentificationNumber|93ffd89f-0b65-450b-a515-55846d0fdd7a (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M (OrganizationName, Health Provider)|M|
+|StartDateTime|29-02-2024|M|M|
 |EndDateTime||M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ProcedureType|Eerste consult (code 'F121A' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
@@ -441,7 +443,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Indication - ProblemStatus||-|M|
 |Indication - VerificationStatus||-|M|
 |Indication - Comment||-|M|
-|Location|Orthodontiepraktijk Dijkstra|M (OrganizationName, Health Provider)|M|
-|Performer|B. Dijkstra, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Orthodontiepraktijk Breekijzer B.V.|M (OrganizationName, Health Provider)|M|
+|Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 
-[Terug naar boven](#testdossier3-xxx_vandestok)
+[Terug naar boven](#testdossier3-xxx_kuiper)
