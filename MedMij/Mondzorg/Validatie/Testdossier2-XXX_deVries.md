@@ -3,19 +3,19 @@
 Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-2?version=1.0.0-rc.2)
 
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
-[1.1 ASA-score: 11-02-2022](#11-asa-score-11-02-2022)<br>
-[1.2 ASA-score: 11-04-2022](#12-asa-score-11-04-2022)<br>
-[1.3 ASA-score: 01-01-2015](#13-asa-score-01-01-2015)<br>
+[1.1 ASA-score: 31-01-2023](#11-asa-score-31-01-2023)<br>
+[1.2 ASA-score: 19-04-2022](#12-asa-score-19-04-2022)<br>
+[1.3 ASA-score: 01-03-2021](#13-asa-score-01-03-2021)<br>
 [2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact)<br>
-[2.1 Encounter: 22-07-2023](#21-encounter-22-07-2023)<br>
-[2.2 Encounter: 11-02-2022](#22-encounter-11-02-2022)<br>
+[2.1 Encounter: 31-01-2023](#21-encounter-31-01-2023)<br>
+[2.2 Encounter: 19-04-2022](#22-encounter-19-04-2022)<br>
 [2.3 Encounter:  no date](#23-encounter-no-date)<br>
 [3. MedMij Core: Patiënt 1.0.0-rc.3](#3-medmij-core-patiënt)<br>
 [3.1 Patiënt: Daan de Vries](#31-patiënt-daan-de-vries)<br>
 [3.2 Contactpersson: S. Bakker](#32-contactpersson-s-bakker)<br>
 [4. MedMij Core: Betaler 1.0.0-rc3](#4-medmij-core-betaler)<br>
 [4.1 Payer: Daan de Vries](#41-payer-daan-de-vries)<br>
-[4.2. Payer: Zorgverzekeraar Horizon N.V.](#42-payer-zorgverzekeraar-horizon-nv)<br>
+[4.2. Payer: Verzekeraar Geld 1-2-3](#42-payer-verzekeraar-geld-1-2-3)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Gewenste gezondheidstoestand: gaatje in je tand of kies, specifiek doel: normaal](#51-treatment-objective-gewenste-gezondheidstoestand-gaatje-in-je-tand-of-kies-specifiek-doel-normaal)<br>
 [5.2 Treatment Objective: Verbeteren mondhygiëne en tandsteenreductie](#52-treatment-objective-verbeteren-mondhygiëne-en-tandsteenreductie)<br>
@@ -27,63 +27,63 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [7.1 Healthcare Provider: Kies en Keurig B.V.](#71-healthcare-provider-kies-en-keurig-bv)<br>
 [7.2 Healthcare Provider: Locatie Kies](#72-healthcare-provider-locatie-kies)<br>
 [8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico)<br>
-[8.1 Caries Risk: 11-02-2022](#81-caries-risk-11-02-2022)<br>
-[8.2 Caries Risk: 11-04-2022](#82-caries-risk-11-04-2022)<br>
-[8.3 Caries Risk: 01-01-2015](#83-caries-risk-01-01-2015)<br>
+[8.1 Caries Risk: 31-01-2023](#81-caries-risk-31-01-2023)<br>
+[8.2 Caries Risk: 19-04-2022](#82-caries-risk-19-04-2022)<br>
+[8.3 Caries Risk: 01-03-2021](#83-caries-risk-01-03-2021)<br>
 [9. Verzamelen Mondzorg: Dental Fitness 1.0.0-rc2](#9-verzamelen-mondzorg-dental-fitness)<br>
-[9.1 Dental Fitness: 11-02-2022](#91-dental-fitness-11-02-2022)<br>
-[9.2 Dental Fitness: 11-04-2022](#92-dental-fitness-11-04-2022)<br>
-[9.3 Dental Fitness: 01-01-2015](#93-dental-fitness-01-01-2015)<br>
+[9.1 Dental Fitness: 31-01-2023](#91-dental-fitness-31-01-2023)<br>
+[9.2 Dental Fitness: 19-04-2022](#92-dental-fitness-19-04-2022)<br>
+[9.3 Dental Fitness: 01-03-2021](#93-dental-fitness-01-03-2021)<br>
 [10. Verzamelen Mondzorg: Mondhygiëne 1.0.0-rc2](#10-verzamelen-mondzorg-mondhygiëne)<br>
-[10.1 Oral Hygiene: 11-02-2022](#101-oral-hygiene-11-02-2022)<br>
-[10.2 Oral Hygiene: 11-04-2022](#102-oral-hygiene-11-04-2022)<br>
-[10.3 Oral Hygiene: 01-01-2015](#103-oral-hygiene-01-01-2015)<br>
+[10.1 Oral Hygiene: 31-01-2023](#101-oral-hygiene-31-01-2023)<br>
+[10.2 Oral Hygiene: 19-04-2022](#102-oral-hygiene-19-04-2022)<br>
+[10.3 Oral Hygiene: 01-03-2021](#103-oral-hygiene-01-03-2021)<br>
 [11. Verzamelen Mondzorg: Parafunctionele activiteit 1.0.0-rc2](#11-verzamelen-mondzorg-parafunctionele-activiteit)<br>
-[11.1 Parafunctional Activity: 11-02-2022](#111-parafunctional-activity-11-02-2022)<br>
-[11.2 Parafunctional Activity: 11-04-2022](#112-parafunctional-activity-11-04-2022)<br>
-[11.3 Parafunctional Activity: 01-01-2015](#113-parafunctional-activity-01-01-2015)<br>
+[11.1 Parafunctional Activity: 31-01-2023](#111-parafunctional-activity-31-01-2023)<br>
+[11.2 Parafunctional Activity: 19-04-2022](#112-parafunctional-activity-19-04-2022)<br>
+[11.3 Parafunctional Activity: 01-03-2021](#113-parafunctional-activity-01-03-2021)<br>
 [12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score 1.0.0-rc2](#12-verzamelen-mondzorg-periodieke-parodontale-screening-score)<br>
-[12.1 Periodic Periodontal Screening Score: 11-02-2022](#121-periodic-periodontal-screening-score-11-02-2022)<br>
-[12.2 Periodic Periodontal Screening Score: 11-04-2022](#122-periodic-periodontal-screening-score-11-04-2022)<br>
-[12.3 Periodic Periodontal Screening Score: 01-01-2015](#123-periodic-periodontal-screening-score-01-01-2015)<br>
+[12.1 Periodic Periodontal Screening Score: 31-01-2023](#121-periodic-periodontal-screening-score-31-01-2023)<br>
+[12.2 Periodic Periodontal Screening Score: 19-04-2022](#122-periodic-periodontal-screening-score-19-04-2022)<br>
+[12.3 Periodic Periodontal Screening Score: 01-03-2021](#123-periodic-periodontal-screening-score-01-03-2021)<br>
 [13. Verzamelen Mondzorg: Verrichting 1.0.0-rc2](#13-verzamelen-mondzorg-verrichting)<br>
-[13.1 Procedure: Maken en beoordelen kleine röntgenfoto](#131-procedure-maken-en-beoordelen-kleine-röntgenfoto)<br>
-[13.2. Procedure: Eénvlaksvulling composiet](#132-procedure-eénvlaksvulling-composiet)<br>
+[13.1 Procedure: Eénvlaksvulling composiet](#131-procedure-eénvlaksvulling-composiet)<br>
+[13.2 Procedure: Maken en beoordelen kaakoverzichtsfoto (OPG)](#132-procedure-maken-en-beoordelen-kaakoverzichtsfoto-opg)<br>
 [13.3 Procedure: Gebitsreiniging](#133-procedure-gebitsreiniging)<br>
 
 ## 1. MedMij Core: ASA-score
 
-### 1.1 ASA-score: 11-02-2022
+### 1.1 ASA-score: 31-01-2023
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|14f9432e-1452-447e-9b2f-4504443cab82 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-02-2022 10:43|M|M|
+|EffectiveDateTime|31-01-2023 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ASAScoreValue|ASA-score 2 (code '413496000' from code system 'SNOMED CT')|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie Cetirizine|M|M|
+|Comment|Allergisch voor hooikoorts, gestopt met roken, gebruikt medicatie antihistaminica|M|M|
 
-### 1.2 ASA-score: 11-04-2022
+### 1.2 ASA-score: 19-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|5caaa5c3-c199-4b43-b3b2-86892d79adfb (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-04-2022 09:15|M|M|
+|EffectiveDateTime|19-04-2022 09:15|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ASAScoreValue|ASA-score 3 (code '413497009' from code system 'SNOMED CT')|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Acute luchtwegklachten bij hooikoorts; rookt nog; Cetirizine onvoldoende werkzaam. Extra voorzichtigheid bij lokale anesthesie.|M|M|
+|Comment|Acute langdurige luchtwegklachten, oorzaak onbekend; rookt 10 sigaren per dag; net antihistaminica gestart, nog onvoldoende werkzaam. Extra voorzichtigheid bij lokale anesthesie.|M|M|
 
-### 1.3 ASA-score: 01-01-2015
+### 1.3 ASA-score: 01-03-2021
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|29dd743a-95e1-4d3f-aa95-eb3bb03458bf (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2015|M|M|
+|EffectiveDateTime|01-03-2021|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ASAScoreValue|ASA-score 1 (code '413495001' from code system 'SNOMED CT')|M|M|
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
@@ -93,26 +93,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 2. MedMij Core: Contact
 
-### 2.1 Encounter: 22-07-2023
-
-|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
-|:--|:--|:--:|:--:|
-|IdentificationNumber|3ea6b879-f3da-4c99-9a65-819e8a2e09a2 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
-|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Second opinion|M|M|
-|ContactWith|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Location|Locatie Kies|M  (OrganizationName, Health Provider)|M|
-|StartDateTime|22-07-2023 09:00|M|M|
-|EndDateTime|22-07-2023 09:30|M|M|
-|ContactReason - Problem|Cariës rechterkies|S|M|
-|ContactReason - Procedure||S|M|
-|ContactReason - DeviatingResult||S|M|
-|ContactReason - CommentContactReason|Second opinion vanwege aanhoudende klachten en afwijkende parodontale screening|M|M|
-|Origin||-|M|
-|Destination|Eigen woonomgeving (code '264362003' from code system 'SNOMED CT')|-|M|
-
-### 2.2 Encounter: 11-02-2022
+### 2.1 Encounter: 31-01-2023
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
@@ -122,14 +103,33 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Periodiek preventief onderzoek|M|M|
 |ContactWith|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Location|Locatie Kies|M  (OrganizationName, Health Provider)|M|
-|StartDateTime|11-02-2022 10:00|M|M|
-|EndDateTime|11-02-2022 11:00|M|M|
-|ContactReason - Problem||S|M|
-|ContactReason - Procedure|Maken en beoordelen kleine röntgenfoto|S|M|
+|StartDateTime|31-01-2023 10:00|M|M|
+|EndDateTime|31-01-2023 11:00|M|M|
+|ContactReason - Problem|Cariës rechterkies|S|M|
+|ContactReason - Procedure||S|M|
 |ContactReason - DeviatingResult||S|M|
-|ContactReason - CommentContactReason|Periodiek preventief onderzoek; kleine röntgenfoto gemaakt en beoordeeld, daarbij cariës rechterkies vastgesteld|M|M|
+|ContactReason - CommentContactReason|Second opinion vanwege aanhoudende klachten en afwijkende parodontale screening|M|M|
 |Origin||-|M|
 |Destination||-|M|
+
+### 2.2 Encounter: 19-04-2022
+
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+|:--|:--|:--:|:--:|
+|IdentificationNumber|3ea6b879-f3da-4c99-9a65-819e8a2e09a2 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
+|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
+|ContactType|Anders (code 'OTH' from code system 'NullFlavor'): Second opinion|M|M|
+|ContactWith|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+|Location|Locatie Kies|M  (OrganizationName, Health Provider)|M|
+|StartDateTime|21-08-2023 09:00|M|M|
+|EndDateTime|21-08-2023 09:30|M|M|
+|ContactReason - Problem||S|M|
+|ContactReason - Procedure|Maken en beoordelen kaakoverzichtsfoto (OPG)|S|M|
+|ContactReason - DeviatingResult||S|M|
+|ContactReason - CommentContactReason|Periodiek preventief onderzoek; kaakverzichtsfoto gemaakt en beoordeeld, mogelijke cariës rechterkies vastgesteld|M|M|
+|Origin||-|M|
+|Destination|Eigen woonomgeving (code '264362003' from code system 'SNOMED CT')|-|M|
 
 ### 2.3 Encounter: no date
 
@@ -311,7 +311,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |DesiredHealthcareResult||M|M|
 |DesiredHealthCondition - StatusName|gaatje in je tand of kies (code '80967001' from code system 'SNOMED CT')|M|M|
 |DesiredHealthCondition - StatusValue|normaal (code '17621005' from code system 'SNOMED CT')|M|M|
-|DesiredHealthCondition - StatusDate|11-04-2022|M|M|
+|DesiredHealthCondition - StatusDate|31-01-2023|M|M|
 |DesiredHealthCondition - Comment|Caviteiten in de rechterkies restaureren met composiet.|M|M|
 |DesiredHealthCondition - MedicalDevice||C|M|
 |Problem|Cariës rechterkies|S|M|
@@ -326,7 +326,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |FurtherSpecificationProblemName|Cariës rechterkies|-|M|
 |ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|-|M|
 |ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
-|ProblemStartDate|11-02-2022|-|M|
+|ProblemStartDate|19-04-2022|-|M|
 |ProblemEndDate||-|M|
 |ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
 |VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
@@ -360,8 +360,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |DesiredHealthcareResult||M|M|
 |DesiredHealthCondition - StatusName|kan kauwen (code '288919008' from code system 'SNOMED CT')|M|M|
 |DesiredHealthCondition - StatusValue|geen probleem met kauwen (code '162019007' from code system 'SNOMED CT')|M|M|
-|DesiredHealthCondition - StatusDate|11-04-2022|M|M|
-|DesiredHealthCondition - Comment|Na restauratie van de cariës in de rechterkies moet kauwen weer klachtenvrij zijn.|M|M|
+|DesiredHealthCondition - StatusDate|19-04-2022|M|M|
+|DesiredHealthCondition - Comment|In de gaten houden of cariës in de rechterkies klachten bij kauwen veroorzaakt.|M|M|
 |DesiredHealthCondition - MedicalDevice||C|M|
 |Problem|Cariës rechterkies|S|M|
 |Priority||C|M|
@@ -506,37 +506,37 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 8. Verzamelen Mondzorg: Cariësrisico
 
-### 8.1 Caries Risk: 11-02-2022
+### 8.1 Caries Risk: 31-01-2023
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|57ab56d4-d5a0-4238-bc67-86605766e4f7 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-02-2022 10:43|M|M|
+|EffectiveDateTime|31-01-2023 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |CariesRiskValue|verhoogd (code '35105006' from code system 'SNOMED CT')|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Advies: inname van vruchtensap beperken en niet direct na consumptie poetsen.|M|M|
 
-### 8.2 Caries Risk: 11-04-2022
+### 8.2 Caries Risk: 19-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|122f908d-8503-4192-a60c-c49be9e5ddc3 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-04-2022 09:20|M|M|
+|EffectiveDateTime|19-04-2022 09:20|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|CariesRiskValue|hoog (code '75540009' from code system 'SNOMED CT')|M|M|
+|CariesRiskValue|matig (code '6736007' from code system 'SNOMED CT')|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Actieve cariës rechterkies en aanhoudend hoog suikergebruik; restauratie vandaag uitgevoerd.|M|M|
 
-### 8.3 Caries Risk: 01-01-2015
+### 8.3 Caries Risk: 01-03-2021
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|becf28ef-fedb-4f18-889c-3cb62e8cf0d3 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2015|M|M|
+|EffectiveDateTime|01-03-2021|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |CariesRiskValue|laag (code '62482003' from code system 'SNOMED CT')|M|M|
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
@@ -546,37 +546,37 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 9. Verzamelen Mondzorg: Dental Fitness
 
-### 9.1 Dental Fitness: 11-02-2022
+### 9.1 Dental Fitness: 31-01-2023
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|090df8b9-5ed6-41d7-a850-82eef343bb60 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-02-2022 10:43|M|M|
+|EffectiveDateTime|31-01-2023 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DentalFitnessValue|klasse 3 (code '258394001' from code system 'SNOMED CT')|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Actieve cariës en slechte mondhygiëne met aanhoudende klachten; onbehandeld waarschijnlijk noodgeval binnen 12 maanden.|M|M|
 
-### 9.2 Dental Fitness: 11-04-2022
+### 9.2 Dental Fitness: 19-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|f044d7be-ce3a-449a-a3a3-70de185536c7 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-04-2022 09:25|M|M|
+|EffectiveDateTime|19-04-2022 09:25|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DentalFitnessValue|klasse 2 (code '258393007' from code system 'SNOMED CT')|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Cariës rechterkies gerestaureerd; mondhygiëne nog matig, geen acute dreiging meer.|M|M|
 
-### 9.3 Dental Fitness: 01-01-2015
+### 9.3 Dental Fitness: 01-03-2021
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|6217c640-3abc-4ac2-a1bd-1187356ef321 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2015|M|M|
+|EffectiveDateTime|01-03-2021|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |DentalFitnessValue|klasse 1 (code '258392002' from code system 'SNOMED CT')|M|M|
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
@@ -586,37 +586,37 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 10. Verzamelen Mondzorg: Mondhygiëne
 
-### 10.1 Oral Hygiene: 11-02-2022
+### 10.1 Oral Hygiene: 31-01-2023
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|3ab05e2a-7a6b-4986-b812-79e0dc9e4f33 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-02-2022 10:43|M|M|
+|EffectiveDateTime|31-01-2023 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |OralHygieneValue|zeer slecht (code '1336219002' from code system 'SNOMED CT')|M|M|
 |Performer|Z. Olifant, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Veel tandsteen aanwezig|M|M|
 
-### 10.2 Oral Hygiene: 11-04-2022
+### 10.2 Oral Hygiene: 19-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|b9579f87-9949-4c66-9e53-0a38a61c0fad (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-04-2022 09:30|M|M|
+|EffectiveDateTime|19-04-2022 09:30|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |OralHygieneValue|slecht (code '556001' from code system 'SNOMED CT')|M|M|
 |Performer|Z. Olifant, Mondhygiënist|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Tandsteen deels gereduceerd na instructie; plaque buccaal nog aanwezig.|M|M|
 
-### 10.3 Oral Hygiene: 01-01-2015
+### 10.3 Oral Hygiene: 01-03-2021
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|94e74f10-9783-458c-9ad9-11ed4a95e615 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2015|M|M|
+|EffectiveDateTime|01-03-2021|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |OralHygieneValue|goed (code '20572008' from code system 'SNOMED CT')|M|M|
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
@@ -626,37 +626,37 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 11. Verzamelen Mondzorg: Parafunctionele activiteit
 
-### 11.1 Parafunctional Activity: 11-02-2022
+### 11.1 Parafunctional Activity: 31-01-2023
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|35b5541a-f39c-4a0f-8c1b-11b6c5ecc7a4 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-02-2022 10:43|M|M|
+|EffectiveDateTime|31-01-2023 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ParafunctionalActivityValue|Knarsen 's nachts|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Patiënt meldt ochtendklachten in de kaakspieren; mogelijk bijdragend aan klachten rechterkies.|M|M|
+|Comment|Patiënt meldt ochtendklachten in de kaakspieren, kaak klemmen verdwenen; mogelijk bijdragend aan klachten rechterkies, aandachtspunt na restauratie.|M|M|
 
-### 11.2 Parafunctional Activity: 11-04-2022
+### 11.2 Parafunctional Activity: 19-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|78c0bbdd-6dc8-47e0-a315-d6e18319a701 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-04-2022 09:35|M|M|
+|EffectiveDateTime|19-04-2022 09:35|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ParafunctionalActivityValue|Kaken klemmen overdag|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Naast nachtelijk knarsen ook overdag klemmen bij spanning; aandachtspunt na restauratie.|M|M|
+|Comment|Overdag klemmen bij spanning.|M|M|
 
-### 11.3 Parafunctional Activity: 01-01-2015
+### 11.3 Parafunctional Activity: 01-03-2021
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|da6ff6af-2f84-4483-b6f6-aa9994d183dd (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2015|M|M|
+|EffectiveDateTime|01-03-2021|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ParafunctionalActivityValue|Nagels bijten|M|M|
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
@@ -666,37 +666,37 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 12. Verzamelen Mondzorg: Periodieke Parodontale Screening-score
 
-### 12.1 Periodic Periodontal Screening Score: 11-02-2022
+### 12.1 Periodic Periodontal Screening Score: 31-01-2023
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|af0aa4ae-abdb-4969-a15f-6dbcc8100271 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-02-2022 10:43|M|M|
+|EffectiveDateTime|31-01-2023 10:43|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter = mogelijk in orde (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Paro-preventietraject|M|M|
 
-### 12.2 Periodic Periodontal Screening Score: 11-04-2022
+### 12.2 Periodic Periodontal Screening Score: 19-04-2022
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|e779fb86-a790-40b2-b5e1-40cbf7355942 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|11-04-2022 09:40|M|M|
+|EffectiveDateTime|19-04-2022 09:40|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PeriodicPeriodontalScreeningScoreValue|Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 |Comment|Locale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering.|M|M|
 
-### 12.3 Periodic Periodontal Screening Score: 01-01-2015
+### 12.3 Periodic Periodontal Screening Score: 01-03-2021
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|41108dc9-af10-40b0-80a7-1fe2c6d46d32 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2015|M|M|
+|EffectiveDateTime|01-03-2021|M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
 |PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
 |Performer||S (NameInformation & Speciality, Health Professional)|M|
@@ -706,16 +706,42 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 13. Verzamelen Mondzorg: Verrichting
 
-### 13.1 Procedure: Maken en beoordelen kleine röntgenfoto
+### 13.1 Procedure: Eénvlaksvulling composiet
+
+|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
+|:--|:--|:--:|:--:|
+|IdentificationNumber|32267bc7-82ce-4263-90f1-2e1c6394b767 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
+|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
+|StartDateTime|31-01-2023 09:00|M|M|
+|EndDateTime|31-01-2023 09:45|M|M|
+|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
+|ProcedureType|Eénvlaksvulling composiet (code 'V91' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureMethod|inbrengen (code '257867005' from code system 'SNOMED CT')|S|M|
+|ProcedureAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|C|M|
+|ProcedureAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemName|gaatje in je tand of kies (code '80967001' from code system 'SNOMED CT')|S|M|
+|Indication - FurtherSpecificationProblemName|Cariës rechterkies|-|M|
+|Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
+|Indication - ProblemStartDate|31-01-2023|-|M|
+|Indication - ProblemEndDate||-|M|
+|Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
+|Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
+|Indication - Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.|-|M|
+|Location|Locatie Kies|M (OrganizationName, Health Provider)|M|
+|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
+
+### 13.2 Procedure: Maken en beoordelen kaakoverzichtsfoto (OPG)
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |IdentificationNumber|d9f6e136-12e5-4ebe-b1c4-cc2cc06e371b (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
-|StartDateTime|11-02-2022|M|M|
+|StartDateTime|19-04-2022|M|M|
 |EndDateTime||M|M|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ProcedureType|Maken en beoordelen kleine röntgenfoto (code 'X10' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureType|Maken en beoordelen kaakoverzichtsfoto (OPG) (code 'X21' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
 |ProcedureMethod||S|M|
 |ProcedureAnatomicalLocation - Location||C|M|
 |ProcedureAnatomicalLocation - Laterality||-|M|
@@ -732,32 +758,6 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Location|Locatie Kies|M (OrganizationName, Health Provider)|M|
 |Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
 
-### 13.2 Procedure: Eénvlaksvulling composiet
-
-|Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
-|:--|:--|:--:|:--:|
-|IdentificationNumber|32267bc7-82ce-4263-90f1-2e1c6394b767 (in identifier system '<https://kies-en-keurig.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
-|HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
-|StartDateTime|11-04-2022 09:00|M|M|
-|EndDateTime|11-04-2022 09:45|M|M|
-|CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ProcedureType|Eénvlaksvulling composiet (code 'V91' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
-|ProcedureMethod|inbrengen (code '257867005' from code system 'SNOMED CT')|S|M|
-|ProcedureAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|C|M|
-|ProcedureAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
-|Indication - ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')|-|M|
-|Indication - ProblemName|gaatje in je tand of kies (code '80967001' from code system 'SNOMED CT')|S|M|
-|Indication - FurtherSpecificationProblemName|Cariës rechterkies|-|M|
-|Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|-|M|
-|Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|-|M|
-|Indication - ProblemStartDate|11-02-2022|-|M|
-|Indication - ProblemEndDate||-|M|
-|Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
-|Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
-|Indication - Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.|-|M|
-|Location|Locatie Kies|M (OrganizationName, Health Provider)|M|
-|Performer|L. del Águila-de Vries, Tandarts|S (NameInformation & Speciality, Health Professional)|M|
-
 ### 13.3 Procedure: Gebitsreiniging
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
@@ -766,7 +766,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider|Kies en Keurig B.V.|M (OrganizationName, Health Provider)|M|
 |StartDateTime||M|M|
 |EndDateTime||M|M|
-|ProcedureType|Gebitsreiniging (code 'M01' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
+|ProcedureType|Gebitsreiniging (code 'M03' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
 |ProcedureMethod||S|M|
 |ProcedureAnatomicalLocation - Location||C|M|
 |ProcedureAnatomicalLocation - Laterality||-|M|
