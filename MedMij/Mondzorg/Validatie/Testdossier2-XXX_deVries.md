@@ -18,6 +18,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [4.2. Payer: Verzekeraar Geld 1-2-3](#42-payer-verzekeraar-geld-1-2-3)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Gewenste gezondheidstoestand: gaatje in je tand of kies, specifiek doel: normaal](#51-treatment-objective-gewenste-gezondheidstoestand-gaatje-in-je-tand-of-kies-specifiek-doel-normaal)<br>
+[5.1.1 Problem - Cariës rechterkies (referentiedata)](#511-problem---cariës-rechterkies-referentiedata)<br>
 [5.2 Treatment Objective: Verbeteren mondhygiëne en tandsteenreductie](#52-treatment-objective-verbeteren-mondhygiëne-en-tandsteenreductie)<br>
 [5.3 Treatment Objective: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen](#53-treatment-objective-gewenste-gezondheidstoestand-kan-kauwen-specifiek-doel-geen-probleem-met-kauwen)<br>
 [6. MedMij Core: Health Professional 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-referentiedata)<br>

@@ -11,9 +11,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [4.1 Payer: Sam Kuiper](#41-payer-sam-kuiper)<br>
 [4.2 Payer: Verzekeraar Levenslang](#42-payer-verzekeraar-levenslang)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
-[5.1 Treatment Objective: Trekken snijtand linksboven](#51-treatment-objective-trekken-snijtand-linksboven)<br>
+[5.1 Treatment Objective: Trekken snijtand rechtsonder](#51-treatment-objective-trekken-snijtand-rechtsonder)<br>
+[5.1.1. Problem: Malocclusie met scheefstand van de snijtand rechtsonder (referentiedata)](#511-problem-malocclusie-met-scheefstand-van-de-snijtand-rechtsonder-referentiedata)<br>
 [5.2 Treatment Objective: Wortelpuntoperatie (apexresectie)](#52-treatment-objective-wortelpuntoperatie-apexresectie)<br>
 [5.3 Treatment Objective: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen](#53-treatment-objective-gewenste-gezondheidstoestand-kan-kauwen-specifiek-doel-geen-probleem-met-kauwen)<br>
+[5.3.1 Medical Device: Transparante aligner onderboog (referentiedata)](#531-medical-device-transparante-aligner-onderboog-referentiedata)<br>
 [6. MedMij Core: Health Professional data 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-referentiedata)<br>
 [7. MedMij Core: Healthcare Provider 1.0.0-rc.3 (referentiedata)](#7-medmij-core-healthcare-provider-referentiedata)<br>
 [8. Verzamelen Mondzorg: Cariësrisico 1.0.0-rc2](#8-verzamelen-mondzorg-cariësrisico)<br>
@@ -29,11 +31,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|0b1de392-854f-4708-925c-01886f3ea4bf (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|ASAScoreValue|ASA-score 3 (code '413497009' from code system 'SNOMED CT')|M|M|
+|ASAScoreValue|ASA-score 1 (code '413495001' from code system 'SNOMED CT')|M|M|
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Allergisch voor gluten, heeft nierziekte en bloedarmoede|M|M|
+|Comment||M|M|
 
 [Terug naar boven](#testdossier3-xxx_kuiper)
 
@@ -47,8 +49,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactType|Poliklinisch (code 'AMB' from code system 'ActCode')|M|M|
 |ContactWith|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
 |Location|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
-|StartDateTime|01-08-2025 09:00|M|M|
-|EndDateTime|01-08-2025 09:30|M|M|
+|StartDateTime|29-02-2024 09:00|M|M|
+|EndDateTime|29-02-2024 09:30|M|M|
 |ContactReason - Problem||S|M|
 |ContactReason - Procedure||S|M|
 |ContactReason - DeviatingResult||S|M|
@@ -206,7 +208,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 
 ## 5. MedMij Core: Behandeldoel
 
-### 5.1 Treatment Objective: Trekken snijtand linksboven
+### 5.1 Treatment Objective: Trekken snijtand rechtsonder
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
@@ -214,29 +216,29 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider||M  (OrganizationName, Health Provider)|M|
 |EffectiveDateTime||M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|DesiredHealthcareResult|Trekken snijtand linksboven|M|M|
+|DesiredHealthcareResult|Trekken snijtand rechtsonder|M|M|
 |DesiredHealthCondition - StatusName||M|M|
 |DesiredHealthCondition - StatusValue||M|M|
 |DesiredHealthCondition - StatusDate||M|M|
 |DesiredHealthCondition - Comment||M|M|
 |DesiredHealthCondition - MedicalDevice||C|M|
-|Problem|Malocclusie met scheefstand van de snijtand linksboven|S|M|
+|Problem|Malocclusie met scheefstand van de snijtand rechtsonder|S|M|
 |Priority|Hoge prioriteit (code 'high-priority' from code system 'GoalPriority')|C|M|
 
-#### 5.1.1. Problem: Malocclusie met scheefstand van de snijtand linksboven (referentiedata)
+#### 5.1.1. Problem: Malocclusie met scheefstand van de snijtand rechtsonder (referentiedata)
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |ProblemType|Diagnose (code '282291009' from code system 'SNOMED CT')|-|M|
 |ProblemName|malocclusie van tanden en/of kiezen (code '47944004' from code system 'SNOMED CT')|S|M|
-|FurtherSpecificationProblemName|Malocclusie met scheefstand van de snijtand linksboven|-|M|
-|ProblemAnatomicalLocation - Location|bovenste tandboog (code '39481002' from code system 'SNOMED CT')|-|M|
+|FurtherSpecificationProblemName|Malocclusie met scheefstand van de snijtand rechtsonder|-|M|
+|ProblemAnatomicalLocation - Location|onderste tandboog (code '88176008' from code system 'SNOMED CT')|-|M|
 |ProblemAnatomicalLocation - Laterality||-|M|
 |ProblemStartDate|15-11-2023|-|M|
 |ProblemEndDate||-|M|
 |ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|-|M|
 |VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|-|M|
-|Comment|Malocclusie met scheefstand van de snijtand linksboven; orthodontische behandeling met vaste beugel gepland na paro-stabilisatie en extractie.|-|M|
+|Comment|Malocclusie met scheefstand van de snijtand rechtsonder; orthodontische behandeling met transparante aligner gepland na paro-stabilisatie en extractie.|-|M|
 
 ### 5.2 Treatment Objective: Wortelpuntoperatie (apexresectie)
 
@@ -267,24 +269,24 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |DesiredHealthCondition - StatusName|kan kauwen (code '288919008' from code system 'SNOMED CT')|M|M|
 |DesiredHealthCondition - StatusValue|geen probleem met kauwen (code '162019007' from code system 'SNOMED CT')|M|M|
 |DesiredHealthCondition - StatusDate|01-08-2025|M|M|
-|DesiredHealthCondition - Comment|Na extractie snijtand linksboven en orthodontische behandeling met vaste beugel moet het kauwen weer klachtenvrij zijn.|M|M|
-|DesiredHealthCondition - MedicalDevice|Vaste multibracket-beugel bovenboog|C|M|
-|Problem|Malocclusie met scheefstand van de snijtand linksboven|S|M|
+|DesiredHealthCondition - Comment|Na extractie snijtand rechtsonder en orthodontische behandeling met transparante aligner moet het kauwen weer klachtenvrij zijn.|M|M|
+|DesiredHealthCondition - MedicalDevice|Transparante aligner onderboog|C|M|
+|Problem|Malocclusie met scheefstand van de snijtand rechtsonder|S|M|
 |Priority|Hoge prioriteit (code 'high-priority' from code system 'GoalPriority')|C|M|
 
-#### 5.3.1 Medical Device: Vaste multibracket-beugel bovenboog (referentiedata)
+#### 5.3.1 Medical Device: Transparante aligner onderboog (referentiedata)
 
 |Veld|Waarde|Prioriteit DVP|Prioriteit DVA|
 |:--|:--|:--:|:--:|
 |Product - ProductID|(01)08712345678906(11)240115(17)290115(10)ORTHO24A(21)BVDS0001|-|M|
 |Product - ProductType|orthodontische apparatuur (code '25742001' from code system 'SNOMED CT')|-|M|
-|ProductDescription|Vaste multibracket-beugel voor de bovenboog|C|M|
-|AnatomicalLocation - Location|bovenste tandboog (code '39481002' from code system 'SNOMED CT')|-|M|
+|ProductDescription|Transparante aligner voor de onderboog|C|M|
+|AnatomicalLocation - Location|onderste tandboog (code '88176008' from code system 'SNOMED CT')|-|M|
 |AnatomicalLocation - Laterality||-|M|
-|Indication|Malocclusie met scheefstand van de snijtand linksboven|-|M|
+|Indication|Malocclusie met scheefstand van de snijtand rechtsonder|-|M|
 |StartDate|01-02-2024|-|M|
 |EndDate|01-08-2025|-|M|
-|Comment|Vaste multibracket-beugel in de bovenboog geplaatst na paro-stabilisatie en extractie; controle elke zes weken.|-|M|
+|Comment|Transparante aligner in de onderboog geplaatst na paro-stabilisatie en extractie; controle elke zes weken.|-|M|
 |Location|Orthodontiepraktijk Breekijzer B.V.|-|M|
 |HealthProfessional|A. Müller, Orthodontist|-|M|
 
@@ -364,11 +366,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|3f50d1d5-c0d9-4560-9d88-136c807cb93f (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|CariesRiskValue|verhoogd (code '35105006' from code system 'SNOMED CT')|M|M|
+|CariesRiskValue|laag (code '62482003' from code system 'SNOMED CT')|M|M|
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Verhoogd risico mede i.v.m. comorbiditeit (nierziekte, bloedarmoede).|M|M|
+|Comment||M|M|
 
 [Terug naar boven](#testdossier3-xxx_kuiper)
 
@@ -382,7 +384,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|de00e9d8-c703-4099-9206-e8312f41d896 (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen'), Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|-|M|
 |OralHygieneValue|goed (code '20572008' from code system 'SNOMED CT')|M|M|
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
@@ -396,7 +398,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|57a9e91e-e828-487a-9744-8deb71b2db08 (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ParafunctionalActivityValue|Tanden knarsen tijdens slaap|M|M|
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
@@ -410,11 +412,11 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|195d8c47-374e-43f9-8319-3a0c3388a7a0 (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M  (OrganizationName, Health Provider)|M|
-|EffectiveDateTime|01-01-2024 10:43|M|M|
+|EffectiveDateTime|29-02-2024 10:43|M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
-|PeriodicPeriodontalScreeningScoreValue|Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|M|M|
 |Performer|A. Müller, Orthodontist|S (NameInformation & Speciality, Health Professional)|M|
-|Comment|Verwezen naar paro; orthodontische behandeling pas na paro-stabilisatie (jan–feb 2024).|M|M|
+|Comment|orthodontische behandeling kan gestart worden|M|M|
 
 [Terug naar boven](#testdossier3-xxx_kuiper)
 
@@ -424,7 +426,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |:--|:--|:--:|:--:|
 |IdentificationNumber|93ffd89f-0b65-450b-a515-55846d0fdd7a (in identifier system '<https://orthodontiepraktijk-breekijzer.nl/fhir/NamingSystem/resource-business-identifier>')|-|M|
 |HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|M (OrganizationName, Health Provider)|M|
-|StartDateTime|01-01-2024|M|M|
+|StartDateTime|29-02-2024|M|M|
 |EndDateTime||M|M|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|-|M|
 |ProcedureType|Eerste consult (code 'F121A' from code system 'Vektis Prestatiecodelijst Mondzorg')|M|M|
