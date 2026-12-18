@@ -361,7 +361,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |DesiredHealthcareResult||
 |DesiredHealthCondition - StatusName|kan kauwen (code '288919008' from code system 'SNOMED CT')|
 |DesiredHealthCondition - StatusValue|geen probleem met kauwen (code '162019007' from code system 'SNOMED CT')|
-|DesiredHealthCondition - StatusDate|19-04-2022|
+|DesiredHealthCondition - StatusDate|31-01-2023|
 |DesiredHealthCondition - Comment|In de gaten houden of cariës in de rechterkies klachten bij kauwen veroorzaakt.|
 |DesiredHealthCondition - MedicalDevice||
 |Problem|Cariës rechterkies|
