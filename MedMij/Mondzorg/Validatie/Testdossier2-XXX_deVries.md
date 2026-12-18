@@ -327,9 +327,9 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |FurtherSpecificationProblemName|Cariës rechterkies|
 |ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|
 |ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|
-|ProblemStartDate|19-04-2022|
-|ProblemEndDate||
-|ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|
+|ProblemStartDate|31-01-2023|
+|ProblemEndDate|01-02-2023|
+|ProblemStatus|Niet actueel (code '73425007' from code system 'SNOMED CT')|
 |VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|
 |Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.|
 
@@ -726,8 +726,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|
 |Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|
 |Indication - ProblemStartDate|31-01-2023|
-|Indication - ProblemEndDate|31-01-2023|
-|Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|
+|Indication - ProblemEndDate|01-02-2023|
+|Indication - ProblemStatus|Niet actueel (code '73425007' from code system 'SNOMED CT')|
 |Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|
 |Indication - Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.|
 |Location|Locatie Kies|

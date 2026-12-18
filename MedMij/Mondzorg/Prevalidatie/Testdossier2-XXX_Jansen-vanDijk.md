@@ -18,6 +18,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 [4.2. Payer: Zorgverzekeraar Horizon N.V.](#42-payer-zorgverzekeraar-horizon-nv)<br>
 [5. MedMij Core: Behandeldoel 1.0.0-rc3](#5-medmij-core-behandeldoel)<br>
 [5.1 Treatment Objective: Gewenste gezondheidstoestand: gaatje in je tand of kies, specifiek doel: normaal](#51-treatment-objective-gewenste-gezondheidstoestand-gaatje-in-je-tand-of-kies-specifiek-doel-normaal)<br>
+[5.1.1 Problem - Cariës rechterkies (referentiedata)](#511-problem---cariës-rechterkies-referentiedata)<br>
 [5.2 Treatment Objective: Verbeteren mondhygiëne en tandsteenreductie](#52-treatment-objective-verbeteren-mondhygiëne-en-tandsteenreductie)<br>
 [5.3 Treatment Objective: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen](#53-treatment-objective-gewenste-gezondheidstoestand-kan-kauwen-specifiek-doel-geen-probleem-met-kauwen)<br>
 [6. MedMij Core: Health Professional 1.0.0-rc.3 (referentiedata)](#6-medmij-core-health-professional-referentiedata)<br>
@@ -327,8 +328,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|
 |ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|
 |ProblemStartDate|11-02-2022|
-|ProblemEndDate||
-|ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|
+|ProblemEndDate|23-07-2023|
+|ProblemStatus|Niet actueel (code '73425007' from code system 'SNOMED CT')|
 |VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|
 |Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.|
 
@@ -751,8 +752,8 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Indication - ProblemAnatomicalLocation - Location|tand en/of kies (code '38199008' from code system 'SNOMED CT')|
 |Indication - ProblemAnatomicalLocation - Laterality|Rechts (code '24028007' from code system 'SNOMED CT')|
 |Indication - ProblemStartDate|11-02-2022|
-|Indication - ProblemEndDate|11-02-2022|
-|Indication - ProblemStatus|Actueel (code '55561003' from code system 'SNOMED CT')|
+|Indication - ProblemEndDate|23-07-2023|
+|Indication - ProblemStatus|Niet actueel (code '73425007' from code system 'SNOMED CT')|
 |Indication - VerificationStatus|Bevestigd (code '410605003' from code system 'SNOMED CT')|
 |Indication - Comment|Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland.|
 |Location|Praktijklocatie Lindenhof|
