@@ -185,7 +185,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - TelephoneNumbers - Comment|Bereikbaar voor 10.00 uur|
 |ContactInformation - EmailAddresses - EmailAddress|<daandevries@gmail.com>|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|
-|PatientIdentificationNumber|345524573 (in identifier system 'Burgerservicenummer')|
+|PatientIdentificationNumber|999998328 (in identifier system 'Burgerservicenummer')|
 |DateOfBirth|29-02-2000|
 |Gender|Man (code 'M' from code system 'AdministrativeGender')|
 |MultipleBirthIndicator|Nee|

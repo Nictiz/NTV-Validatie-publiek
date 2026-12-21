@@ -116,7 +116,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Contact Information - TelephoneNumbers - Comment||
 |Contact Information - EmailAddresses - EmailAddress|<josie.vandekas-gerard@test.com>|
 |Contact Information - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|
-|PatientIdentificationNumber|220284234 (in identifier system 'Burgerservicenummer')|
+|PatientIdentificationNumber|999998316 (in identifier system 'Burgerservicenummer')|
 |DateOfBirth|08-02-1979|
 |Gender|Vrouw (code 'F' from code system 'AdministrativeGender')|
 |MultipleBirthIndicator||

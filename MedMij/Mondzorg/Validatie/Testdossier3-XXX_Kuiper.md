@@ -92,7 +92,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - TelephoneNumbers - Comment||
 |ContactInformation - EmailAddresses - EmailAddress|<s.kuiper@yahoo.com>|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|
-|PatientIdentificationNumber|240844853 (in identifier system 'Burgerservicenummer')|
+|PatientIdentificationNumber|999998341 (in identifier system 'Burgerservicenummer')|
 |DateOfBirth|11-11-2011|
 |Gender|Other (code 'O' from code system 'AdministrativeGender')|
 |MultipleBirthIndicator|Ja|
