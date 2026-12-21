@@ -1,7 +1,5 @@
 # Testdossier1-XXX_VanDeKas-Gérard
 
-Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-1?version=1.0.0-rc.2)
-
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
 [2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact)<br>
 [2.1 Encounter: 18-06-2026](#21-encounter-18-06-2026)<br>

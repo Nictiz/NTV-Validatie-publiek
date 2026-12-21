@@ -1,7 +1,5 @@
 # Testdossier2-XXX_deVries
 
-Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-2?version=1.0.0-rc.2)
-
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
 [1.1 ASA-score: 31-01-2023](#11-asa-score-31-01-2023)<br>
 [1.2 ASA-score: 19-04-2022](#12-asa-score-19-04-2022)<br>
