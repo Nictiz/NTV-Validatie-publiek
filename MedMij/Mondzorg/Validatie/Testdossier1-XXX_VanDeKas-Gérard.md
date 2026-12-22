@@ -1,7 +1,5 @@
 # Testdossier1-XXX_VanDeKas-Gérard
 
-Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-1?version=1.0.0-rc.2)
-
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
 [2. MedMij Core: Contact 1.0.0-rc3](#2-medmij-core-contact)<br>
 [2.1 Encounter: 18-06-2026](#21-encounter-18-06-2026)<br>
@@ -116,7 +114,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |Contact Information - TelephoneNumbers - Comment||
 |Contact Information - EmailAddresses - EmailAddress|<josie.vandekas-gerard@test.com>|
 |Contact Information - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|
-|PatientIdentificationNumber|220284234 (in identifier system 'Burgerservicenummer')|
+|PatientIdentificationNumber|999998316 (in identifier system 'Burgerservicenummer')|
 |DateOfBirth|08-02-1979|
 |Gender|Vrouw (code 'F' from code system 'AdministrativeGender')|
 |MultipleBirthIndicator||
@@ -469,7 +467,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider|Dental care '64|
 |EffectiveDateTime|31-05-2025 10:05|
 |CareType|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter = mogelijk in orde (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer|S. Visser, Mondhygiënist|
 |Comment|Mogelijke parodontale vervolgbehandeling, in de gaten houden; gingivitis bij zeer slechte mondhygiëne|
 

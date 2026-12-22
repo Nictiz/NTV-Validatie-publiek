@@ -1,7 +1,5 @@
 # Testdossier2-XXX_deVries
 
-Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Test-Material/Test-material-scenario-2?version=1.0.0-rc.2)
-
 [1. MedMij Core: ASA-score 1.0.0-rc3](#1-medmij-core-asa-score)<br>
 [1.1 ASA-score: 31-01-2023](#11-asa-score-31-01-2023)<br>
 [1.2 ASA-score: 19-04-2022](#12-asa-score-19-04-2022)<br>
@@ -185,7 +183,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |ContactInformation - TelephoneNumbers - Comment|Bereikbaar voor 10.00 uur|
 |ContactInformation - EmailAddresses - EmailAddress|<daandevries@gmail.com>|
 |ContactInformation - EmailAddresses - EmailAddressType|Privé e-mailadres (code 'HP' from code system 'AddressUse')|
-|PatientIdentificationNumber|345524573 (in identifier system 'Burgerservicenummer')|
+|PatientIdentificationNumber|999998328 (in identifier system 'Burgerservicenummer')|
 |DateOfBirth|29-02-2000|
 |Gender|Man (code 'M' from code system 'AdministrativeGender')|
 |MultipleBirthIndicator|Nee|
@@ -675,7 +673,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider|Kies en Keurig B.V.|
 |EffectiveDateTime|31-01-2023 10:43|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter = mogelijk in orde (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer|L. del Águila-de Vries, Tandarts|
 |Comment|Paro-preventietraject|
 
@@ -687,7 +685,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider|Kies en Keurig B.V.|
 |EffectiveDateTime|19-04-2022 09:40|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets groter dan of gelijk aan 6 millimeter (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer|L. del Águila-de Vries, Tandarts|
 |Comment|Locale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering.|
 
@@ -699,7 +697,7 @@ Bron: [MedMij R4 DentalCare IG — versie 1.0.0-rc.2](https://simplifier.net/gui
 |HealthcareProvider||
 |EffectiveDateTime|01-03-2021|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer||
 |Comment||
 
