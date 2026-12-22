@@ -412,7 +412,7 @@
 |HealthcareProvider|Orthodontiepraktijk Breekijzer B.V.|
 |EffectiveDateTime|29-02-2024 10:43|
 |CareType|Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer|A. Müller, Orthodontist|
 |Comment|orthodontische behandeling kan gestart worden|
 

@@ -673,7 +673,7 @@
 |HealthcareProvider|Kies en Keurig B.V.|
 |EffectiveDateTime|31-01-2023 10:43|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter = mogelijk in orde (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer|L. del Águila-de Vries, Tandarts|
 |Comment|Paro-preventietraject|
 
@@ -685,7 +685,7 @@
 |HealthcareProvider|Kies en Keurig B.V.|
 |EffectiveDateTime|19-04-2022 09:40|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets groter dan of gelijk aan 6 millimeter (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer|L. del Águila-de Vries, Tandarts|
 |Comment|Locale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering.|
 
@@ -697,7 +697,7 @@
 |HealthcareProvider||
 |EffectiveDateTime|01-03-2021|
 |CareType|Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 0-3 millimeter (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer||
 |Comment||
 

@@ -467,7 +467,7 @@
 |HealthcareProvider|Dental care '64|
 |EffectiveDateTime|31-05-2025 10:05|
 |CareType|Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen')|
-|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter = mogelijk in orde (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|
+|PeriodicPeriodontalScreeningScoreValue|Pockets 4-5 millimeter (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore')|
 |Performer|S. Visser, Mondhygiënist|
 |Comment|Mogelijke parodontale vervolgbehandeling, in de gaten houden; gingivitis bij zeer slechte mondhygiëne|
 
